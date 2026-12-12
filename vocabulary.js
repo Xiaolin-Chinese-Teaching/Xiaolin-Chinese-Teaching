@@ -27925,6 +27925,12 @@ const vocabulary=[
         "pinyin": "Wǒ céngjīng zài Běijīng zhù guo liǎng nián.",
         "english": "I once lived in Beijing for two years.",
         "burmese": "ကျွန်တော် အရင်က ပေကျင်းမှာ နှစ်နှစ် နေခဲ့ဖူးတယ်။"
+      },
+      {
+        "chinese": "这家餐厅曾经很有名，现在已经搬到别的地方了。",
+        "pinyin": "Zhè jiā cāntīng céngjīng hěn yǒumíng, xiànzài yǐjīng bān dào bié de dìfang le.",
+        "english": "This restaurant used to be very famous, but it has now moved elsewhere.",
+        "burmese": "ဒီစားသောက်ဆိုင်က အရင်တုန်းက အရမ်းနာမည်ကြီးခဲ့ပေမဲ့ အခုတော့ တခြားနေရာကို ပြောင်းသွားပြီ။"
       }
     ]
   },
@@ -27940,6 +27946,12 @@ const vocabulary=[
         "pinyin": "Qǐng gěi wǒ yì bǎ chāzi.",
         "english": "Please give me a fork.",
         "burmese": "ကျေးဇူးပြုပြီး ခက်ရင်းတစ်ချောင်း ပေးပါ။"
+      },
+      {
+        "chinese": "吃意大利面时，我习惯用叉子。",
+        "pinyin": "Chī Yìdàlì miàn shí, wǒ xíguàn yòng chāzi.",
+        "english": "I usually use a fork when eating pasta.",
+        "burmese": "အီတလီခေါက်ဆွဲစားတဲ့အခါ ကျွန်တော် ခက်ရင်းကို သုံးလေ့ရှိတယ်။"
       }
     ]
   },
@@ -27955,6 +27967,12 @@ const vocabulary=[
         "pinyin": "Liǎng ge rén de chéngjì yǒu hěn dà de chājù.",
         "english": "There is a big gap between the two people's results.",
         "burmese": "လူနှစ်ယောက်ရဲ့ ရလဒ်တွေကြားမှာ ကွာဟချက် အများကြီးရှိတယ်။"
+      },
+      {
+        "chinese": "多练习以后，他和队友之间的水平差距缩小了。",
+        "pinyin": "Duō liànxí yǐhòu, tā hé duìyǒu zhījiān de shuǐpíng chājù suōxiǎo le.",
+        "english": "After practising more, the skill gap between him and his teammates narrowed.",
+        "burmese": "ပိုလေ့ကျင့်ပြီးနောက် သူနဲ့ အသင်းဖော်တွေကြားက အရည်အချင်းကွာဟချက် လျော့နည်းလာတယ်။"
       }
     ]
   },
@@ -27970,6 +27988,12 @@ const vocabulary=[
         "pinyin": "Qǐng bǎ zhè zhāng kǎ chā jìn jīqì lǐ.",
         "english": "Please insert this card into the machine.",
         "burmese": "ကျေးဇူးပြုပြီး ဒီကတ်ကို စက်ထဲ ထည့်ပါ။"
+      },
+      {
+        "chinese": "请把钥匙插进锁里，然后轻轻转动。",
+        "pinyin": "Qǐng bǎ yàoshi chā jìn suǒ lǐ, ránhòu qīngqīng zhuǎndòng.",
+        "english": "Please insert the key into the lock and turn it gently.",
+        "burmese": "သော့ကို သော့ခလောက်ထဲ ထည့်ပြီး ဖြည်းဖြည်းချင်း လှည့်ပါ။"
       }
     ]
   },
@@ -27985,6 +28009,12 @@ const vocabulary=[
         "pinyin": "Tāmen juédìng chāi diào zhè zuò jiù fángzi.",
         "english": "They decided to demolish this old house.",
         "burmese": "သူတို့ ဒီအိမ်ဟောင်းကို ဖြိုချဖို့ ဆုံးဖြတ်ခဲ့ကြတယ်။"
+      },
+      {
+        "chinese": "工人正在拆旧家具，准备换新的。",
+        "pinyin": "Gōngrén zhèngzài chāi jiù jiājù, zhǔnbèi huàn xīn de.",
+        "english": "The workers are taking apart the old furniture to replace it with new pieces.",
+        "burmese": "အလုပ်သမားတွေက ပရိဘောဂဟောင်းတွေကို အသစ်နဲ့ လဲဖို့ ဖြုတ်နေကြတယ်။"
       }
     ]
   },
@@ -28000,6 +28030,12 @@ const vocabulary=[
         "pinyin": "Zhè jiā gōngsī de chǎnpǐn zhìliàng hěn hǎo.",
         "english": "This company's products are of good quality.",
         "burmese": "ဒီကုမ္ပဏီရဲ့ ထုတ်ကုန်အရည်အသွေးက အရမ်းကောင်းတယ်။"
+      },
+      {
+        "chinese": "购买电子产品以前，最好先比较不同品牌的价格。",
+        "pinyin": "Gòumǎi diànzǐ chǎnpǐn yǐqián, zuìhǎo xiān bǐjiào bùtóng pǐnpái de jiàgé.",
+        "english": "Before buying electronic products, it is best to compare prices from different brands.",
+        "burmese": "အီလက်ထရွန်နစ်ပစ္စည်းတွေ မဝယ်ခင် အမှတ်တံဆိပ်အမျိုးမျိုးရဲ့ ဈေးနှုန်းကို အရင်နှိုင်းယှဉ်တာ ကောင်းတယ်။"
       }
     ]
   },
@@ -28015,6 +28051,12 @@ const vocabulary=[
         "pinyin": "Zhège juédìng kěnéng chǎnshēng hěn dà de yǐngxiǎng.",
         "english": "This decision may have a major impact.",
         "burmese": "ဒီဆုံးဖြတ်ချက်က ကြီးမားတဲ့ သက်ရောက်မှု ဖြစ်စေနိုင်တယ်။"
+      },
+      {
+        "chinese": "沟通不清楚，容易产生误会。",
+        "pinyin": "Gōutōng bù qīngchu, róngyì chǎnshēng wùhuì.",
+        "english": "Unclear communication can easily cause misunderstandings.",
+        "burmese": "ဆက်သွယ်ပြောဆိုမှု မရှင်းလင်းရင် နားလည်မှုလွဲတာတွေ ဖြစ်ပေါ်လွယ်တယ်။"
       }
     ]
   },
@@ -28030,6 +28072,12 @@ const vocabulary=[
         "pinyin": "Wǒmen zuò chángtú qìchē qù Shànghǎi.",
         "english": "We are taking a long-distance bus to Shanghai.",
         "burmese": "ကျွန်တော်တို့ အဝေးပြေးကားစီးပြီး ရှန်ဟိုင်းကို သွားမယ်။"
+      },
+      {
+        "chinese": "长途旅行以前，我们先检查了汽车的轮胎。",
+        "pinyin": "Chángtú lǚxíng yǐqián, wǒmen xiān jiǎnchá le qìchē de lúntāi.",
+        "english": "Before the long journey, we checked the car's tyres.",
+        "burmese": "ခရီးဝေးမသွားခင် ကျွန်တော်တို့ ကားတာယာတွေကို အရင်စစ်ဆေးခဲ့တယ်။"
       }
     ]
   },
@@ -28045,6 +28093,12 @@ const vocabulary=[
         "pinyin": "Zhè shì měi ge rén dōu yīnggāi zhīdào de chángshí.",
         "english": "This is common knowledge that everyone should know.",
         "burmese": "ဒါက လူတိုင်း သိထားသင့်တဲ့ အခြေခံဗဟုသုတပါ။"
+      },
+      {
+        "chinese": "遇到火灾时应该怎样逃生，是每个人都需要了解的常识。",
+        "pinyin": "Yùdào huǒzāi shí yīnggāi zěnyàng táoshēng, shì měi ge rén dōu xūyào liǎojiě de chángshí.",
+        "english": "Knowing how to escape during a fire is common knowledge everyone needs.",
+        "burmese": "မီးလောင်မှုကြုံရင် ဘယ်လိုထွက်ပြေးရမလဲဆိုတာ လူတိုင်း သိထားသင့်တဲ့ အခြေခံဗဟုသုတပါ။"
       }
     ]
   },
@@ -28060,6 +28114,12 @@ const vocabulary=[
         "pinyin": "Kǎoshì shí bù néng chāo biérén de dá'àn.",
         "english": "You must not copy other people's answers during an exam.",
         "burmese": "စာမေးပွဲဖြေတဲ့အခါ သူများအဖြေကို ကူးချလို့မရဘူး။"
+      },
+      {
+        "chinese": "老师让我们把黑板上的重点抄在笔记本里。",
+        "pinyin": "Lǎoshī ràng wǒmen bǎ hēibǎn shàng de zhòngdiǎn chāo zài bǐjìběn lǐ.",
+        "english": "The teacher asked us to copy the key points from the board into our notebooks.",
+        "burmese": "ဆရာက သင်ပုန်းပေါ်က အဓိကအချက်တွေကို မှတ်စုစာအုပ်ထဲ ကူးရေးခိုင်းတယ်။"
       }
     ]
   },
@@ -28075,6 +28135,12 @@ const vocabulary=[
         "pinyin": "Zhè bù diànyǐng chāojí hǎokàn.",
         "english": "This movie is super good.",
         "burmese": "ဒီရုပ်ရှင်က အရမ်းကို ကြည့်လို့ကောင်းတယ်။"
+      },
+      {
+        "chinese": "这家新开的书店超级大，里面有各种各样的书。",
+        "pinyin": "Zhè jiā xīn kāi de shūdiàn chāojí dà, lǐmiàn yǒu gè zhǒng gè yàng de shū.",
+        "english": "This newly opened bookstore is extremely large and has all kinds of books.",
+        "burmese": "အသစ်ဖွင့်ထားတဲ့ စာအုပ်ဆိုင်က အရမ်းကျယ်ပြီး စာအုပ်အမျိုးမျိုး ရှိတယ်။"
       }
     ]
   },
@@ -28090,6 +28156,12 @@ const vocabulary=[
         "pinyin": "Qǐng cháo zhèbiān zǒu.",
         "english": "Please walk this way.",
         "burmese": "ကျေးဇူးပြုပြီး ဒီဘက်ကို မျက်နှာမူပြီး လျှောက်ပါ။"
+      },
+      {
+        "chinese": "每天早上，他都朝着学校的方向跑步。",
+        "pinyin": "Měitiān zǎoshang, tā dōu cháozhe xuéxiào de fāngxiàng pǎobù.",
+        "english": "Every morning, he runs in the direction of the school.",
+        "burmese": "မနက်တိုင်း သူက ကျောင်းဘက်ကို မျက်နှာမူပြီး ပြေးလေ့ကျင့်တယ်။"
       }
     ]
   },
@@ -28105,6 +28177,12 @@ const vocabulary=[
         "pinyin": "Yǔjì de shíhou, tiānqì chángcháng hěn cháoshī.",
         "english": "During the rainy season, the weather is often humid.",
         "burmese": "မိုးရာသီမှာ ရာသီဥတုက မကြာခဏ စိုထိုင်းတယ်။"
+      },
+      {
+        "chinese": "雨季里空气很潮湿，衣服不容易晾干。",
+        "pinyin": "Yǔjì lǐ kōngqì hěn cháoshī, yīfu bù róngyì liàng gān.",
+        "english": "During the rainy season, the air is humid and clothes are hard to dry.",
+        "burmese": "မိုးရာသီမှာ လေထုက စိုထိုင်းလို့ အဝတ်တွေ ခြောက်ဖို့ မလွယ်ဘူး။"
       }
     ]
   },
@@ -28120,6 +28198,12 @@ const vocabulary=[
         "pinyin": "Qǐng bú yào zài túshūguǎn lǐ dàshēng chǎo.",
         "english": "Please don't make loud noises in the library.",
         "burmese": "ကျေးဇူးပြုပြီး စာကြည့်တိုက်ထဲမှာ အသံကျယ်ကျယ် မဆူညံပါနဲ့။"
+      },
+      {
+        "chinese": "隔壁正在装修，声音太吵了，我没办法专心工作。",
+        "pinyin": "Gébì zhèngzài zhuāngxiū, shēngyīn tài chǎo le, wǒ méi bànfǎ zhuānxīn gōngzuò.",
+        "english": "The neighbours are renovating, and the noise is so loud that I cannot concentrate on work.",
+        "burmese": "ဘေးအခန်းမှာ ပြုပြင်မွမ်းမံနေပြီး အသံအရမ်းဆူလို့ အလုပ်ကို အာရုံစိုက်လို့ မရဘူး။"
       }
     ]
   },
@@ -28135,6 +28219,12 @@ const vocabulary=[
         "pinyin": "Tāmen yīnwèi yí jiàn xiǎoshì chǎojià le.",
         "english": "They argued over a small matter.",
         "burmese": "သူတို့က ကိစ္စသေးသေးလေးတစ်ခုကြောင့် စကားများခဲ့ကြတယ်။"
+      },
+      {
+        "chinese": "他们虽然常常意见不同，但很少真正吵架。",
+        "pinyin": "Tāmen suīrán chángcháng yìjiàn bùtóng, dàn hěn shǎo zhēnzhèng chǎojià.",
+        "english": "Although they often disagree, they rarely actually quarrel.",
+        "burmese": "သူတို့ အမြင်မတူတာ မကြာခဏရှိပေမဲ့ တကယ်တမ်း ရန်ဖြစ်တာတော့ ရှားတယ်။"
       }
     ]
   },
@@ -28150,6 +28240,12 @@ const vocabulary=[
         "pinyin": "Bàba wǎnshang chǎo le yì pán qīngcài.",
         "english": "Dad stir-fried a plate of vegetables this evening.",
         "burmese": "အဖေ ဒီညနေ ဟင်းသီးဟင်းရွက်ကြော် တစ်ပန်းကန် ကြော်ခဲ့တယ်။"
+      },
+      {
+        "chinese": "先把鸡蛋炒熟，再加入切好的西红柿。",
+        "pinyin": "Xiān bǎ jīdàn chǎo shú, zài jiārù qiē hǎo de xīhóngshì.",
+        "english": "First stir-fry the eggs until cooked, then add the chopped tomatoes.",
+        "burmese": "ကြက်ဥကို အရင်ကြော်ပြီးမှ လှီးထားတဲ့ ခရမ်းချဉ်သီးတွေ ထည့်ပါ။"
       }
     ]
   },
@@ -28165,6 +28261,12 @@ const vocabulary=[
         "pinyin": "Wǒ de chē tíng zài chēkù lǐ.",
         "english": "My car is parked in the garage.",
         "burmese": "ကျွန်တော့်ကားကို ကားဂိုဒေါင်ထဲမှာ ရပ်ထားတယ်။"
+      },
+      {
+        "chinese": "下雨了，请把自行车推进车库里。",
+        "pinyin": "Xiàyǔ le, qǐng bǎ zìxíngchē tuī jìn chēkù lǐ.",
+        "english": "It is raining; please push the bicycle into the garage.",
+        "burmese": "မိုးရွာနေပြီ၊ စက်ဘီးကို ကားဂိုဒေါင်ထဲ တွန်းထည့်ပေးပါ။"
       }
     ]
   },
@@ -28180,6 +28282,12 @@ const vocabulary=[
         "pinyin": "Zhè jié chēxiāng lǐ yǒu hěn duō chéngkè.",
         "english": "There are many passengers in this carriage.",
         "burmese": "ဒီရထားတွဲထဲမှာ ခရီးသည်တွေ အများကြီးရှိတယ်။"
+      },
+      {
+        "chinese": "列车快到站时，请不要在车厢里随意走动。",
+        "pinyin": "Lièchē kuài dào zhàn shí, qǐng bú yào zài chēxiāng lǐ suíyì zǒudòng.",
+        "english": "When the train is nearing the station, please do not walk around the carriage unnecessarily.",
+        "burmese": "ရထားဘူတာရုံနား ရောက်ခါနီးမှာ ရထားတွဲအတွင်း လျှောက်သွားလာတာ မလုပ်ပါနဲ့။"
       }
     ]
   },
@@ -28195,6 +28303,12 @@ const vocabulary=[
         "pinyin": "Wǒmen chèdǐ dǎsǎo le fángjiān.",
         "english": "We cleaned the room thoroughly.",
         "burmese": "ကျွန်တော်တို့ အခန်းကို သန့်ရှင်းရေး အပြည့်အဝ လုပ်ခဲ့တယ်။"
+      },
+      {
+        "chinese": "搬家以前，我们把整个房子彻底打扫了一遍。",
+        "pinyin": "Bānjiā yǐqián, wǒmen bǎ zhěng ge fángzi chèdǐ dǎsǎo le yí biàn.",
+        "english": "Before moving, we cleaned the entire house thoroughly.",
+        "burmese": "အိမ်ပြောင်းမတိုင်ခင် အိမ်တစ်အိမ်လုံးကို ကျွန်တော်တို့ သေချာစွာ သန့်ရှင်းရေးလုပ်ခဲ့တယ်။"
       }
     ]
   },
@@ -28210,6 +28324,12 @@ const vocabulary=[
         "pinyin": "Tīngdào zhège xiāoxi hòu, tā chénmò le hěn jiǔ.",
         "english": "After hearing the news, he was silent for a long time.",
         "burmese": "ဒီသတင်းကို ကြားပြီးနောက် သူ အချိန်အကြာကြီး တိတ်ဆိတ်နေခဲ့တယ်။"
+      },
+      {
+        "chinese": "听完大家的意见后，他沉默了一会儿，才回答。",
+        "pinyin": "Tīng wán dàjiā de yìjiàn hòu, tā chénmò le yíhuìr, cái huídá.",
+        "english": "After listening to everyone's opinions, he stayed silent for a while before answering.",
+        "burmese": "လူတိုင်းရဲ့ အမြင်တွေကို နားထောင်ပြီးနောက် သူ ခဏတိတ်ဆိတ်နေပြီးမှ ပြန်ဖြေခဲ့တယ်။"
       }
     ]
   },
@@ -28225,6 +28345,12 @@ const vocabulary=[
         "pinyin": "Chèn tiānqì hǎo, wǒmen chūqu zǒuzou ba.",
         "english": "Let's go out for a walk while the weather is nice.",
         "burmese": "ရာသီဥတုကောင်းတုန်း အပြင်ထွက် လမ်းလျှောက်ကြရအောင်။"
+      },
+      {
+        "chinese": "趁孩子睡着了，我赶快把房间整理好。",
+        "pinyin": "Chèn háizi shuìzháo le, wǒ gǎnkuài bǎ fángjiān zhěnglǐ hǎo.",
+        "english": "While the child was asleep, I quickly tidied up the room.",
+        "burmese": "ကလေးအိပ်ပျော်နေတုန်း ကျွန်တော် အခန်းကို အမြန် သန့်ရှင်းစီစဉ်လိုက်တယ်။"
       }
     ]
   },
@@ -28240,6 +28366,12 @@ const vocabulary=[
         "pinyin": "Qǐng bǎ zhèxiē shuǐguǒ chēng yíxià.",
         "english": "Please weigh these fruits.",
         "burmese": "ကျေးဇူးပြုပြီး ဒီအသီးတွေကို ချိန်ပေးပါ။"
+      },
+      {
+        "chinese": "请先把行李放到秤上称一下重量。",
+        "pinyin": "Qǐng xiān bǎ xíngli fàng dào chèng shàng chēng yíxià zhòngliàng.",
+        "english": "Please put the luggage on the scale first and weigh it.",
+        "burmese": "ခရီးဆောင်အိတ်ကို ချိန်ခွင်ပေါ် အရင်တင်ပြီး အလေးချိန် ချိန်ပေးပါ။"
       }
     ]
   },
@@ -28255,6 +28387,12 @@ const vocabulary=[
         "pinyin": "Wǒ yīnggāi zěnme chēnghu nín?",
         "english": "How should I address you?",
         "burmese": "ကျွန်တော်/ကျွန်မ ခင်ဗျားကို ဘယ်လိုခေါ်ရမလဲ။"
+      },
+      {
+        "chinese": "在正式场合，我们应该用职务或姓氏称呼对方。",
+        "pinyin": "Zài zhèngshì chǎnghé, wǒmen yīnggāi yòng zhíwù huò xìngshì chēnghu duìfāng.",
+        "english": "In formal situations, we should address people by their title or surname.",
+        "burmese": "တရားဝင်အခမ်းအနားတွေမှာ တစ်ဖက်လူကို ရာထူး ဒါမှမဟုတ် မျိုးရိုးနာမည်နဲ့ ခေါ်သင့်တယ်။"
       }
     ]
   },
@@ -28270,6 +28408,12 @@ const vocabulary=[
         "pinyin": "Lǎoshī chēngzàn le tā de nǔlì.",
         "english": "The teacher praised his hard work.",
         "burmese": "ဆရာက သူ့ရဲ့ ကြိုးစားမှုကို ချီးကျူးခဲ့တယ်။"
+      },
+      {
+        "chinese": "经理称赞她处理客户问题的方式很专业。",
+        "pinyin": "Jīnglǐ chēngzàn tā chǔlǐ kèhù wèntí de fāngshì hěn zhuānyè.",
+        "english": "The manager praised her professional way of handling customer problems.",
+        "burmese": "မန်နေဂျာက ဖောက်သည်ပြဿနာတွေကို သူမ ကိုင်တွယ်ဖြေရှင်းပုံက ပရော်ဖက်ရှင်နယ်ဆန်တယ်လို့ ချီးကျူးခဲ့တယ်။"
       }
     ]
   },
@@ -28285,6 +28429,12 @@ const vocabulary=[
         "pinyin": "Zuò cài yǐqián, xiān kànkan shípǐn de chéngfèn.",
         "english": "Before cooking, check the ingredients of the food.",
         "burmese": "ဟင်းမချက်ခင် အစားအစာရဲ့ ပါဝင်ပစ္စည်းတွေကို အရင်ကြည့်ပါ။"
+      },
+      {
+        "chinese": "买食品时，最好先看清楚包装上的成分表。",
+        "pinyin": "Mǎi shípǐn shí, zuìhǎo xiān kàn qīngchu bāozhuāng shàng de chéngfèn biǎo.",
+        "english": "When buying food, it is best to read the ingredient list on the package first.",
+        "burmese": "အစားအစာဝယ်တဲ့အခါ ထုပ်ပိုးမှုမှာပါတဲ့ ပါဝင်ပစ္စည်းစာရင်းကို အရင် သေချာဖတ်တာ ကောင်းတယ်။"
       }
     ]
   },
@@ -28300,6 +28450,12 @@ const vocabulary=[
         "pinyin": "Jīngguò yì nián de nǔlì, wǒmen qǔdé le hěn hǎo de chéngguǒ.",
         "english": "After a year of hard work, we achieved good results.",
         "burmese": "တစ်နှစ်ကြာ ကြိုးစားပြီးနောက် ကျွန်တော်တို့ ရလဒ်ကောင်းတွေ ရရှိခဲ့တယ်။"
+      },
+      {
+        "chinese": "经过几个月的合作，团队终于完成了研究成果。",
+        "pinyin": "Jīngguò jǐ ge yuè de hézuò, tuánduì zhōngyú wánchéng le yánjiū chéngguǒ.",
+        "english": "After several months of collaboration, the team finally completed its research results.",
+        "burmese": "လအနည်းငယ် ပူးပေါင်းလုပ်ဆောင်ပြီးနောက် အဖွဲ့က သုတေသနရလဒ်ကို နောက်ဆုံးမှာ ပြီးစီးခဲ့တယ်။"
       }
     ]
   },
@@ -28315,6 +28471,12 @@ const vocabulary=[
         "pinyin": "Zhè shì tā gōngzuò shàng de yí xiàng zhòngyào chéngjiù.",
         "english": "This is an important achievement in his work.",
         "burmese": "ဒါက သူ့အလုပ်မှာ အရေးပါတဲ့ အောင်မြင်မှုတစ်ခုပါ။"
+      },
+      {
+        "chinese": "帮助学生学会中文，是她最有意义的成就之一。",
+        "pinyin": "Bāngzhù xuésheng xuéhuì Zhōngwén, shì tā zuì yǒu yìyì de chéngjiù zhī yī.",
+        "english": "Helping students learn Chinese is one of her most meaningful achievements.",
+        "burmese": "ကျောင်းသားတွေ တရုတ်စာတတ်မြောက်အောင် ကူညီပေးနိုင်တာက သူမအတွက် အဓိပ္ပာယ်အရှိဆုံး အောင်မြင်မှုတွေထဲက တစ်ခုပါ။"
       }
     ]
   },
@@ -28330,6 +28492,12 @@ const vocabulary=[
         "pinyin": "Zhè jiā gōngsī shì shí nián qián chénglì de.",
         "english": "This company was established ten years ago.",
         "burmese": "ဒီကုမ္ပဏီကို လွန်ခဲ့တဲ့ ဆယ်နှစ်က တည်ထောင်ခဲ့တာပါ။"
+      },
+      {
+        "chinese": "几个年轻人一起成立了一个帮助社区的志愿者组织。",
+        "pinyin": "Jǐ ge niánqīngrén yìqǐ chénglì le yí ge bāngzhù shèqū de zhìyuànzhě zǔzhī.",
+        "english": "Several young people founded a volunteer organization to help the community.",
+        "burmese": "လူငယ်အချို့က ရပ်ရွာကို ကူညီဖို့ စေတနာ့ဝန်ထမ်းအဖွဲ့အစည်းတစ်ခုကို အတူတကွ တည်ထောင်ခဲ့ကြတယ်။"
       }
     ]
   },
@@ -28345,6 +28513,12 @@ const vocabulary=[
         "pinyin": "Zhè bù diànyǐng zhǐ shìhé chéngrén kàn.",
         "english": "This movie is suitable for adults only.",
         "burmese": "ဒီရုပ်ရှင်က လူကြီးတွေအတွက်ပဲ သင့်တော်တယ်။"
+      },
+      {
+        "chinese": "这门课程适合有一定中文基础的成人学习者。",
+        "pinyin": "Zhè mén kèchéng shìhé yǒu yídìng Zhōngwén jīchǔ de chéngrén xuéxízhě.",
+        "english": "This course is suitable for adult learners with some foundation in Chinese.",
+        "burmese": "ဒီသင်တန်းက တရုတ်စာအခြေခံအချို့ ရှိပြီးသား အရွယ်ရောက်သူ သင်ယူသူတွေအတွက် သင့်တော်တယ်။"
       }
     ]
   },
@@ -28360,6 +28534,12 @@ const vocabulary=[
         "pinyin": "Zhège píngguǒ hái bú gòu chéngshú.",
         "english": "This apple is not ripe enough yet.",
         "burmese": "ဒီပန်းသီးက အခုထိ မမှည့်သေးဘူး။"
+      },
+      {
+        "chinese": "经过几年的锻炼，他处理问题的态度变得更加成熟。",
+        "pinyin": "Jīngguò jǐ nián de duànliàn, tā chǔlǐ wèntí de tàidu biàn de gèngjiā chéngshú.",
+        "english": "After several years of experience, his approach to handling problems became more mature.",
+        "burmese": "နှစ်အနည်းငယ် အတွေ့အကြုံရပြီးနောက် ပြဿနာတွေကို ကိုင်တွယ်ပုံမှာ သူ ပိုမိုရင့်ကျက်လာတယ်။"
       }
     ]
   },
@@ -28375,6 +28555,12 @@ const vocabulary=[
         "pinyin": "Zhège chéngyǔ yǒu yí ge yǒuqù de gùshi.",
         "english": "There is an interesting story behind this idiom.",
         "burmese": "ဒီတရုတ်စကားပုံရဲ့ နောက်ကွယ်မှာ စိတ်ဝင်စားစရာ ဇာတ်လမ်းတစ်ပုဒ်ရှိတယ်။"
+      },
+      {
+        "chinese": "学习成语时，了解它的出处和故事会更容易记住。",
+        "pinyin": "Xuéxí chéngyǔ shí, liǎojiě tā de chūchù hé gùshi huì gèng róngyì jìzhù.",
+        "english": "When learning an idioms, knowing its origin and story makes it easier to remember.",
+        "burmese": "တရုတ်စကားပုံလေးလုံးတွဲတွေကို သင်ယူတဲ့အခါ မူလရင်းမြစ်နဲ့ ဇာတ်လမ်းကို သိထားရင် မှတ်မိဖို့ ပိုလွယ်တယ်။"
       }
     ]
   },
@@ -28390,6 +28576,12 @@ const vocabulary=[
         "pinyin": "Háizi zài ài hé guānxīn zhōng chéngzhǎng.",
         "english": "Children grow up with love and care.",
         "burmese": "ကလေးတွေဟာ ချစ်ခြင်းမေတ္တာနဲ့ ဂရုစိုက်မှုအောက်မှာ ကြီးပြင်းလာကြတယ်။"
+      },
+      {
+        "chinese": "在老师和家人的鼓励下，孩子逐渐成长为自信的人。",
+        "pinyin": "Zài lǎoshī hé jiārén de gǔlì xià, háizi zhújiàn chéngzhǎng wéi zìxìn de rén.",
+        "english": "With encouragement from teachers and family, the child gradually grew into a confident person.",
+        "burmese": "ဆရာတွေနဲ့ မိသားစုရဲ့ အားပေးမှုကြောင့် ကလေးက တဖြည်းဖြည်း ယုံကြည်မှုရှိသူတစ်ယောက် ဖြစ်လာတယ်။"
       }
     ]
   },
@@ -28405,6 +28597,12 @@ const vocabulary=[
         "pinyin": "Tā chéngkěn de xiàng dàjiā dàoqiàn.",
         "english": "He sincerely apologized to everyone.",
         "burmese": "သူက အားလုံးကို စိတ်ရင်းမှန်နဲ့ တောင်းပန်ခဲ့တယ်။"
+      },
+      {
+        "chinese": "他用诚恳的态度向同事解释了自己的错误。",
+        "pinyin": "Tā yòng chéngkěn de tàidu xiàng tóngshì jiěshì le zìjǐ de cuòwù.",
+        "english": "He sincerely explained his mistake to his colleagues.",
+        "burmese": "သူက လုပ်ဖော်ကိုင်ဖက်တွေကို မိမိအမှားအကြောင်း ရိုးသားစွာ ရှင်းပြခဲ့တယ်။"
       }
     ]
   },
@@ -28420,6 +28618,12 @@ const vocabulary=[
         "pinyin": "Měi ge rén dōu yīnggāi chéngdān zìjǐ de zérèn.",
         "english": "Everyone should take responsibility for themselves.",
         "burmese": "လူတိုင်း ကိုယ့်တာဝန်ကိုယ် ယူသင့်တယ်။"
+      },
+      {
+        "chinese": "作为组长，他愿意承担更多的责任。",
+        "pinyin": "Zuòwéi zǔzhǎng, tā yuànyì chéngdān gèng duō de zérèn.",
+        "english": "As the team leader, he is willing to take on more responsibility.",
+        "burmese": "အဖွဲ့ခေါင်းဆောင်အနေနဲ့ သူက တာဝန်ပိုများများ ယူဖို့ ဆန္ဒရှိတယ်။"
       }
     ]
   },
@@ -28435,6 +28639,12 @@ const vocabulary=[
         "pinyin": "Tā zhōngyú chéngrèn zìjǐ cuò le.",
         "english": "He finally admitted that he was wrong.",
         "burmese": "နောက်ဆုံးတော့ သူ မှားနေတယ်ဆိုတာ ဝန်ခံခဲ့တယ်။"
+      },
+      {
+        "chinese": "犯了错误并不可怕，重要的是勇于承认并改正。",
+        "pinyin": "Fàn le cuòwù bìng bù kěpà, zhòngyào de shì yǒngyú chéngrèn bìng gǎizhèng.",
+        "english": "Making a mistake is not terrible; what matters is having the courage to admit and correct it.",
+        "burmese": "အမှားလုပ်မိတာက ကြောက်စရာမဟုတ်ဘူး၊ အရေးကြီးတာက သတ္တိရှိရှိ ဝန်ခံပြီး ပြင်ဆင်ဖို့ပါ။"
       }
     ]
   },
