@@ -70965,7 +70965,7 @@ function renderQuiz(retryCurrent=false){
  if(!selectedLevel||!selectedType){
   currentQuestion=null;quizState={};feedback.textContent='';
   el.innerHTML='<div class="practice-level-empty"><p>'+tr('selectBegin')+'</p></div>';
-  document.getElementById('checkQuiz').disabled=true;document.getElementById('nextQuiz').disabled=true;document.getElementById('startQuiz').disabled=true;return;
+  document.getElementById('checkQuiz').disabled=true;document.getElementById('nextQuiz').disabled=true;document.getElementById('nextQuiz').style.display='none';document.getElementById('startQuiz').disabled=true;return;
  }
  if(selectedLevel!=='1'&&selectedLevel!=='2'&&selectedLevel!=='3'&&selectedLevel!=='4'&&selectedLevel!=='5'){
   currentQuestion=null;quizState={};
@@ -70973,6 +70973,7 @@ function renderQuiz(retryCurrent=false){
   feedback.textContent='';
   document.getElementById('checkQuiz').disabled=true;
   document.getElementById('nextQuiz').disabled=true;
+  document.getElementById('nextQuiz').style.display='none';
   return;
  }
  document.getElementById('checkQuiz').disabled=false;
@@ -71012,6 +71013,7 @@ function updateStartState(){
  document.getElementById('quizFeedback').textContent='';
  document.getElementById('checkQuiz').disabled=true;
  document.getElementById('nextQuiz').disabled=true;
+ document.getElementById('nextQuiz').style.display='none';
  currentQuestion=null;quizState={};
 }
 document.getElementById('quizType').addEventListener('change',updateStartState);
