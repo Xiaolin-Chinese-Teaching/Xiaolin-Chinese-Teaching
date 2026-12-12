@@ -26686,6 +26686,12 @@ const vocabulary=[
         "pinyin": "Diànshìtái bàodào le zhè cì bǐsài.",
         "english": "The television station reported on this competition.",
         "burmese": "ရုပ်မြင်သံကြားဌာနက ဒီပြိုင်ပွဲအကြောင်း သတင်းဖော်ပြခဲ့တယ်။"
+      },
+      {
+        "chinese": "这家报纸每天报道国内外的重要新闻。",
+        "pinyin": "Zhè jiā bàozhǐ měitiān bàodào guónèi wài de zhòngyào xīnwén.",
+        "english": "This newspaper reports important domestic and international news every day.",
+        "burmese": "ဒီသတင်းစာက ပြည်တွင်းပြည်ပ အရေးကြီးသတင်းတွေကို နေ့တိုင်း ဖော်ပြတယ်။"
       }
     ]
   },
@@ -26701,6 +26707,12 @@ const vocabulary=[
         "pinyin": "Tā míngtiān yào zuò yí ge gōngzuò bàogào.",
         "english": "He will give a work report tomorrow.",
         "burmese": "သူ မနက်ဖြန် အလုပ်အစီရင်ခံစာ တင်ပြမယ်။"
+      },
+      {
+        "chinese": "经理要求我们周五以前交一份工作报告。",
+        "pinyin": "Jīnglǐ yāoqiú wǒmen zhōuwǔ yǐqián jiāo yí fèn gōngzuò bàogào.",
+        "english": "The manager asked us to submit a work report before Friday.",
+        "burmese": "မန်နေဂျာက သောကြာနေ့မတိုင်ခင် လုပ်ငန်းအစီရင်ခံစာတစ်စောင် တင်ဖို့ တောင်းဆိုတယ်။"
       }
     ]
   },
@@ -26716,6 +26728,12 @@ const vocabulary=[
         "pinyin": "Tā zài yì jiā bàoshè gōngzuò.",
         "english": "She works at a newspaper office.",
         "burmese": "သူမ သတင်းစာတိုက်တစ်တိုက်မှာ အလုပ်လုပ်တယ်။"
+      },
+      {
+        "chinese": "他大学毕业以后，进入一家报社当记者。",
+        "pinyin": "Tā dàxué bìyè yǐhòu, jìnrù yì jiā bàoshè dāng jìzhě.",
+        "english": "After graduating from university, he joined a newspaper office as a reporter.",
+        "burmese": "တက္ကသိုလ်ပြီးတဲ့နောက် သူက သတင်းစာတိုက်တစ်ခုမှာ သတင်းထောက်အဖြစ် ဝင်လုပ်ခဲ့တယ်။"
       }
     ]
   },
@@ -26731,6 +26749,12 @@ const vocabulary=[
         "pinyin": "Yùdào wèntí shí, bàoyuàn méiyǒu yòng.",
         "english": "When problems arise, complaining is useless.",
         "burmese": "ပြဿနာကြုံတဲ့အခါ ညည်းညူနေတာ အကျိုးမရှိဘူး။"
+      },
+      {
+        "chinese": "与其一直抱怨，不如想办法解决问题。",
+        "pinyin": "Yǔqí yìzhí bàoyuàn, bùrú xiǎng bànfǎ jiějué wèntí.",
+        "english": "Instead of complaining all the time, think of a way to solve the problem.",
+        "burmese": "အမြဲတမ်း ညည်းညူနေမယ့်အစား ပြဿနာဖြေရှင်းဖို့ နည်းလမ်းရှာတာ ပိုကောင်းတယ်။"
       }
     ]
   },
@@ -26746,6 +26770,12 @@ const vocabulary=[
         "pinyin": "Tā bēi zhe yí ge dà shūbāo qù shàngxué.",
         "english": "He carries a big schoolbag on his back to school.",
         "burmese": "သူ ကျောပိုးအိတ်ကြီးတစ်လုံးကို လွယ်ပြီး ကျောင်းသွားတယ်။"
+      },
+      {
+        "chinese": "他背着沉重的行李走了很长一段路。",
+        "pinyin": "Tā bēizhe chénzhòng de xíngli zǒu le hěn cháng yí duàn lù.",
+        "english": "He carried the heavy luggage on his back for a long distance.",
+        "burmese": "သူက လေးလံတဲ့ ခရီးဆောင်အိတ်ကို ကျောပေါ်မှာ ထမ်းပြီး အတော်ဝေးဝေး လမ်းလျှောက်ခဲ့တယ်။"
       }
     ]
   },
@@ -26761,6 +26791,12 @@ const vocabulary=[
         "pinyin": "Búyào tài bēiguān, shìqing huì mànmàn hǎo qǐlái.",
         "english": "Don't be too pessimistic; things will gradually get better.",
         "burmese": "အရမ်းအဆိုးမမြင်ပါနဲ့၊ အခြေအနေတွေ တဖြည်းဖြည်း ကောင်းလာမယ်။"
+      },
+      {
+        "chinese": "虽然比赛输了，但我们不应该太悲观。",
+        "pinyin": "Suīrán bǐsài shū le, dàn wǒmen bù yīnggāi tài bēiguān.",
+        "english": "Although we lost the match, we should not be too pessimistic.",
+        "burmese": "ပြိုင်ပွဲရှုံးခဲ့ပေမဲ့ ကျွန်တော်တို့ အရမ်းအဆိုးမြင်မနေသင့်ဘူး။"
       }
     ]
   },
@@ -26776,6 +26812,12 @@ const vocabulary=[
         "pinyin": "Wǒ xiǎng liǎojiě zhège gùshi de lìshǐ bèijǐng.",
         "english": "I want to understand the historical background of this story.",
         "burmese": "ဒီဇာတ်လမ်းရဲ့ သမိုင်းနောက်ခံကို သိချင်တယ်။"
+      },
+      {
+        "chinese": "申请工作时，他详细介绍了自己的教育背景。",
+        "pinyin": "Shēnqǐng gōngzuò shí, tā xiángxì jièshào le zìjǐ de jiàoyù bèijǐng.",
+        "english": "When applying for the job, he described his educational background in detail.",
+        "burmese": "အလုပ်လျှောက်တဲ့အခါ သူက မိမိရဲ့ ပညာရေးနောက်ခံကို အသေးစိတ် မိတ်ဆက်ခဲ့တယ်။"
       }
     ]
   },
@@ -26791,6 +26833,12 @@ const vocabulary=[
         "pinyin": "Tiānqì lěng le, wǎnshang yào gài hǎo bèizi.",
         "english": "The weather has turned cold, so cover yourself well with a blanket at night.",
         "burmese": "ရာသီဥတု အေးလာပြီ၊ ညဘက်မှာ စောင်ကို သေချာခြုံပါ။"
+      },
+      {
+        "chinese": "睡觉前，孩子把被子盖得整整齐齐。",
+        "pinyin": "Shuìjiào qián, háizi bǎ bèizi gài de zhěngzhěngqíqí.",
+        "english": "Before going to sleep, the child neatly arranged the quilt.",
+        "burmese": "အိပ်ရာမဝင်ခင် ကလေးက စောင်ကို သပ်သပ်ရပ်ရပ် ခြုံထားတယ်။"
       }
     ]
   },
@@ -26806,6 +26854,12 @@ const vocabulary=[
         "pinyin": "Tā zài dàxué dú běnkē.",
         "english": "She is studying for her undergraduate degree at university.",
         "burmese": "သူမ တက္ကသိုလ်မှာ ဘွဲ့ကြိုတက်နေတယ်။"
+      },
+      {
+        "chinese": "她本科毕业后，决定继续攻读硕士学位。",
+        "pinyin": "Tā běnkē bìyè hòu, juédìng jìxù gōngdú shuòshì xuéwèi.",
+        "english": "After completing her undergraduate degree, she decided to pursue a master's degree.",
+        "burmese": "ဘွဲ့ကြိုသင်တန်းပြီးတဲ့နောက် သူမက မဟာဘွဲ့ကို ဆက်လက်သင်ယူဖို့ ဆုံးဖြတ်ခဲ့တယ်။"
       }
     ]
   },
@@ -26821,6 +26875,12 @@ const vocabulary=[
         "pinyin": "Xuéhuì yì mén wàiyǔ shì yì zhǒng zhòngyào de běnlǐng.",
         "english": "Learning a foreign language is an important skill.",
         "burmese": "နိုင်ငံခြားဘာသာစကားတစ်ခု တတ်မြောက်ခြင်းက အရေးကြီးတဲ့ စွမ်းရည်တစ်ခုပါ။"
+      },
+      {
+        "chinese": "只要坚持练习，就能学会这项本领。",
+        "pinyin": "Zhǐyào jiānchí liànxí, jiù néng xuéhuì zhè xiàng běnlǐng.",
+        "english": "As long as you keep practising, you can master this skill.",
+        "burmese": "ဆက်လက်လေ့ကျင့်နေမယ်ဆိုရင် ဒီကျွမ်းကျင်မှုကို တတ်မြောက်လာနိုင်တယ်။"
       }
     ]
   },
@@ -26836,6 +26896,12 @@ const vocabulary=[
         "pinyin": "Wǒmen xūyào liǎojiě wèntí de běnzhì.",
         "english": "We need to understand the essence of the problem.",
         "burmese": "ပြဿနာရဲ့ အနှစ်သာရကို ကျွန်တော်တို့ နားလည်ဖို့ လိုတယ်။"
+      },
+      {
+        "chinese": "我们不能只看表面，还要了解事情的本质。",
+        "pinyin": "Wǒmen bù néng zhǐ kàn biǎomiàn, hái yào liǎojiě shìqing de běnzhì.",
+        "english": "We should not look only at the surface; we must understand the essence of the matter.",
+        "burmese": "အပေါ်ယံကိုပဲ မကြည့်ဘဲ ကိစ္စရဲ့ အနှစ်သာရကိုလည်း နားလည်ရမယ်။"
       }
     ]
   },
@@ -26851,6 +26917,12 @@ const vocabulary=[
         "pinyin": "Nánnǚ xuésheng de bǐlì chàbuduō.",
         "english": "The proportion of male and female students is about the same.",
         "burmese": "ကျောင်းသားနဲ့ ကျောင်းသူ အချိုးအစားက သိပ်မကွာဘူး။"
+      },
+      {
+        "chinese": "这次调查中，男生和女生的人数比例接近一比一。",
+        "pinyin": "Zhè cì diàochá zhōng, nánshēng hé nǚshēng de rénshù bǐlì jiējìn yī bǐ yī.",
+        "english": "In this survey, the ratio of boys to girls is close to one to one.",
+        "burmese": "ဒီစစ်တမ်းမှာ ယောက်ျားလေးနဲ့ မိန်းကလေး အရေအတွက်အချိုးက တစ်ယောက်တစ်ယောက်နီးပါး ဖြစ်တယ်။"
       }
     ]
   },
@@ -26866,6 +26938,12 @@ const vocabulary=[
         "pinyin": "Wǒmen yīnggāi bǐcǐ zūnzhòng.",
         "english": "We should respect each other.",
         "burmese": "ကျွန်တော်တို့ အချင်းချင်း လေးစားသင့်တယ်။"
+      },
+      {
+        "chinese": "好朋友应该彼此信任，也应该互相帮助。",
+        "pinyin": "Hǎo péngyou yīnggāi bǐcǐ xìnrèn, yě yīnggāi hùxiāng bāngzhù.",
+        "english": "Good friends should trust and help each other.",
+        "burmese": "သူငယ်ချင်းကောင်းတွေဟာ တစ်ယောက်ကိုတစ်ယောက် ယုံကြည်ပြီး အပြန်အလှန် ကူညီသင့်တယ်။"
       }
     ]
   },
@@ -26881,6 +26959,12 @@ const vocabulary=[
         "pinyin": "Nǔlì bù yídìng mǎshàng chénggōng, dàn jìnbù shì bìrán de.",
         "english": "Hard work may not bring immediate success, but progress is inevitable.",
         "burmese": "ကြိုးစားမှုက ချက်ချင်းအောင်မြင်မယ်လို့ မဆိုလိုပေမဲ့ တိုးတက်မှုကတော့ မလွဲမသွေ ရှိလာမယ်။"
+      },
+      {
+        "chinese": "如果不及时维护，机器必然会出现问题。",
+        "pinyin": "Rúguǒ bù jíshí wéihù, jīqì bìrán huì chūxiàn wèntí.",
+        "english": "If it is not maintained in time, the machine will inevitably develop problems.",
+        "burmese": "အချိန်မီ ပြုပြင်ထိန်းသိမ်းမှု မလုပ်ရင် စက်မှာ မလွဲမသွေ ပြဿနာပေါ်လာမယ်။"
       }
     ]
   },
@@ -26896,6 +26980,12 @@ const vocabulary=[
         "pinyin": "Yǒu bìyào tíqián yùdìng zuòwèi.",
         "english": "It is necessary to reserve a seat in advance.",
         "burmese": "ထိုင်ခုံကို ကြိုတင်မှာယူဖို့ လိုအပ်တယ်။"
+      },
+      {
+        "chinese": "出发以前，有必要检查一下所有证件。",
+        "pinyin": "Chūfā yǐqián, yǒu bìyào jiǎnchá yíxià suǒyǒu zhèngjiàn.",
+        "english": "Before departure, it is necessary to check all the documents.",
+        "burmese": "မထွက်ခွာခင် စာရွက်စာတမ်းအားလုံးကို စစ်ဆေးဖို့ လိုအပ်တယ်။"
       }
     ]
   },
@@ -26911,6 +27001,12 @@ const vocabulary=[
         "pinyin": "Tā bìjìng háishi ge háizi.",
         "english": "After all, he is still a child.",
         "burmese": "ဘာပဲဖြစ်ဖြစ် သူက ကလေးတစ်ယောက်ပဲ ရှိသေးတယ်။"
+      },
+      {
+        "chinese": "这项工作虽然辛苦，但毕竟能学到很多东西。",
+        "pinyin": "Zhè xiàng gōngzuò suīrán xīnkǔ, dàn bìjìng néng xué dào hěn duō dōngxi.",
+        "english": "Although this job is hard, after all, you can learn a lot from it.",
+        "burmese": "ဒီအလုပ်က ပင်ပန်းပေမဲ့ ဘာပဲဖြစ်ဖြစ် အများကြီး သင်ယူနိုင်တယ်။"
       }
     ]
   },
@@ -26926,6 +27022,12 @@ const vocabulary=[
         "pinyin": "Dài shàng ānquánmào kěyǐ bìmiǎn shòushāng.",
         "english": "Wearing a helmet can help prevent injuries.",
         "burmese": "လုံခြုံရေးဦးထုပ်ဆောင်းခြင်းက ဒဏ်ရာရတာကို ကာကွယ်နိုင်တယ်။"
+      },
+      {
+        "chinese": "为了避免迟到，我们最好提前十分钟出门。",
+        "pinyin": "Wèile bìmiǎn chídào, wǒmen zuìhǎo tíqián shí fēnzhōng chūmén.",
+        "english": "To avoid being late, we had better leave ten minutes early.",
+        "burmese": "နောက်ကျတာကို ရှောင်ဖို့ ဆယ်မိနစ်စောပြီး အိမ်က ထွက်တာ အကောင်းဆုံးပဲ။"
       }
     ]
   },
@@ -26941,6 +27043,12 @@ const vocabulary=[
         "pinyin": "Tā fùzé biānjí zhè běn zázhì.",
         "english": "She is responsible for editing this magazine.",
         "burmese": "ဒီမဂ္ဂဇင်းကို တည်းဖြတ်ဖို့ သူမ တာဝန်ယူထားတယ်။"
+      },
+      {
+        "chinese": "她花了一个星期编辑这本中文教材。",
+        "pinyin": "Tā huā le yí ge xīngqī biānjí zhè běn Zhōngwén jiàocái.",
+        "english": "She spent a week editing this Chinese textbook.",
+        "burmese": "သူမက ဒီတရုတ်စာသင်ရိုးစာအုပ်ကို တည်းဖြတ်ဖို့ တစ်ပတ် အချိန်ယူခဲ့တယ်။"
       }
     ]
   },
@@ -26956,6 +27064,12 @@ const vocabulary=[
         "pinyin": "Guò Chūnjié shí, yǒuxiē dìfang huì fàng biānpào.",
         "english": "During Spring Festival, people set off firecrackers in some places.",
         "burmese": "တရုတ်နှစ်သစ်ကူးကာလမှာ တချို့နေရာတွေမှာ ဗျောက်အိုးဖောက်ကြတယ်။"
+      },
+      {
+        "chinese": "过年时，孩子们在远处听见了鞭炮声。",
+        "pinyin": "Guònián shí, háizimen zài yuǎnchù tīngjiàn le biānpào shēng.",
+        "english": "During the New Year celebrations, the children heard firecrackers in the distance.",
+        "burmese": "နှစ်သစ်ကူးအချိန်မှာ ကလေးတွေက အဝေးက မီးရှူးမီးပန်းသံတွေကို ကြားခဲ့ကြတယ်။"
       }
     ]
   },
@@ -26971,6 +27085,12 @@ const vocabulary=[
         "pinyin": "Rúguǒ nǐ fāngbiàn, míngtiān biàn kěyǐ lái.",
         "english": "If it's convenient for you, you can come tomorrow.",
         "burmese": "မင်းအဆင်ပြေရင် မနက်ဖြန် လာနိုင်တယ်။"
+      },
+      {
+        "chinese": "你若有时间，便可以和我们一起去参观。",
+        "pinyin": "Nǐ ruò yǒu shíjiān, biàn kěyǐ hé wǒmen yìqǐ qù cānguān.",
+        "english": "If you have time, then you can come visit with us.",
+        "burmese": "အချိန်ရှိရင် ကျွန်တော်တို့နဲ့အတူ လာရောက်လေ့လာနိုင်ပါတယ်။"
       }
     ]
   },
@@ -26986,6 +27106,12 @@ const vocabulary=[
         "pinyin": "Xuéshengmen zhèngzài biànlùn zhège wèntí.",
         "english": "The students are debating this issue.",
         "burmese": "ကျောင်းသားတွေ ဒီပြဿနာကို အချေအတင် ဆွေးနွေးနေကြတယ်။"
+      },
+      {
+        "chinese": "同学们分成两组，围绕这个话题展开辩论。",
+        "pinyin": "Tóngxuémen fēn chéng liǎng zǔ, wéirào zhège huàtí zhǎnkāi biànlùn.",
+        "english": "The students split into two groups and held a debate on this topic.",
+        "burmese": "ကျောင်းသားတွေက အဖွဲ့နှစ်ဖွဲ့ခွဲပြီး ဒီအကြောင်းအရာကို အခြေခံကာ ဆွေးနွေးငြင်းခုံခဲ့ကြတယ်။"
       }
     ]
   },
@@ -27001,6 +27127,12 @@ const vocabulary=[
         "pinyin": "Xiě wénzhāng shí yào zhùyì biāodiǎn.",
         "english": "Pay attention to punctuation when writing an article.",
         "burmese": "စာရေးတဲ့အခါ ပုဒ်ဖြတ်ပုဒ်ရပ်တွေကို သတိထားရမယ်။"
+      },
+      {
+        "chinese": "写完作文以后，请仔细检查标点是否正确。",
+        "pinyin": "Xiě wán zuòwén yǐhòu, qǐng zǐxì jiǎnchá biāodiǎn shìfǒu zhèngquè.",
+        "english": "After finishing the composition, carefully check whether the punctuation is correct.",
+        "burmese": "စာစီစာကုံးရေးပြီးရင် ပုဒ်ဖြတ်ပုဒ်ရပ်တွေ မှန်မမှန် သေချာစစ်ဆေးပါ။"
       }
     ]
   },
@@ -27016,6 +27148,12 @@ const vocabulary=[
         "pinyin": "Zhège biāozhì biǎoshì bù néng tíngchē.",
         "english": "This sign indicates that parking is not allowed.",
         "burmese": "ဒီအမှတ်အသားက ကားရပ်ခွင့်မရှိဘူးလို့ ဖော်ပြတယ်။"
+      },
+      {
+        "chinese": "这座古塔是这座城市的重要标志。",
+        "pinyin": "Zhè zuò gǔtǎ shì zhè zuò chéngshì de zhòngyào biāozhì.",
+        "english": "This ancient pagoda is an important landmark of the city.",
+        "burmese": "ဒီရှေးဟောင်းဘုရားစေတီက မြို့ရဲ့ အရေးကြီးတဲ့ အထင်ကရသင်္ကေတတစ်ခု ဖြစ်တယ်။"
       }
     ]
   },
@@ -27031,6 +27169,12 @@ const vocabulary=[
         "pinyin": "Tā bú tài huì biǎodá zìjǐ de gǎnqíng.",
         "english": "He isn't very good at expressing his feelings.",
         "burmese": "သူက ကိုယ့်ခံစားချက်တွေကို ဖော်ပြရာမှာ သိပ်မကျွမ်းကျင်ဘူး။"
+      },
+      {
+        "chinese": "学习外语不仅要会听，还要能够清楚地表达自己的想法。",
+        "pinyin": "Xuéxí wàiyǔ bùjǐn yào huì tīng, hái yào nénggòu qīngchu de biǎodá zìjǐ de xiǎngfǎ.",
+        "english": "When learning a foreign language, you should not only understand but also express your ideas clearly.",
+        "burmese": "နိုင်ငံခြားဘာသာစကား သင်ယူရာမှာ နားလည်ရုံသာမက ကိုယ့်အတွေးအမြင်ကိုလည်း ရှင်းလင်းစွာ ဖော်ပြနိုင်ရမယ်။"
       }
     ]
   },
