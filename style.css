@@ -923,3 +923,40 @@ footer > span {
     height: 21px;
   }
 }
+
+
+/* Vocabulary table: keep English and Burmese columns compact and evenly aligned */
+.vocab-table-wrap table {
+  width: 100%;
+  table-layout: fixed;
+}
+.vocab-table-wrap th,
+.vocab-table-wrap td {
+  padding-left: 12px;
+  padding-right: 12px;
+  vertical-align: middle;
+}
+.vocab-table-wrap th:nth-child(1),
+.vocab-table-wrap td:nth-child(1) { width: 13%; }
+.vocab-table-wrap th:nth-child(2),
+.vocab-table-wrap td:nth-child(2) { width: 17%; }
+.vocab-table-wrap th:nth-child(3),
+.vocab-table-wrap td:nth-child(3) { width: 22%; }
+.vocab-table-wrap th:nth-child(4),
+.vocab-table-wrap td:nth-child(4) { width: 34%; }
+.vocab-table-wrap th:nth-child(5),
+.vocab-table-wrap td:nth-child(5) { width: 14%; }
+.vocab-table-wrap td:nth-child(3),
+.vocab-table-wrap td:nth-child(4) {
+  white-space: normal;
+  overflow-wrap: anywhere;
+  line-height: 1.6;
+}
+@media (max-width: 650px) {
+  .vocab-table-wrap table { min-width: 720px; }
+  .vocab-table-wrap th,
+  .vocab-table-wrap td {
+    padding-left: 10px;
+    padding-right: 10px;
+  }
+}
