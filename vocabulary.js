@@ -30350,6 +30350,12 @@ const vocabulary=[
         "pinyin": "Měitiān zuò tóngyàng de gōngzuò hěn dāndiào.",
         "english": "Doing the same work every day is monotonous.",
         "burmese": "နေ့တိုင်း အလုပ်တစ်မျိုးတည်း လုပ်ရတာ ငြီးငွေ့ဖွယ်ကောင်းတယ်။"
+      },
+      {
+        "chinese": "这份工作内容很单调，每天都做同样的事情。",
+        "pinyin": "Zhè fèn gōngzuò nèiróng hěn dāndiào, měitiān dōu zuò tóngyàng de shìqing.",
+        "english": "The work is monotonous; we do the same things every day.",
+        "burmese": "ဒီအလုပ်ရဲ့ အကြောင်းအရာက ငြီးငွေ့ဖွယ်ကောင်းပြီး နေ့တိုင်း တူညီတဲ့အလုပ်တွေကိုပဲ လုပ်ရတယ်။"
       }
     ]
   },
@@ -30369,6 +30375,12 @@ const vocabulary=[
         "pinyin": "Wǒ xiǎng dāndú gēn nǐ tántan.",
         "english": "I want to talk with you privately.",
         "burmese": "မင်းနဲ့ သီးသန့် စကားပြောချင်တယ်။"
+      },
+      {
+        "chinese": "这件事很重要，我想和你单独谈一谈。",
+        "pinyin": "Zhè jiàn shì hěn zhòngyào, wǒ xiǎng hé nǐ dāndú tán yi tán.",
+        "english": "This matter is important, and I'd like to speak with you privately.",
+        "burmese": "ဒီကိစ္စက အရေးကြီးလို့ မင်းနဲ့ သီးသန့်စကားပြောချင်တယ်။"
       }
     ]
   },
@@ -30388,6 +30400,12 @@ const vocabulary=[
         "pinyin": "Wǒ zài yì jiā zhèngfǔ dānwèi gōngzuò.",
         "english": "I work at a government agency.",
         "burmese": "ကျွန်တော်/ကျွန်မက အစိုးရဌာနတစ်ခုမှာ အလုပ်လုပ်တယ်။"
+      },
+      {
+        "chinese": "请把你的姓名和工作单位写在这张表上。",
+        "pinyin": "Qǐng bǎ nǐ de xìngmíng hé gōngzuò dānwèi xiě zài zhè zhāng biǎo shàng.",
+        "english": "Please write your name and workplace on this form.",
+        "burmese": "ဒီဖောင်ပေါ်မှာ မင်းရဲ့အမည်နဲ့ အလုပ်ဌာနကို ရေးပေးပါ။"
       }
     ]
   },
@@ -30407,6 +30425,12 @@ const vocabulary=[
         "pinyin": "Wǒmen zhù zài sān hào lóu de dì èr dānyuán.",
         "english": "We live in the second unit of Building 3.",
         "burmese": "ကျွန်တော်တို့က အဆောက်အအုံအမှတ် ၃ ရဲ့ ဒုတိယဝင်ပေါက်အပိုင်းမှာ နေတယ်။"
+      },
+      {
+        "chinese": "我们今天学习课本的第三单元。",
+        "pinyin": "Wǒmen jīntiān xuéxí kèběn de dì sān dānyuán.",
+        "english": "Today we are studying the third unit of the textbook.",
+        "burmese": "ဒီနေ့ ကျွန်တော်တို့ သင်ရိုးစာအုပ်ရဲ့ တတိယအခန်းကို သင်ယူကြမယ်။"
       }
     ]
   },
@@ -30426,6 +30450,12 @@ const vocabulary=[
         "pinyin": "Lùshang dǔchē, dānwu le wǒmen de shíjiān.",
         "english": "Traffic delayed us and wasted our time.",
         "burmese": "လမ်းမှာ ကားပိတ်လို့ ကျွန်တော်တို့ရဲ့ အချိန်တွေ နှောင့်နှေးသွားတယ်။"
+      },
+      {
+        "chinese": "路上堵车耽误了时间，我们差点儿迟到。",
+        "pinyin": "Lùshang dǔchē dānwu le shíjiān, wǒmen chàdiǎnr chídào.",
+        "english": "Traffic delayed us, and we were almost late.",
+        "burmese": "လမ်းမှာ ယာဉ်ကြောပိတ်လို့ အချိန်နှောင့်နှေးပြီး ကျွန်တော်တို့ နောက်ကျလုနီးပါး ဖြစ်ခဲ့တယ်။"
       }
     ]
   },
@@ -30445,6 +30475,12 @@ const vocabulary=[
         "pinyin": "Bié zuò dǎnxiǎoguǐ, yǒnggǎn yìdiǎn!",
         "english": "Don't be a coward; be a little braver!",
         "burmese": "သူရဲဘောမကြောင်နဲ့၊ နည်းနည်း သတ္တိရှိပါ။"
+      },
+      {
+        "chinese": "别做胆小鬼，遇到困难要勇敢面对。",
+        "pinyin": "Bié zuò dǎnxiǎoguǐ, yùdào kùnnan yào yǒnggǎn miànduì.",
+        "english": "Don't be a coward; face difficulties bravely.",
+        "burmese": "သူရဲဘောကြောင်သူ မဖြစ်ပါနဲ့၊ အခက်အခဲတွေ့ရင် ရဲရဲဝံ့ဝံ့ ရင်ဆိုင်ပါ။"
       }
     ]
   },
@@ -30464,6 +30500,12 @@ const vocabulary=[
         "pinyin": "Zhè bēi chá tài dàn le, wǒ xiǎng zài jiā yìdiǎn cháyè.",
         "english": "This tea is too weak; I'd like to add a little more tea leaves.",
         "burmese": "ဒီလက်ဖက်ရည်က အရသာအရမ်းပေါ့နေတယ်၊ လက်ဖက်ခြောက် နည်းနည်း ထပ်ထည့်ချင်တယ်။"
+      },
+      {
+        "chinese": "我不喜欢太甜的饮料，这种茶的味道很淡。",
+        "pinyin": "Wǒ bù xǐhuan tài tián de yǐnliào, zhè zhǒng chá de wèidao hěn dàn.",
+        "english": "I don't like overly sweet drinks; this tea has a very light taste.",
+        "burmese": "အချိုများတဲ့ သောက်စရာတွေကို မကြိုက်ဘူး၊ ဒီလက်ဖက်ရည်က အရသာပေါ့တယ်။"
       }
     ]
   },
@@ -30483,6 +30525,12 @@ const vocabulary=[
         "pinyin": "Wǒmen xiǎng liǎojiě dāngdì de wénhuà.",
         "english": "We want to learn about the local culture.",
         "burmese": "ဒေသခံယဉ်ကျေးမှုကို ကျွန်တော်တို့ သိချင်တယ်။"
+      },
+      {
+        "chinese": "到了当地以后，我们先去参观有名的博物馆。",
+        "pinyin": "Dào le dāngdì yǐhòu, wǒmen xiān qù cānguān yǒumíng de bówùguǎn.",
+        "english": "After arriving there, we first visited the famous local museum.",
+        "burmese": "အဲဒီဒေသကို ရောက်ပြီးနောက် နာမည်ကြီးပြတိုက်ကို အရင်သွားလည်ခဲ့ကြတယ်။"
       }
     ]
   },
@@ -30502,6 +30550,12 @@ const vocabulary=[
         "pinyin": "Lù hěn huá, zǒulù shí yào dāngxīn.",
         "english": "The road is slippery, so be careful when walking.",
         "burmese": "လမ်းက ချော်နေတယ်၊ လမ်းလျှောက်တဲ့အခါ သတိထားပါ။"
+      },
+      {
+        "chinese": "地上有水，走路的时候请当心。",
+        "pinyin": "Dìshang yǒu shuǐ, zǒulù de shíhou qǐng dāngxīn.",
+        "english": "There is water on the floor; please be careful when walking.",
+        "burmese": "ကြမ်းပြင်မှာ ရေရှိလို့ လမ်းလျှောက်တဲ့အခါ သတိထားပါ။"
       }
     ]
   },
@@ -30521,6 +30575,12 @@ const vocabulary=[
         "pinyin": "Qǐng bú yào dǎng zhù ménkǒu.",
         "english": "Please don't block the doorway.",
         "burmese": "ကျေးဇူးပြုပြီး တံခါးဝကို မပိတ်ဆို့ပါနဲ့။"
+      },
+      {
+        "chinese": "前面有人挡住了路，我们暂时过不去。",
+        "pinyin": "Qiánmiàn yǒu rén dǎngzhù le lù, wǒmen zànshí guò bu qù.",
+        "english": "Someone is blocking the road ahead, so we can't get through for now.",
+        "burmese": "ရှေ့မှာ လူတစ်ယောက်က လမ်းကို ပိတ်ထားလို့ လောလောဆယ် ဖြတ်သွားလို့မရဘူး။"
       }
     ]
   },
@@ -30540,6 +30600,12 @@ const vocabulary=[
         "pinyin": "Zhè bù diànyǐng shì yóu yí wèi niánqīng dǎoyǎn pāishè de.",
         "english": "This film was made by a young director.",
         "burmese": "ဒီရုပ်ရှင်ကို ဒါရိုက်တာငယ်တစ်ဦးက ရိုက်ကူးထားတာပါ။"
+      },
+      {
+        "chinese": "这部电影的导演曾经获得过国际奖项。",
+        "pinyin": "Zhè bù diànyǐng de dǎoyǎn céngjīng huòdé guo guójì jiǎngxiàng.",
+        "english": "The director of this film has won international awards.",
+        "burmese": "ဒီရုပ်ရှင်ရဲ့ ဒါရိုက်တာဟာ နိုင်ငံတကာဆုတွေ ရရှိဖူးတယ်။"
       }
     ]
   },
@@ -30559,6 +30625,12 @@ const vocabulary=[
         "pinyin": "Cūxīn de jiàshǐ kěnéng dǎozhì jiāotōng shìgù.",
         "english": "Careless driving may cause traffic accidents.",
         "burmese": "သတိမထားဘဲ မောင်းနှင်ခြင်းက ယာဉ်မတော်တဆမှုတွေ ဖြစ်စေနိုင်တယ်။"
+      },
+      {
+        "chinese": "缺乏沟通可能会导致很多误会。",
+        "pinyin": "Quēfá gōutōng kěnéng huì dǎozhì hěn duō wùhuì.",
+        "english": "A lack of communication may lead to many misunderstandings.",
+        "burmese": "ဆက်သွယ်ပြောဆိုမှု မရှိခြင်းက နားလည်မှုလွဲမှားတာတွေ အများကြီး ဖြစ်စေနိုင်တယ်။"
       }
     ]
   },
@@ -30578,6 +30650,12 @@ const vocabulary=[
         "pinyin": "Zhège guójiā yóu xǔduō měilì de dǎoyǔ zǔchéng.",
         "english": "This country consists of many beautiful islands.",
         "burmese": "ဒီနိုင်ငံကို လှပတဲ့ ကျွန်းများစွာနဲ့ ဖွဲ့စည်းထားတယ်။"
+      },
+      {
+        "chinese": "这片海域有许多美丽的小岛屿。",
+        "pinyin": "Zhè piàn hǎiyù yǒu xǔduō měilì de xiǎo dǎoyǔ.",
+        "english": "There are many beautiful small islands in this sea area.",
+        "burmese": "ဒီပင်လယ်ရေပြင်မှာ လှပတဲ့ ကျွန်းငယ်လေးတွေ အများကြီး ရှိတယ်။"
       }
     ]
   },
@@ -30597,6 +30675,12 @@ const vocabulary=[
         "pinyin": "Jīntiān zhēn dǎoméi, chūmén jiù xiàyǔ le.",
         "english": "I'm really unlucky today; it started raining as soon as I went out.",
         "burmese": "ဒီနေ့ တကယ်ကံမကောင်းဘူး၊ အပြင်ထွက်တာနဲ့ မိုးရွာလာတယ်။"
+      },
+      {
+        "chinese": "今天真倒霉，刚出门就遇到了大雨。",
+        "pinyin": "Jīntiān zhēn dǎoméi, gāng chūmén jiù yùdào le dà yǔ.",
+        "english": "I'm really unlucky today; it started pouring as soon as I went out.",
+        "burmese": "ဒီနေ့ တကယ်ကံမကောင်းဘူး၊ အိမ်ကထွက်ထွက်ချင်း မိုးသည်းထန်စွာ ရွာလာတယ်။"
       }
     ]
   },
@@ -30616,6 +30700,12 @@ const vocabulary=[
         "pinyin": "Wǒmen xiàwǔ sān diǎn dàodá Běijīng.",
         "english": "We will arrive in Beijing at three in the afternoon.",
         "burmese": "ကျွန်တော်တို့ ညနေသုံးနာရီမှာ ပေကျင်းကို ရောက်မယ်။"
+      },
+      {
+        "chinese": "火车预计晚上八点到达车站。",
+        "pinyin": "Huǒchē yùjì wǎnshang bā diǎn dàodá chēzhàn.",
+        "english": "The train is expected to arrive at the station at eight tonight.",
+        "burmese": "ရထားက ဒီည ရှစ်နာရီမှာ ဘူတာကို ရောက်မယ်လို့ ခန့်မှန်းထားတယ်။"
       }
     ]
   },
@@ -30635,6 +30725,12 @@ const vocabulary=[
         "pinyin": "Chéngshí shì yì zhǒng zhòngyào de dàodé pǐnzhì.",
         "english": "Honesty is an important moral quality.",
         "burmese": "ရိုးသားမှုဟာ အရေးကြီးတဲ့ ကိုယ်ကျင့်တရားဆိုင်ရာ အရည်အသွေးတစ်ခု ဖြစ်တယ်။"
+      },
+      {
+        "chinese": "一个人应该遵守社会道德，尊重别人。",
+        "pinyin": "Yí ge rén yīnggāi zūnshǒu shèhuì dàodé, zūnzhòng biérén.",
+        "english": "A person should follow social ethics and respect others.",
+        "burmese": "လူတစ်ယောက်ဟာ လူမှုကျင့်ဝတ်ကို လိုက်နာပြီး တခြားသူတွေကို လေးစားသင့်တယ်။"
       }
     ]
   },
@@ -30654,6 +30750,12 @@ const vocabulary=[
         "pinyin": "Nǐ shuō de hěn yǒu dàolǐ.",
         "english": "What you said makes a lot of sense.",
         "burmese": "မင်းပြောတာ အကြောင်းအရာကျပြီး အဓိပ္ပာယ်ရှိတယ်။"
+      },
+      {
+        "chinese": "他说的道理很简单，但是值得我们认真思考。",
+        "pinyin": "Tā shuō de dàolǐ hěn jiǎndān, dànshì zhídé wǒmen rènzhēn sīkǎo.",
+        "english": "The point he made is simple, but worth thinking about carefully.",
+        "burmese": "သူပြောတဲ့ အကြောင်းအရာက ရိုးရှင်းပေမဲ့ ကျွန်တော်တို့ သေချာစဉ်းစားသင့်တယ်။"
       }
     ]
   },
@@ -30673,6 +30775,12 @@ const vocabulary=[
         "pinyin": "Qǐng xiān dào qiántái dēngjì.",
         "english": "Please register at the front desk first.",
         "burmese": "ကျေးဇူးပြုပြီး အရင်ဆုံး ဧည့်ကြိုကောင်တာမှာ စာရင်းသွင်းပါ။"
+      },
+      {
+        "chinese": "入住酒店以前，请先到前台登记。",
+        "pinyin": "Rùzhù jiǔdiàn yǐqián, qǐng xiān dào qiántái dēngjì.",
+        "english": "Before checking into the hotel, please register at the front desk.",
+        "burmese": "ဟိုတယ်မှာ တည်းခိုမဝင်ခင် ဧည့်ကြိုကောင်တာမှာ အရင်စာရင်းသွင်းပါ။"
       }
     ]
   },
@@ -30692,6 +30800,12 @@ const vocabulary=[
         "pinyin": "Wǒ zài chēzhàn děngdài péngyou.",
         "english": "I'm waiting for a friend at the station.",
         "burmese": "ကျွန်တော်/ကျွန်မ ဘူတာရုံမှာ သူငယ်ချင်းကို စောင့်နေတယ်။"
+      },
+      {
+        "chinese": "我们在机场等待了两个小时，飞机才起飞。",
+        "pinyin": "Wǒmen zài jīchǎng děngdài le liǎng ge xiǎoshí, fēijī cái qǐfēi.",
+        "english": "We waited at the airport for two hours before the plane took off.",
+        "burmese": "လေယာဉ်မထွက်ခင် ကျွန်တော်တို့ လေဆိပ်မှာ နှစ်နာရီ စောင့်ခဲ့ရတယ်။"
       }
     ]
   },
@@ -30711,6 +30825,12 @@ const vocabulary=[
         "pinyin": "Sān jiā èr děngyú wǔ.",
         "english": "Three plus two equals five.",
         "burmese": "သုံးပေါင်းနှစ်သည် ငါးနှင့် ညီမျှသည်။"
+      },
+      {
+        "chinese": "每天坚持练习十分钟，等于一年练习了很多个小时。",
+        "pinyin": "Měitiān jiānchí liànxí shí fēnzhōng, děngyú yì nián liànxí le hěn duō ge xiǎoshí.",
+        "english": "Practicing for ten minutes every day adds up to many hours in a year.",
+        "burmese": "နေ့တိုင်း ဆယ်မိနစ် လေ့ကျင့်တာဟာ တစ်နှစ်အတွင်း နာရီပေါင်းများစွာ လေ့ကျင့်တာနဲ့ ညီမျှတယ်။"
       }
     ]
   },
@@ -30729,6 +30849,12 @@ const vocabulary=[
         "chinese": "雨水一滴一滴地从屋檐上落下来。",
         "pinyin": "Yǔshuǐ yì dī yì dī de cóng wūyán shàng luò xiàlái.",
         "english": "Raindrops are falling one by one from the roof.",
+        "burmese": "မိုးရေစက်တွေက အမိုးစွန်းကနေ တစ်စက်ပြီးတစ်စက် ကျလာတယ်။"
+      },
+      {
+        "chinese": "雨水从屋檐上一滴一滴地落下来。",
+        "pinyin": "Yǔshuǐ cóng wūyán shàng yì dī yì dī de luò xiàlai.",
+        "english": "Raindrops fell one by one from the roof edge.",
         "burmese": "မိုးရေစက်တွေက အမိုးစွန်းကနေ တစ်စက်ပြီးတစ်စက် ကျလာတယ်။"
       }
     ]
@@ -30749,6 +30875,12 @@ const vocabulary=[
         "pinyin": "Zhè běn shū díquè hěn yǒu yìsi.",
         "english": "This book is indeed very interesting.",
         "burmese": "ဒီစာအုပ်က တကယ်ပဲ စိတ်ဝင်စားဖို့ကောင်းတယ်။"
+      },
+      {
+        "chinese": "这家餐厅的服务的确比以前好多了。",
+        "pinyin": "Zhè jiā cāntīng de fúwù díquè bǐ yǐqián hǎo duō le.",
+        "english": "The service at this restaurant really is much better than before.",
+        "burmese": "ဒီစားသောက်ဆိုင်ရဲ့ ဝန်ဆောင်မှုက အရင်ကထက် တကယ်ပဲ အများကြီး ပိုကောင်းလာတယ်။"
       }
     ]
   },
@@ -30768,6 +30900,12 @@ const vocabulary=[
         "pinyin": "Wǒmen yīnggāi zūnzhòng duìshǒu, ér bú shì bǎ tāmen dàngchéng dírén.",
         "english": "We should respect our opponents rather than treat them as enemies.",
         "burmese": "ပြိုင်ဘက်တွေကို ရန်သူလို့ သဘောမထားဘဲ လေးစားသင့်တယ်။"
+      },
+      {
+        "chinese": "面对强大的敌人，他们仍然保持冷静。",
+        "pinyin": "Miànduì qiángdà de dírén, tāmen réngrán bǎochí lěngjìng.",
+        "english": "They remained calm in the face of a powerful enemy.",
+        "burmese": "အားကောင်းတဲ့ ရန်သူကို ရင်ဆိုင်ရပေမဲ့ သူတို့ စိတ်တည်ငြိမ်မှုကို ထိန်းထားနိုင်ခဲ့တယ်။"
       }
     ]
   },
@@ -30787,6 +30925,12 @@ const vocabulary=[
         "pinyin": "Zhè jiā cāntīng de Běijīng kǎoyā hěn dìdao.",
         "english": "The Peking duck at this restaurant is very authentic.",
         "burmese": "ဒီစားသောက်ဆိုင်ရဲ့ ပေကျင်းဘဲကင်က စစ်မှန်တဲ့ ဒေသရိုးရာအရသာရှိတယ်။"
+      },
+      {
+        "chinese": "这家店做的北京菜味道很地道。",
+        "pinyin": "Zhè jiā diàn zuò de Běijīng cài wèidao hěn dìdao.",
+        "english": "The Beijing dishes at this restaurant taste very authentic.",
+        "burmese": "ဒီဆိုင်က ချက်တဲ့ ပေကျင်းအစားအစာတွေဟာ ဒေသရိုးရာအရသာ စစ်စစ်ရှိတယ်။"
       }
     ]
   },
@@ -30806,6 +30950,12 @@ const vocabulary=[
         "pinyin": "Wǒ duì Zhōngguó dìlǐ hěn gǎn xìngqù.",
         "english": "I'm very interested in China's geography.",
         "burmese": "ကျွန်တော်/ကျွန်မ တရုတ်နိုင်ငံရဲ့ ပထဝီဝင်ကို အလွန်စိတ်ဝင်စားတယ်။"
+      },
+      {
+        "chinese": "学习地理可以帮助我们了解不同国家的自然环境。",
+        "pinyin": "Xuéxí dìlǐ kěyǐ bāngzhù wǒmen liǎojiě bùtóng guójiā de zìrán huánjìng.",
+        "english": "Studying geography helps us understand the natural environments of different countries.",
+        "burmese": "ပထဝီဝင်ကို လေ့လာခြင်းက နိုင်ငံအသီးသီးရဲ့ သဘာဝပတ်ဝန်းကျင်ကို နားလည်စေတယ်။"
       }
     ]
   },
@@ -30825,6 +30975,12 @@ const vocabulary=[
         "pinyin": "Zhège dìqū dōngtiān jīngcháng xià xuě.",
         "english": "It often snows in this region in winter.",
         "burmese": "ဒီဒေသမှာ ဆောင်းရာသီဆိုရင် မကြာခဏ နှင်းကျတယ်။"
+      },
+      {
+        "chinese": "这个地区的气候比较温暖，适合种植水果。",
+        "pinyin": "Zhège dìqū de qìhòu bǐjiào wēnnuǎn, shìhé zhòngzhí shuǐguǒ.",
+        "english": "The climate in this region is relatively warm and suitable for growing fruit.",
+        "burmese": "ဒီဒေသရဲ့ ရာသီဥတုက အတော်နွေးထွေးပြီး သစ်သီးစိုက်ပျိုးဖို့ သင့်တော်တယ်။"
       }
     ]
   },
@@ -30844,6 +31000,12 @@ const vocabulary=[
         "pinyin": "Kètīng lǐ pūzhe yí kuài hóngsè dìtǎn.",
         "english": "There is a red carpet laid in the living room.",
         "burmese": "ဧည့်ခန်းထဲမှာ အနီရောင်ကော်ဇောတစ်ချပ် ခင်းထားတယ်။"
+      },
+      {
+        "chinese": "请进门前脱鞋，不要把泥土带到地毯上。",
+        "pinyin": "Qǐng jìn mén qián tuō xié, bú yào bǎ nítǔ dài dào dìtǎn shàng.",
+        "english": "Please take off your shoes before entering so you don't get dirt on the carpet.",
+        "burmese": "အိမ်ထဲမဝင်ခင် ဖိနပ်ချွတ်ပြီး ကော်ဇောပေါ်ကို ရွှံ့မပေစေပါနဲ့။"
       }
     ]
   },
@@ -30863,6 +31025,12 @@ const vocabulary=[
         "pinyin": "Jiàoyù zài shèhuì fāzhǎn zhōng zhànyǒu zhòngyào dìwèi.",
         "english": "Education holds an important position in social development.",
         "burmese": "လူမှုဖွံ့ဖြိုးတိုးတက်မှုမှာ ပညာရေးက အရေးကြီးတဲ့ အခန်းကဏ္ဍရှိတယ်။"
+      },
+      {
+        "chinese": "随着经验增加，他在公司的地位也提高了。",
+        "pinyin": "Suízhe jīngyàn zēngjiā, tā zài gōngsī de dìwèi yě tígāo le.",
+        "english": "As his experience grew, his position in the company also improved.",
+        "burmese": "အတွေ့အကြုံ တိုးလာတာနဲ့အမျှ ကုမ္ပဏီထဲက သူ့ရဲ့ရာထူးအဆင့်အတန်းလည်း မြင့်တက်လာတယ်။"
       }
     ]
   },
@@ -30882,6 +31050,12 @@ const vocabulary=[
         "pinyin": "Dìzhèn fāshēng hòu, dàjiā yào bǎochí lěngjìng.",
         "english": "After an earthquake occurs, everyone should stay calm.",
         "burmese": "ငလျင်လှုပ်ပြီးနောက် လူတိုင်း စိတ်အေးအေးထားရမယ်။"
+      },
+      {
+        "chinese": "地震发生时，大家应该立刻离开危险的建筑物。",
+        "pinyin": "Dìzhèn fāshēng shí, dàjiā yīnggāi lìkè líkāi wēixiǎn de jiànzhùwù.",
+        "english": "When an earthquake occurs, everyone should leave dangerous buildings immediately.",
+        "burmese": "ငလျင်လှုပ်တဲ့အခါ လူတိုင်း အန္တရာယ်ရှိတဲ့ အဆောက်အအုံတွေကနေ ချက်ချင်း ထွက်ခွာသင့်တယ်။"
       }
     ]
   },
@@ -30901,6 +31075,12 @@ const vocabulary=[
         "pinyin": "Qǐng bǎ nà fèn wénjiàn dì gěi wǒ.",
         "english": "Please pass that document to me.",
         "burmese": "ကျေးဇူးပြုပြီး အဲဒီစာရွက်စာတမ်းကို ကျွန်တော့်/ကျွန်မဆီ လက်ဆင့်ကမ်းပေးပါ။"
+      },
+      {
+        "chinese": "请把这份文件递给坐在门口的老师。",
+        "pinyin": "Qǐng bǎ zhè fèn wénjiàn dì gěi zuò zài ménkǒu de lǎoshī.",
+        "english": "Please pass this document to the teacher sitting by the door.",
+        "burmese": "ဒီစာရွက်စာတမ်းကို တံခါးနားမှာ ထိုင်နေတဲ့ ဆရာ့ဆီ လက်ဆင့်ကမ်းပေးပါ။"
       }
     ]
   },
@@ -30920,6 +31100,12 @@ const vocabulary=[
         "pinyin": "Xiàwǔ wǒmen yìqǐ chī diǎnxin ba.",
         "english": "Let's have some snacks together this afternoon.",
         "burmese": "ဒီနေ့ညနေပိုင်းမှာ အတူတူ အဆာပြေမုန့်စားကြရအောင်။"
+      },
+      {
+        "chinese": "下午茶时间，我们准备了水果和一些点心。",
+        "pinyin": "Xiàwǔchá shíjiān, wǒmen zhǔnbèi le shuǐguǒ hé yìxiē diǎnxin.",
+        "english": "For afternoon tea, we prepared fruit and some snacks.",
+        "burmese": "နေ့လယ်ခင်း လက်ဖက်ရည်သောက်ချိန်အတွက် သစ်သီးနဲ့ မုန့်ပဲသရေစာတချို့ ပြင်ဆင်ထားတယ်။"
       }
     ]
   },
@@ -30939,6 +31125,12 @@ const vocabulary=[
         "pinyin": "Wǒ de shǒujī diànchí kuài méi diàn le.",
         "english": "My phone battery is almost dead.",
         "burmese": "ကျွန်တော့်/ကျွန်မ ဖုန်းဘက်ထရီ ကုန်လုနီးပါး ဖြစ်နေပြီ။"
+      },
+      {
+        "chinese": "遥控器没电了，你能帮我换一节电池吗？",
+        "pinyin": "Yáokòngqì méi diàn le, nǐ néng bāng wǒ huàn yì jié diànchí ma?",
+        "english": "The remote has run out of power. Can you help me replace the battery?",
+        "burmese": "အဝေးထိန်းခလုတ်မှာ ဘက်ထရီကုန်သွားပြီ၊ ဘက်ထရီတစ်လုံး လဲပေးနိုင်မလား။"
       }
     ]
   },
@@ -30958,6 +31150,12 @@ const vocabulary=[
         "pinyin": "Wǒ měitiān zǎoshang tīng zhège diàntái de xīnwén.",
         "english": "I listen to the news on this radio station every morning.",
         "burmese": "ကျွန်တော်/ကျွန်မ မနက်တိုင်း ဒီရေဒီယိုအသံလွှင့်ဌာနရဲ့ သတင်းကို နားထောင်တယ်။"
+      },
+      {
+        "chinese": "我每天早上都听这个电台的新闻节目。",
+        "pinyin": "Wǒ měitiān zǎoshang dōu tīng zhège diàntái de xīnwén jiémù.",
+        "english": "I listen to this radio station's news program every morning.",
+        "burmese": "မနက်တိုင်း ဒီရေဒီယိုအသံလွှင့်ဌာနရဲ့ သတင်းအစီအစဉ်ကို နားထောင်တယ်။"
       }
     ]
   },
@@ -30977,6 +31175,12 @@ const vocabulary=[
         "pinyin": "Yéye xǐhuan zài hébiān diào yú.",
         "english": "Grandpa likes fishing by the river.",
         "burmese": "အဘိုးက မြစ်ကမ်းဘေးမှာ ငါးမျှားရတာ ကြိုက်တယ်။"
+      },
+      {
+        "chinese": "爷爷喜欢周末去河边钓鱼。",
+        "pinyin": "Yéye xǐhuan zhōumò qù hébiān diàoyú.",
+        "english": "Grandpa likes going fishing by the river on weekends.",
+        "burmese": "အဘိုးက စနေ၊ တနင်္ဂနွေတွေမှာ မြစ်ကမ်းဘေးသွားပြီး ငါးမျှားရတာ ကြိုက်တယ်။"
       }
     ]
   },
@@ -30996,6 +31200,12 @@ const vocabulary=[
         "pinyin": "Tā tóu shàng dàizhe yì dǐng màozi.",
         "english": "He is wearing a hat on his head.",
         "burmese": "သူ့ခေါင်းပေါ်မှာ ဦးထုပ်တစ်လုံး ဆောင်းထားတယ်။"
+      },
+      {
+        "chinese": "这顶帽子是朋友送给我的生日礼物。",
+        "pinyin": "Zhè dǐng màozi shì péngyou sòng gěi wǒ de shēngrì lǐwù.",
+        "english": "This hat was a birthday present from a friend.",
+        "burmese": "ဒီဦးထုပ်က သူငယ်ချင်းတစ်ယောက် ပေးတဲ့ မွေးနေ့လက်ဆောင်ပါ။"
       }
     ]
   },
@@ -31015,6 +31225,12 @@ const vocabulary=[
         "pinyin": "Háizimen zhèngzài kàn yí bù yǒuqù de dònghuàpiàn.",
         "english": "The children are watching an interesting cartoon.",
         "burmese": "ကလေးတွေက စိတ်ဝင်စားစရာကောင်းတဲ့ ကာတွန်းရုပ်ရှင်တစ်ကားကို ကြည့်နေကြတယ်。"
+      },
+      {
+        "chinese": "小时候，我最喜欢和弟弟一起看动画片。",
+        "pinyin": "Xiǎoshíhou, wǒ zuì xǐhuan hé dìdi yìqǐ kàn dònghuàpiàn.",
+        "english": "When I was little, I liked watching cartoons with my younger brother most.",
+        "burmese": "ငယ်ငယ်တုန်းက ညီလေးနဲ့အတူ ကာတွန်းရုပ်ရှင်ကြည့်ရတာကို အကြိုက်ဆုံးပဲ။"
       }
     ]
   },
@@ -31034,6 +31250,12 @@ const vocabulary=[
         "pinyin": "Tiānqì tài lěng, shuǐ dōu dòng chéng bīng le.",
         "english": "It's so cold that the water has frozen into ice.",
         "burmese": "ရာသီဥတု အရမ်းအေးလို့ ရေတွေတောင် ရေခဲဖြစ်သွားတယ်။"
+      },
+      {
+        "chinese": "天气太冷了，湖面上的水都冻住了。",
+        "pinyin": "Tiānqì tài lěng le, húmiàn shàng de shuǐ dōu dòngzhù le.",
+        "english": "It was so cold that the water on the lake froze.",
+        "burmese": "ရာသီဥတု အရမ်းအေးလို့ ရေကန်မျက်နှာပြင်ပေါ်က ရေတွေ အားလုံး အေးခဲသွားတယ်။"
       }
     ]
   },
@@ -31053,6 +31275,12 @@ const vocabulary=[
         "pinyin": "Xiǎo tùzi duǒ jìn le yí ge dòng lǐ.",
         "english": "The little rabbit hid in a hole.",
         "burmese": "ယုန်လေးက အပေါက်တစ်ပေါက်ထဲ ဝင်ပုန်းသွားတယ်။"
+      },
+      {
+        "chinese": "这只兔子躲进洞里，不肯出来。",
+        "pinyin": "Zhè zhī tùzi duǒ jìn dòng lǐ, bù kěn chūlai.",
+        "english": "The rabbit hid in the hole and refused to come out.",
+        "burmese": "ဒီယုန်က တွင်းထဲကို ပုန်းဝင်သွားပြီး အပြင်မထွက်ချင်ဘူး။"
       }
     ]
   },
@@ -31072,6 +31300,12 @@ const vocabulary=[
         "pinyin": "Wǒ wǎnshang xǐhuan chī dòufu tāng.",
         "english": "I like eating tofu soup in the evening.",
         "burmese": "ညဘက်မှာ တို့ဖူးဟင်းချို စားရတာ ကြိုက်တယ်။"
+      },
+      {
+        "chinese": "妈妈用新鲜的豆腐做了一道汤。",
+        "pinyin": "Māma yòng xīnxiān de dòufu zuò le yí dào tāng.",
+        "english": "Mom made a soup using fresh tofu.",
+        "burmese": "အမေက တို့ဖူးလတ်လတ်ဆတ်ဆတ်နဲ့ ဟင်းချိုတစ်မျိုး ချက်ခဲ့တယ်။"
       }
     ]
   },
@@ -31091,6 +31325,12 @@ const vocabulary=[
         "pinyin": "Dìdi jiǎng le yí ge xiàohua, bǎ dàjiā dōu dòu xiào le.",
         "english": "My younger brother told a joke and made everyone laugh.",
         "burmese": "ညီလေးက ဟာသတစ်ခုပြောလို့ အားလုံးကို ရယ်မောစေခဲ့တယ်။"
+      },
+      {
+        "chinese": "弟弟讲了一个笑话，把大家都逗笑了。",
+        "pinyin": "Dìdi jiǎng le yí ge xiàohua, bǎ dàjiā dōu dòu xiào le.",
+        "english": "My younger brother told a joke that made everyone laugh.",
+        "burmese": "ညီလေးက ဟာသတစ်ခု ပြောပြီး အားလုံးကို ရယ်မောစေခဲ့တယ်။"
       }
     ]
   },
@@ -31110,6 +31350,12 @@ const vocabulary=[
         "pinyin": "Tā yǐjīng nénggòu dúlì wánchéng zhè xiàng gōngzuò.",
         "english": "She can already complete this task independently.",
         "burmese": "သူမက ဒီအလုပ်ကို ကိုယ်တိုင် လွတ်လပ်စွာ ပြီးမြောက်အောင် လုပ်နိုင်နေပြီ။"
+      },
+      {
+        "chinese": "孩子长大以后，应该学会独立生活。",
+        "pinyin": "Háizi zhǎng dà yǐhòu, yīnggāi xuéhuì dúlì shēnghuó.",
+        "english": "When children grow up, they should learn to live independently.",
+        "burmese": "ကလေးတွေ ကြီးပြင်းလာတဲ့အခါ ကိုယ်ပိုင်ရပ်တည်ပြီး နေထိုင်တတ်ဖို့ သင်ယူသင့်တယ်။"
       }
     ]
   },
@@ -31129,6 +31375,12 @@ const vocabulary=[
         "pinyin": "Zhè zuò chéngshì yǒu dútè de wénhuà.",
         "english": "This city has a unique culture.",
         "burmese": "ဒီမြို့မှာ ထူးခြားတဲ့ ယဉ်ကျေးမှုရှိတယ်။"
+      },
+      {
+        "chinese": "这家咖啡馆的装修风格非常独特。",
+        "pinyin": "Zhè jiā kāfēiguǎn de zhuāngxiū fēnggé fēicháng dútè.",
+        "english": "The décor style of this café is very unique.",
+        "burmese": "ဒီကော်ဖီဆိုင်ရဲ့ အတွင်းအပြင်အလှဆင်ပုံစံက အလွန်ထူးခြားတယ်။"
       }
     ]
   },
@@ -31148,6 +31400,12 @@ const vocabulary=[
         "pinyin": "Wǒmen yìqǐ dùguò le yí ge yúkuài de zhōumò.",
         "english": "We spent a pleasant weekend together.",
         "burmese": "ကျွန်တော်တို့ အတူတူ ပျော်ရွှင်စရာကောင်းတဲ့ စနေ၊ တနင်္ဂနွေကို ဖြတ်သန်းခဲ့ကြတယ်။"
+      },
+      {
+        "chinese": "我们在海边度过了一个愉快的周末。",
+        "pinyin": "Wǒmen zài hǎibiān dùguò le yí ge yúkuài de zhōumò.",
+        "english": "We spent a pleasant weekend by the sea.",
+        "burmese": "ပင်လယ်ကမ်းခြေမှာ ပျော်ရွှင်စရာ စနေ၊ တနင်္ဂနွေတစ်ရက်ကို ကျွန်တော်တို့ ဖြတ်သန်းခဲ့တယ်။"
       }
     ]
   },
@@ -31167,6 +31425,12 @@ const vocabulary=[
         "pinyin": "Zhè gēn shéngzi duàn le, bù néng yòng le.",
         "english": "This rope is broken and can no longer be used.",
         "burmese": "ဒီကြိုး ပြတ်သွားပြီ၊ သုံးလို့မရတော့ဘူး။"
+      },
+      {
+        "chinese": "因为暴风雨，村里的电线断了。",
+        "pinyin": "Yīnwèi bàofēngyǔ, cūn lǐ de diànxiàn duàn le.",
+        "english": "The village's power lines broke because of the storm.",
+        "burmese": "မုန်တိုင်းကြောင့် ရွာထဲက လျှပ်စစ်ကြိုးတွေ ပြတ်တောက်သွားတယ်။"
       }
     ]
   },
@@ -31186,6 +31450,12 @@ const vocabulary=[
         "pinyin": "Zhuōzi shàng duīzhe hěn duō shū.",
         "english": "A lot of books are piled on the table.",
         "burmese": "စားပွဲပေါ်မှာ စာအုပ်တွေ အများကြီး ပုံနေတယ်။"
+      },
+      {
+        "chinese": "门口堆着很多纸箱，记得把它们整理好。",
+        "pinyin": "Ménkǒu duīzhe hěn duō zhǐxiāng, jìde bǎ tāmen zhěnglǐ hǎo.",
+        "english": "Many cardboard boxes are piled by the door; remember to organize them.",
+        "burmese": "တံခါးဝမှာ ကတ်ထူပုံးတွေ အများကြီး ပုံနေတယ်၊ စနစ်တကျ စီထားဖို့ မမေ့နဲ့။"
       }
     ]
   },
@@ -31205,6 +31475,12 @@ const vocabulary=[
         "pinyin": "Bǎ zhè liǎng zhǒng fāngfǎ duìbǐ yíxià, jiù néng kànchū qūbié.",
         "english": "Compare these two methods and you'll see the difference.",
         "burmese": "ဒီနည်းလမ်းနှစ်ခုကို နှိုင်းယှဉ်ကြည့်ရင် ကွာခြားချက်ကို သိနိုင်တယ်။"
+      },
+      {
+        "chinese": "把这两种方法对比一下，就能看出它们的区别。",
+        "pinyin": "Bǎ zhè liǎng zhǒng fāngfǎ duìbǐ yíxià, jiù néng kàn chū tāmen de qūbié.",
+        "english": "Compare these two methods and you can see the differences.",
+        "burmese": "ဒီနည်းလမ်းနှစ်ခုကို နှိုင်းယှဉ်ကြည့်ရင် ကွာခြားချက်တွေကို သိနိုင်တယ်။"
       }
     ]
   },
@@ -31224,6 +31500,12 @@ const vocabulary=[
         "pinyin": "Wǒmen yīnggāi gōngpíng de duìdài měi yí ge rén.",
         "english": "We should treat everyone fairly.",
         "burmese": "လူတိုင်းကို မျှမျှတတ ဆက်ဆံသင့်တယ်။"
+      },
+      {
+        "chinese": "我们应该公平地对待每一位学生。",
+        "pinyin": "Wǒmen yīnggāi gōngpíng de duìdài měi yí wèi xuésheng.",
+        "english": "We should treat every student fairly.",
+        "burmese": "ကျောင်းသားတိုင်းကို တရားမျှတစွာ ဆက်ဆံသင့်တယ်။"
       }
     ]
   },
@@ -31243,6 +31525,12 @@ const vocabulary=[
         "pinyin": "Tánhuà shí yào rènzhēn tīng duìfāng shuō shénme.",
         "english": "When talking, listen carefully to what the other person says.",
         "burmese": "စကားပြောတဲ့အခါ တစ်ဖက်လူ ဘာပြောတယ်ဆိုတာ သေချာနားထောင်ပါ။"
+      },
+      {
+        "chinese": "如果听不清楚，可以请对方再说一遍。",
+        "pinyin": "Rúguǒ tīng bu qīngchu, kěyǐ qǐng duìfāng zài shuō yí biàn.",
+        "english": "If you can't hear clearly, you can ask the other person to repeat it.",
+        "burmese": "ရှင်းရှင်းလင်းလင်း မကြားရရင် တစ်ဖက်လူကို ထပ်ပြောပေးဖို့ တောင်းဆိုနိုင်တယ်။"
       }
     ]
   },
@@ -31262,6 +31550,12 @@ const vocabulary=[
         "pinyin": "Zhè cì bǐsài de duìshǒu fēicháng qiáng.",
         "english": "The opponent in this competition is very strong.",
         "burmese": "ဒီတစ်ကြိမ်ပြိုင်ပွဲရဲ့ ပြိုင်ဘက်က အရမ်းတော်တယ်။"
+      },
+      {
+        "chinese": "这次比赛的对手实力很强，我们要认真准备。",
+        "pinyin": "Zhè cì bǐsài de duìshǒu shílì hěn qiáng, wǒmen yào rènzhēn zhǔnbèi.",
+        "english": "Our opponent in this competition is strong, so we must prepare carefully.",
+        "burmese": "ဒီပြိုင်ပွဲမှာ ပြိုင်ဘက်က အရမ်းတော်လို့ ကျွန်တော်တို့ သေချာပြင်ဆင်ရမယ်။"
       }
     ]
   },
@@ -31281,6 +31575,12 @@ const vocabulary=[
         "pinyin": "Tā shì wǒ zuì hǎo de xuéxí duìxiàng.",
         "english": "He is the person I most want to learn from.",
         "burmese": "သူက ကျွန်တော်/ကျွန်မ အတုယူလေ့လာချင်ဆုံးသူ ဖြစ်တယ်။"
+      },
+      {
+        "chinese": "这项调查的对象是十八岁以上的学生。",
+        "pinyin": "Zhè xiàng diàochá de duìxiàng shì shíbā suì yǐshàng de xuésheng.",
+        "english": "The subjects of this survey are students aged eighteen and above.",
+        "burmese": "ဒီစစ်တမ်းရဲ့ လေ့လာမေးမြန်းခံရသူတွေက အသက် ၁၈ နှစ်နဲ့အထက် ကျောင်းသားတွေ ဖြစ်တယ်。"
       }
     ]
   },
@@ -52543,7 +52843,7 @@ const vocabulary=[
       }
     ]
   }
-];;; 
+];;;; 
 
 const search=document.getElementById('vocabSearch');
 const filter=document.getElementById('levelFilter');
