@@ -29536,6 +29536,18 @@ const vocabulary=[
         "pinyin": "Zhè zhǒng yóuxì hěn cìjī, dànshì yě yǒudiǎnr wēixiǎn.",
         "english": "This kind of game is exciting, but also a little dangerous.",
         "burmese": "ဒီဂိမ်းမျိုးက စိတ်လှုပ်ရှားစရာကောင်းပေမဲ့ နည်းနည်းလည်း အန္တရာယ်ရှိတယ်။"
+      },
+      {
+        "chinese": "这部电影的情节非常刺激。",
+        "pinyin": "Zhè bù diànyǐng de qíngjié fēicháng cìjī.",
+        "english": "The plot of this movie is very exciting.",
+        "burmese": "ဒီရုပ်ရှင်ရဲ့ ဇာတ်လမ်းက အရမ်းစိတ်လှုပ်ရှားဖို့ကောင်းတယ်။"
+      },
+      {
+        "chinese": "强烈的气味刺激了我的鼻子。",
+        "pinyin": "Qiángliè de qìwèi cìjī le wǒ de bízi.",
+        "english": "The strong smell irritated my nose.",
+        "burmese": "ပြင်းထန်တဲ့ အနံ့က ကျွန်တော့်နှာခေါင်းကို ယားယံစေတယ်။"
       }
     ],
     "example": "这种游戏很刺激，但是也有点儿危险。",
@@ -29555,6 +29567,18 @@ const vocabulary=[
         "pinyin": "Yīnwèi kuài chídào le, tā cōngmáng de chū le mén.",
         "english": "Because he was almost late, he hurried out of the door.",
         "burmese": "နောက်ကျတော့မလို့ သူက ကမန်းကတန်း အိမ်ကနေ ထွက်သွားတယ်။"
+      },
+      {
+        "chinese": "他匆忙吃完早饭就出门了。",
+        "pinyin": "Tā cōngmáng chī wán zǎofàn jiù chūmén le.",
+        "english": "He hurriedly finished breakfast and went out.",
+        "burmese": "သူ မနက်စာကို အလျင်စလိုစားပြီး အပြင်ထွက်သွားတယ်။"
+      },
+      {
+        "chinese": "因为时间不够，我们匆忙做了决定。",
+        "pinyin": "Yīnwèi shíjiān bú gòu, wǒmen cōngmáng zuò le juédìng.",
+        "english": "Because there wasn't enough time, we made a hasty decision.",
+        "burmese": "အချိန်မလုံလောက်လို့ ကျွန်တော်တို့ အလျင်စလို ဆုံးဖြတ်ချက်ချခဲ့တယ်။"
       }
     ],
     "example": "因为快迟到了，他匆忙地出了门。",
@@ -29574,6 +29598,18 @@ const vocabulary=[
         "pinyin": "Cóngcǐ yǐhòu, wǒmen chéng le hǎo péngyou.",
         "english": "From then on, we became good friends.",
         "burmese": "အဲဒီအချိန်ကစပြီး ကျွန်တော်တို့ သူငယ်ချင်းကောင်းတွေ ဖြစ်လာခဲ့တယ်။"
+      },
+      {
+        "chinese": "搬到新城市以后，他从此开始了独立生活。",
+        "pinyin": "Bān dào xīn chéngshì yǐhòu, tā cóngcǐ kāishǐ le dúlì shēnghuó.",
+        "english": "After moving to a new city, he began living independently from then on.",
+        "burmese": "မြို့သစ်ကို ပြောင်းရွှေ့ပြီးနောက် အဲဒီအချိန်ကစပြီး သူ ကိုယ့်အားကိုယ်ကိုးတဲ့ဘဝကို စတင်ခဲ့တယ်။"
+      },
+      {
+        "chinese": "那次谈话改变了我们的关系，从此我们成了好朋友。",
+        "pinyin": "Nà cì tánhuà gǎibiàn le wǒmen de guānxì, cóngcǐ wǒmen chéng le hǎo péngyou.",
+        "english": "That conversation changed our relationship, and from then on we became good friends.",
+        "burmese": "အဲဒီစကားပြောမှုက ကျွန်တော်တို့ရဲ့ ဆက်ဆံရေးကို ပြောင်းလဲစေခဲ့ပြီး အဲဒီနောက်ပိုင်းမှာ မိတ်ဆွေကောင်းတွေ ဖြစ်လာခဲ့တယ်။"
       }
     ],
     "example": "从此以后，我们成了好朋友。",
@@ -29593,6 +29629,18 @@ const vocabulary=[
         "pinyin": "Wǒmen yīnggāi duō liànxí, cóng'ér tígāo Zhōngwén shuǐpíng.",
         "english": "We should practise more, thereby improving our Chinese.",
         "burmese": "ကျွန်တော်တို့ တရုတ်စာအဆင့် တိုးတက်လာစေဖို့ လေ့ကျင့်မှု ပိုလုပ်သင့်တယ်။"
+      },
+      {
+        "chinese": "我们改进了工作方法，从而提高了效率。",
+        "pinyin": "Wǒmen gǎijìn le gōngzuò fāngfǎ, cóng'ér tígāo le xiàolǜ.",
+        "english": "We improved our working methods and thereby increased efficiency.",
+        "burmese": "ကျွန်တော်တို့ အလုပ်လုပ်ပုံကို တိုးတက်အောင်ပြင်ဆင်ခဲ့လို့ ထိရောက်မှုလည်း မြင့်တက်လာတယ်။"
+      },
+      {
+        "chinese": "多读书可以扩大知识面，从而增强解决问题的能力。",
+        "pinyin": "Duō dú shū kěyǐ kuòdà zhīshi miàn, cóng'ér zēngqiáng jiějué wèntí de nénglì.",
+        "english": "Reading more can broaden one's knowledge and thus strengthen problem-solving skills.",
+        "burmese": "စာများများဖတ်ခြင်းက အသိပညာနယ်ပယ်ကို ကျယ်ပြန့်စေပြီး ပြဿနာဖြေရှင်းနိုင်စွမ်းကို တိုးတက်စေတယ်။"
       }
     ],
     "example": "我们应该多练习，从而提高中文水平。",
@@ -29612,6 +29660,18 @@ const vocabulary=[
         "pinyin": "Cóngqián, zhèlǐ shì yí piàn sēnlín.",
         "english": "In the past, this place was a forest.",
         "burmese": "အရင်တုန်းက ဒီနေရာဟာ သစ်တောတစ်ခု ဖြစ်ခဲ့တယ်။"
+      },
+      {
+        "chinese": "从前，这里是一片安静的小村庄。",
+        "pinyin": "Cóngqián, zhèlǐ shì yí piàn ānjìng de xiǎo cūnzhuāng.",
+        "english": "Long ago, this was a quiet little village.",
+        "burmese": "ရှေးအခါက ဒီနေရာဟာ တိတ်ဆိတ်တဲ့ ရွာလေးတစ်ရွာ ဖြစ်ခဲ့တယ်။"
+      },
+      {
+        "chinese": "他不像从前那么爱说话了。",
+        "pinyin": "Tā bú xiàng cóngqián nàme ài shuōhuà le.",
+        "english": "He doesn't talk as much as he used to.",
+        "burmese": "သူ အရင်တုန်းကလောက် စကားပြောတာ မများတော့ဘူး။"
       }
     ],
     "example": "从前，这里是一片森林。",
@@ -29631,6 +29691,18 @@ const vocabulary=[
         "pinyin": "Tā cóngshì jiàoyù gōngzuò yǐjīng shí nián le.",
         "english": "She has been working in education for ten years.",
         "burmese": "သူမ ပညာရေးလုပ်ငန်းမှာ လုပ်ကိုင်လာတာ ဆယ်နှစ်ရှိပြီ။"
+      },
+      {
+        "chinese": "她毕业后一直从事教育工作。",
+        "pinyin": "Tā bìyè hòu yìzhí cóngshì jiàoyù gōngzuò.",
+        "english": "She has been working in education since graduation.",
+        "burmese": "သူမ ဘွဲ့ရပြီးကတည်းက ပညာရေးလုပ်ငန်းမှာ အမြဲလုပ်ကိုင်နေတယ်။"
+      },
+      {
+        "chinese": "选择从事自己喜欢的职业很重要。",
+        "pinyin": "Xuǎnzé cóngshì zìjǐ xǐhuan de zhíyè hěn zhòngyào.",
+        "english": "It is important to choose a career that you enjoy.",
+        "burmese": "ကိုယ်နှစ်သက်တဲ့ အသက်မွေးဝမ်းကျောင်းအလုပ်ကို ရွေးချယ်ဖို့ အရေးကြီးတယ်။"
       }
     ],
     "example": "她从事教育工作已经十年了。",
@@ -29650,6 +29722,18 @@ const vocabulary=[
         "pinyin": "Zhè zhāng zhǐ mō qǐlái hěn cūcāo.",
         "english": "This paper feels rough to the touch.",
         "burmese": "ဒီစက္ကူကို ကိုင်ကြည့်ရင် ကြမ်းတမ်းတယ်။"
+      },
+      {
+        "chinese": "这块木头表面很粗糙，需要打磨一下。",
+        "pinyin": "Zhè kuài mùtou biǎomiàn hěn cūcāo, xūyào dǎmó yíxià.",
+        "english": "The surface of this piece of wood is rough and needs sanding.",
+        "burmese": "ဒီသစ်သားရဲ့ မျက်နှာပြင်က ကြမ်းတမ်းနေလို့ ပွတ်တိုက်ချောမွေ့အောင် လုပ်ဖို့လိုတယ်။"
+      },
+      {
+        "chinese": "他的解释太粗糙，没有回答关键问题。",
+        "pinyin": "Tā de jiěshì tài cūcāo, méiyǒu huídá guānjiàn wèntí.",
+        "english": "His explanation was too superficial and did not answer the key question.",
+        "burmese": "သူ့ရဲ့ရှင်းပြချက်က အပေါ်ယံဆန်လွန်းပြီး အဓိကမေးခွန်းကို မဖြေခဲ့ဘူး။"
       }
     ],
     "example": "这张纸摸起来很粗糙。",
@@ -29669,6 +29753,18 @@ const vocabulary=[
         "pinyin": "Yùndòng kěyǐ cùjìn shēntǐ jiànkāng.",
         "english": "Exercise can promote good health.",
         "burmese": "လေ့ကျင့်ခန်းလုပ်ခြင်းက ကိုယ်ခန္ဓာကျန်းမာရေးကို မြှင့်တင်ပေးနိုင်တယ်။"
+      },
+      {
+        "chinese": "体育活动有助于促进孩子的身心健康。",
+        "pinyin": "Tǐyù huódòng yǒuzhù yú cùjìn háizi de shēnxīn jiànkāng.",
+        "english": "Physical activity helps promote children's physical and mental health.",
+        "burmese": "အားကစားလှုပ်ရှားမှုတွေက ကလေးတွေရဲ့ ကိုယ်စိတ်ကျန်းမာရေးကို မြှင့်တင်ပေးတယ်။"
+      },
+      {
+        "chinese": "两国之间的文化交流促进了相互了解。",
+        "pinyin": "Liǎng guó zhījiān de wénhuà jiāoliú cùjìn le xiānghù liǎojiě.",
+        "english": "Cultural exchanges between the two countries promoted mutual understanding.",
+        "burmese": "နှစ်နိုင်ငံအကြား ယဉ်ကျေးမှုဖလှယ်မှုတွေက အပြန်အလှန်နားလည်မှုကို တိုးတက်စေခဲ့တယ်။"
       }
     ],
     "example": "运动可以促进身体健康。",
@@ -29688,6 +29784,18 @@ const vocabulary=[
         "pinyin": "Zhè cì jīnglì cùshǐ tā gǎibiàn le xiǎngfǎ.",
         "english": "This experience prompted him to change his way of thinking.",
         "burmese": "ဒီအတွေ့အကြုံက သူ့အတွေးအမြင်ကို ပြောင်းလဲဖို့ တွန်းအားပေးခဲ့တယ်။"
+      },
+      {
+        "chinese": "这次失败促使他重新考虑自己的计划。",
+        "pinyin": "Zhè cì shībài cùshǐ tā chóngxīn kǎolǜ zìjǐ de jìhuà.",
+        "english": "This failure prompted him to reconsider his plans.",
+        "burmese": "ဒီတစ်ကြိမ်ရှုံးနိမ့်မှုက သူ့အစီအစဉ်ကို ပြန်လည်စဉ်းစားဖို့ တွန်းအားပေးခဲ့တယ်။"
+      },
+      {
+        "chinese": "市场需求的变化促使公司调整产品方向。",
+        "pinyin": "Shìchǎng xūqiú de biànhuà cùshǐ gōngsī tiáozhěng chǎnpǐn fāngxiàng.",
+        "english": "Changes in market demand prompted the company to adjust its product direction.",
+        "burmese": "ဈေးကွက်လိုအပ်ချက် ပြောင်းလဲမှုတွေကြောင့် ကုမ္ပဏီက ထုတ်ကုန်ဦးတည်ချက်ကို ပြင်ဆင်ခဲ့တယ်။"
       }
     ],
     "example": "这次经历促使他改变了想法。",
@@ -29707,6 +29815,18 @@ const vocabulary=[
         "pinyin": "Zuò liángbàn cài de shíhou, kěyǐ jiā yìdiǎnr cù.",
         "english": "You can add a little vinegar when making a cold dish.",
         "burmese": "အအေးသုပ်လုပ်တဲ့အခါ ရှာလကာရည် နည်းနည်း ထည့်လို့ရတယ်။"
+      },
+      {
+        "chinese": "做凉拌菜时，我喜欢加一点醋。",
+        "pinyin": "Zuò liángbàn cài shí, wǒ xǐhuan jiā yìdiǎn cù.",
+        "english": "When making cold dishes, I like to add a little vinegar.",
+        "burmese": "အအေးသုပ်လုပ်တဲ့အခါ ရှာလကာရည်နည်းနည်း ထည့်ရတာ ကြိုက်တယ်။"
+      },
+      {
+        "chinese": "醋放得太多，汤就会变得很酸。",
+        "pinyin": "Cù fàng de tài duō, tāng jiù huì biàn de hěn suān.",
+        "english": "If you add too much vinegar, the soup will become very sour.",
+        "burmese": "ရှာလကာရည် အများကြီးထည့်ရင် ဟင်းရည်က အရမ်းချဉ်သွားလိမ့်မယ်။"
       }
     ],
     "example": "做凉拌菜的时候，可以加一点儿醋。",
@@ -52303,7 +52423,7 @@ const vocabulary=[
       }
     ]
   }
-]; 
+];; 
 
 const search=document.getElementById('vocabSearch');
 const filter=document.getElementById('levelFilter');
