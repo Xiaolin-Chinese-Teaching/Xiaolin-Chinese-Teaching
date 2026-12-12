@@ -960,3 +960,40 @@ footer > span {
     padding-right: 10px;
   }
 }
+
+
+/* Final vocabulary column sizing: remove the oversized gap before Burmese */
+.vocab-table-wrap table {
+  width: 100% !important;
+  min-width: 900px;
+  table-layout: fixed !important;
+}
+.vocab-table-wrap th:nth-child(1),
+.vocab-table-wrap td:nth-child(1) { width: 9% !important; }
+.vocab-table-wrap th:nth-child(2),
+.vocab-table-wrap td:nth-child(2) { width: 10% !important; }
+.vocab-table-wrap th:nth-child(3),
+.vocab-table-wrap td:nth-child(3) { width: 32% !important; }
+.vocab-table-wrap th:nth-child(4),
+.vocab-table-wrap td:nth-child(4) { width: 40% !important; }
+.vocab-table-wrap th:nth-child(5),
+.vocab-table-wrap td:nth-child(5) { width: 9% !important; }
+.vocab-table-wrap th,
+.vocab-table-wrap td {
+  padding-left: 10px !important;
+  padding-right: 10px !important;
+}
+.vocab-table-wrap td:nth-child(3),
+.vocab-table-wrap td:nth-child(4) {
+  white-space: normal;
+  overflow-wrap: break-word;
+  word-break: normal;
+}
+.vocab-table-wrap .level-pill {
+  display: inline-flex;
+  align-items: center;
+  white-space: nowrap !important;
+  width: max-content;
+  max-width: none;
+  line-height: 1.2;
+}
