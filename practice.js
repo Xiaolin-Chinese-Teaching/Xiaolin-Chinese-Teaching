@@ -70976,7 +70976,8 @@ function renderQuiz(retryCurrent=false){
   return;
  }
  document.getElementById('checkQuiz').disabled=false;
- document.getElementById('nextQuiz').disabled=false;
+ document.getElementById('nextQuiz').disabled=true;
+ document.getElementById('nextQuiz').style.display='none';
  quizMode=selectedType;
  const pool=quizBank[quizMode].filter(item=>String(item.level)===selectedLevel);
  if(!pool.length){el.innerHTML='<div class="practice-level-empty"><p>'+tr('preparing')+'</p></div>';return;}
@@ -71028,8 +71029,18 @@ document.getElementById('checkQuiz').addEventListener('click',()=>{
  if(ok){
   const praise=tr('correct');
   const message=praise[Math.floor(Math.random()*praise.length)];
-  f.textContent=message+' '+q.why;
+  let correctAnswer='';
+  if(quizMode==='mcq')correctAnswer=q.options[q.answer];
+  else if(quizMode==='tf'){
+   const value=typeof q.answer==='boolean'?q.answer:q.answer===1;
+   correctAnswer=currentLanguage==='my'?(value?'မှန်':'မှား'):currentLanguage==='zh'?(value?'正确':'错误'):(value?'True':'False');
+  }else if(quizMode==='matching')correctAnswer=q.pairs.map(pair=>pair[0]+' → '+pair[1]).join('；');
+  else correctAnswer=q.answer;
+  f.textContent=message+' '+(currentLanguage==='zh'?'正确答案：':currentLanguage==='my'?'အဖြေမှန်：':'Correct answer: ')+correctAnswer+(q.why?' — '+q.why:'');
   f.className='quiz-feedback good';
+  document.getElementById('nextQuiz').disabled=false;
+  document.getElementById('nextQuiz').style.display='';
+  checkButton.disabled=true;
   if('speechSynthesis' in window && 'SpeechSynthesisUtterance' in window){
    window.speechSynthesis.cancel();
    const cheer=new SpeechSynthesisUtterance(message);
@@ -71060,7 +71071,7 @@ document.getElementById('checkQuiz').addEventListener('click',()=>{
    window.speechSynthesis.speak(cheer);
   }
  }
- if(!ok){checkButton.textContent=tr('tryAgain');checkButton.dataset.retry='true';}else{document.getElementById('quizFeedback').dataset.state='correct';}
+ if(!ok){document.getElementById('nextQuiz').disabled=true;document.getElementById('nextQuiz').style.display='none';checkButton.textContent=tr('tryAgain');checkButton.dataset.retry='true';}else{document.getElementById('quizFeedback').dataset.state='correct';}
 });
 document.getElementById('nextQuiz').addEventListener('click',()=>renderQuiz());
 document.getElementById('checkQuiz').disabled=true;document.getElementById('nextQuiz').disabled=true;
