@@ -34903,7 +34903,7 @@ const vocabulary=[
       },
       {
         "chinese": "参加比赛以前，所有选手都必须了解比赛规则。",
-        "pinyin": "Cānjiā bǐsài yǐqián, suǒyǒu xuǎ手 dōu bìxū liǎojiě bǐsài guīzé.",
+        "pinyin": "Cānjiā bǐsài yǐqián, suǒyǒu xuǎnshǒu dōu bìxū liǎojiě bǐsài guīzé.",
         "english": "Before taking part in the competition, all participants must understand the rules.",
         "burmese": "ပြိုင်ပွဲမဝင်ခင် ပြိုင်ပွဲဝင်အားလုံးဟာ ပြိုင်ပွဲစည်းမျဉ်းတွေကို နားလည်ထားရမယ်။"
       }
@@ -34977,7 +34977,7 @@ const vocabulary=[
         "burmese": "အမေက အိုးထဲမှာ ခေါက်ဆွဲပြုတ်နေတယ်။"
       },
       {
-        "chinese": "妈妈用一口大锅煮了一大 pot 汤。",
+        "chinese": "妈妈用一口大锅煮了一大锅汤。",
         "pinyin": "Māma yòng yì kǒu dà guō zhǔ le yí dà guō tāng.",
         "english": "Mom cooked a large pot of soup in a big pot.",
         "burmese": "အမေက အိုးကြီးတစ်လုံးနဲ့ ဟင်းချိုအိုးကြီးတစ်အိုး ချက်ခဲ့တယ်။"
@@ -53773,7 +53773,7 @@ const vocabulary=[
       }
     ]
   }
-];;;;;;; 
+];;;;;;;; 
 
 const search=document.getElementById('vocabSearch');
 const filter=document.getElementById('levelFilter');
