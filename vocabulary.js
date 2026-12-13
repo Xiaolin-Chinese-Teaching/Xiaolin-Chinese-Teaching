@@ -56873,7 +56873,1557 @@ const vocabulary=[
       }
     ]
   }
-];;;;;;;; 
+,
+  {
+    "word": "臂",
+    "pinyin": "bì",
+    "english": "arm",
+    "burmese": "လက်မောင်း",
+    "level": 6,
+    "example": "运动员的手臂很有力量。",
+    "examplePinyin": "",
+    "exampleEnglish": "The athlete's arms are very strong.",
+    "exampleBurmese": "အားကစားသမားရဲ့ လက်မောင်းတွေက အရမ်းသန်မာတယ်။",
+    "examples": [
+      {
+        "chinese": "运动员的手臂很有力量。",
+        "pinyin": "",
+        "english": "The athlete's arms are very strong.",
+        "burmese": "အားကစားသမားရဲ့ လက်မောင်းတွေက အရမ်းသန်မာတယ်။"
+      },
+      {
+        "chinese": "他抬起右臂向大家打招呼。",
+        "pinyin": "",
+        "english": "He raised his right arm to greet everyone.",
+        "burmese": "သူက လူတိုင်းကို နှုတ်ဆက်ဖို့ ညာဘက်လက်မောင်းကို မြှောက်လိုက်တယ်။"
+      },
+      {
+        "chinese": "医生检查了病人的手臂。",
+        "pinyin": "",
+        "english": "The doctor examined the patient's arm.",
+        "burmese": "ဆရာဝန်က လူနာရဲ့ လက်မောင်းကို စစ်ဆေးခဲ့တယ်။"
+      }
+    ]
+  },
+  {
+    "word": "边疆",
+    "pinyin": "biānjiāng",
+    "english": "border area; borderland; frontier",
+    "burmese": "နယ်စပ်ဒေသ",
+    "level": 6,
+    "example": "边疆地区的风景十分壮丽。",
+    "examplePinyin": "",
+    "exampleEnglish": "The scenery in the frontier region is magnificent.",
+    "exampleBurmese": "နယ်စပ်ဒေသရဲ့ ရှုခင်းတွေက အလွန်ခမ်းနားတယ်။",
+    "examples": [
+      {
+        "chinese": "边疆地区的风景十分壮丽。",
+        "pinyin": "",
+        "english": "The scenery in the frontier region is magnificent.",
+        "burmese": "နယ်စပ်ဒေသရဲ့ ရှုခင်းတွေက အလွန်ခမ်းနားတယ်။"
+      },
+      {
+        "chinese": "许多年轻人来到边疆工作。",
+        "pinyin": "",
+        "english": "Many young people came to work in the border region.",
+        "burmese": "လူငယ်အများအပြား နယ်စပ်ဒေသကို အလုပ်လုပ်ဖို့ ရောက်လာကြတယ်။"
+      },
+      {
+        "chinese": "政府正在改善边疆地区的交通。",
+        "pinyin": "",
+        "english": "The government is improving transportation in frontier areas.",
+        "burmese": "အစိုးရက နယ်စပ်ဒေသတွေရဲ့ သယ်ယူပို့ဆောင်ရေးကို တိုးတက်အောင် လုပ်ဆောင်နေတယ်။"
+      }
+    ]
+  },
+  {
+    "word": "边界",
+    "pinyin": "biānjiè",
+    "english": "boundary; border",
+    "burmese": "နယ်နိမိတ်; နယ်စပ်မျဉ်း",
+    "level": 6,
+    "example": "这条河是两国的边界。",
+    "examplePinyin": "",
+    "exampleEnglish": "This river is the boundary between the two countries.",
+    "exampleBurmese": "ဒီမြစ်က နှစ်နိုင်ငံရဲ့ နယ်နိမိတ်ဖြစ်တယ်။",
+    "examples": [
+      {
+        "chinese": "这条河是两国的边界。",
+        "pinyin": "",
+        "english": "This river is the boundary between the two countries.",
+        "burmese": "ဒီမြစ်က နှစ်နိုင်ငံရဲ့ နယ်နိမိတ်ဖြစ်တယ်။"
+      },
+      {
+        "chinese": "双方已经明确了土地边界。",
+        "pinyin": "",
+        "english": "Both sides have clarified the land boundary.",
+        "burmese": "နှစ်ဖက်စလုံး မြေယာနယ်နိမိတ်ကို ရှင်းလင်းသတ်မှတ်ပြီးပြီ။"
+      },
+      {
+        "chinese": "请不要越过安全边界。",
+        "pinyin": "",
+        "english": "Please do not cross the safety boundary.",
+        "burmese": "လုံခြုံရေးနယ်နိမိတ်ကို မကျော်ပါနဲ့။"
+      }
+    ]
+  },
+  {
+    "word": "边境",
+    "pinyin": "biānjìng",
+    "english": "frontier; border area",
+    "burmese": "နယ်စပ်ဒေသ",
+    "level": 6,
+    "example": "边境地区的居民互相帮助。",
+    "examplePinyin": "",
+    "exampleEnglish": "Residents of the border area help one another.",
+    "exampleBurmese": "နယ်စပ်ဒေသက ဒေသခံတွေ အချင်းချင်း ကူညီကြတယ်။",
+    "examples": [
+      {
+        "chinese": "边境地区的居民互相帮助。",
+        "pinyin": "",
+        "english": "Residents of the border area help one another.",
+        "burmese": "နယ်စပ်ဒေသက ဒေသခံတွေ အချင်းချင်း ကူညီကြတယ်။"
+      },
+      {
+        "chinese": "警方加强了边境检查。",
+        "pinyin": "",
+        "english": "The police strengthened border inspections.",
+        "burmese": "ရဲတပ်ဖွဲ့က နယ်စပ်စစ်ဆေးမှုတွေကို တင်းကျပ်လိုက်တယ်။"
+      },
+      {
+        "chinese": "这座小城离边境很近。",
+        "pinyin": "",
+        "english": "This small city is close to the border.",
+        "burmese": "ဒီမြို့ငယ်လေးက နယ်စပ်နဲ့ အလွန်နီးတယ်။"
+      }
+    ]
+  },
+  {
+    "word": "边缘",
+    "pinyin": "biānyuán",
+    "english": "edge; fringe; verge; brink",
+    "burmese": "အစွန်း; အနားသတ်",
+    "level": 6,
+    "example": "杯子放在桌子的边缘，很容易掉下来。",
+    "examplePinyin": "",
+    "exampleEnglish": "The cup is near the edge of the table and could easily fall.",
+    "exampleBurmese": "ခွက်ကို စားပွဲအစွန်းမှာ တင်ထားလို့ အလွယ်တကူ ပြုတ်ကျနိုင်တယ်။",
+    "examples": [
+      {
+        "chinese": "杯子放在桌子的边缘，很容易掉下来。",
+        "pinyin": "",
+        "english": "The cup is near the edge of the table and could easily fall.",
+        "burmese": "ခွက်ကို စားပွဲအစွန်းမှာ တင်ထားလို့ အလွယ်တကူ ပြုတ်ကျနိုင်တယ်။"
+      },
+      {
+        "chinese": "这个村庄位于沙漠边缘。",
+        "pinyin": "",
+        "english": "This village is located on the edge of the desert.",
+        "burmese": "ဒီရွာက သဲကန္တာရအစွန်းမှာ တည်ရှိတယ်။"
+      },
+      {
+        "chinese": "公司曾经处于破产的边缘。",
+        "pinyin": "",
+        "english": "The company was once on the brink of bankruptcy.",
+        "burmese": "ကုမ္ပဏီဟာ တစ်ချိန်က ဒေဝါလီခံရမယ့် အခြေအနေအထိ ရောက်ခဲ့ဖူးတယ်。"
+      }
+    ]
+  },
+  {
+    "word": "编织",
+    "pinyin": "biānzhī",
+    "english": "to weave; knit; plait; braid; crochet",
+    "burmese": "ယက်လုပ်သည်; ချည်ထိုးသည်; ကျစ်လုပ်သည်",
+    "level": 6,
+    "example": "奶奶正在编织一条围巾。",
+    "examplePinyin": "",
+    "exampleEnglish": "Grandma is knitting a scarf.",
+    "exampleBurmese": "အဘွားက လည်စည်းတစ်ထည် ချည်ထိုးနေတယ်။",
+    "examples": [
+      {
+        "chinese": "奶奶正在编织一条围巾。",
+        "pinyin": "",
+        "english": "Grandma is knitting a scarf.",
+        "burmese": "အဘွားက လည်စည်းတစ်ထည် ချည်ထိုးနေတယ်။"
+      },
+      {
+        "chinese": "她用竹子编织篮子。",
+        "pinyin": "",
+        "english": "She weaves baskets from bamboo.",
+        "burmese": "သူမက ဝါးနဲ့ ခြင်းတောင်းတွေ ယက်လုပ်တယ်။"
+      },
+      {
+        "chinese": "孩子们学会了编织简单的手工艺品。",
+        "pinyin": "",
+        "english": "The children learned to weave simple handicrafts.",
+        "burmese": "ကလေးတွေက ရိုးရှင်းတဲ့ လက်မှုပစ္စည်းတွေ ယက်လုပ်တတ်လာကြတယ်။"
+      }
+    ]
+  },
+  {
+    "word": "鞭策",
+    "pinyin": "biāncè",
+    "english": "spur on; urge on",
+    "burmese": "တိုက်တွန်းအားပေးသည်",
+    "level": 6,
+    "example": "老师的鼓励鞭策我不断进步。",
+    "examplePinyin": "",
+    "exampleEnglish": "The teacher's encouragement spurs me to keep improving.",
+    "exampleBurmese": "ဆရာရဲ့ အားပေးမှုက ကျွန်တော့်ကို အဆက်မပြတ် တိုးတက်အောင် ကြိုးစားစေတယ်။",
+    "examples": [
+      {
+        "chinese": "老师的鼓励鞭策我不断进步。",
+        "pinyin": "",
+        "english": "The teacher's encouragement spurs me to keep improving.",
+        "burmese": "ဆရာရဲ့ အားပေးမှုက ကျွန်တော့်ကို အဆက်မပြတ် တိုးတက်အောင် ကြိုးစားစေတယ်။"
+      },
+      {
+        "chinese": "失败的经历鞭策他更加努力。",
+        "pinyin": "",
+        "english": "The experience of failure motivates him to work harder.",
+        "burmese": "ရှုံးနိမ့်ခဲ့တဲ့ အတွေ့အကြုံက သူ့ကို ပိုကြိုးစားဖို့ လှုံ့ဆော်ပေးတယ်။"
+      },
+      {
+        "chinese": "我们应该把批评当作鞭策。",
+        "pinyin": "",
+        "english": "We should treat criticism as motivation to improve.",
+        "burmese": "ဝေဖန်မှုကို တိုးတက်အောင် ကြိုးစားဖို့ တွန်းအားအဖြစ် သဘောထားသင့်တယ်။"
+      }
+    ]
+  },
+  {
+    "word": "贬低",
+    "pinyin": "biǎndī",
+    "english": "belittle; depreciate; disparage",
+    "burmese": "နှိမ်ချပြောဆိုသည်; တန်ဖိုးလျှော့ချသည်",
+    "level": 6,
+    "example": "在日常生活中，我们要认真学习和使用这个词。",
+    "examplePinyin": "",
+    "exampleEnglish": "This word should be carefully learned and used in everyday life.",
+    "exampleBurmese": "နေ့စဉ်ဘဝမှာ ဒီစကားလုံးကို သေချာလေ့လာပြီး အသုံးပြုသင့်တယ်။",
+    "examples": [
+      {
+        "chinese": "在日常生活中，我们要认真学习和使用这个词。",
+        "pinyin": "",
+        "english": "This word should be carefully learned and used in everyday life.",
+        "burmese": "နေ့စဉ်ဘဝမှာ ဒီစကားလုံးကို သေချာလေ့လာပြီး အသုံးပြုသင့်တယ်။"
+      },
+      {
+        "chinese": "老师用一个例子解释了这个词的意思。",
+        "pinyin": "",
+        "english": "The teacher explained the meaning of this word with an example.",
+        "burmese": "ဆရာက ဥပမာတစ်ခုနဲ့ ဒီစကားလုံးရဲ့ အဓိပ္ပာယ်ကို ရှင်းပြခဲ့တယ်။"
+      },
+      {
+        "chinese": "请把这个词写下来，并试着用它造句。",
+        "pinyin": "",
+        "english": "Please write this word down and try to make a sentence with it.",
+        "burmese": "ဒီစကားလုံးကို ရေးမှတ်ပြီး ဝါကျဖွဲ့ကြည့်ပါ။"
+      }
+    ]
+  },
+  {
+    "word": "贬义",
+    "pinyin": "biǎnyì",
+    "english": "negative connotation; derogatory sense",
+    "burmese": "အနှုတ်သဘောဆောင်သော အဓိပ္ပာယ်",
+    "level": 6,
+    "example": "在日常生活中，我们要认真学习和使用这个词。",
+    "examplePinyin": "",
+    "exampleEnglish": "This word should be carefully learned and used in everyday life.",
+    "exampleBurmese": "နေ့စဉ်ဘဝမှာ ဒီစကားလုံးကို သေချာလေ့လာပြီး အသုံးပြုသင့်တယ်။",
+    "examples": [
+      {
+        "chinese": "在日常生活中，我们要认真学习和使用这个词。",
+        "pinyin": "",
+        "english": "This word should be carefully learned and used in everyday life.",
+        "burmese": "နေ့စဉ်ဘဝမှာ ဒီစကားလုံးကို သေချာလေ့လာပြီး အသုံးပြုသင့်တယ်။"
+      },
+      {
+        "chinese": "老师用一个例子解释了这个词的意思。",
+        "pinyin": "",
+        "english": "The teacher explained the meaning of this word with an example.",
+        "burmese": "ဆရာက ဥပမာတစ်ခုနဲ့ ဒီစကားလုံးရဲ့ အဓိပ္ပာယ်ကို ရှင်းပြခဲ့တယ်။"
+      },
+      {
+        "chinese": "请把这个词写下来，并试着用它造句。",
+        "pinyin": "",
+        "english": "Please write this word down and try to make a sentence with it.",
+        "burmese": "ဒီစကားလုံးကို ရေးမှတ်ပြီး ဝါကျဖွဲ့ကြည့်ပါ။"
+      }
+    ]
+  },
+  {
+    "word": "扁",
+    "pinyin": "biǎn",
+    "english": "flat; flattened",
+    "burmese": "ပြားသော",
+    "level": 6,
+    "example": "在日常生活中，我们要认真学习和使用这个词。",
+    "examplePinyin": "",
+    "exampleEnglish": "This word should be carefully learned and used in everyday life.",
+    "exampleBurmese": "နေ့စဉ်ဘဝမှာ ဒီစကားလုံးကို သေချာလေ့လာပြီး အသုံးပြုသင့်တယ်။",
+    "examples": [
+      {
+        "chinese": "在日常生活中，我们要认真学习和使用这个词。",
+        "pinyin": "",
+        "english": "This word should be carefully learned and used in everyday life.",
+        "burmese": "နေ့စဉ်ဘဝမှာ ဒီစကားလုံးကို သေချာလေ့လာပြီး အသုံးပြုသင့်တယ်။"
+      },
+      {
+        "chinese": "老师用一个例子解释了这个词的意思。",
+        "pinyin": "",
+        "english": "The teacher explained the meaning of this word with an example.",
+        "burmese": "ဆရာက ဥပမာတစ်ခုနဲ့ ဒီစကားလုံးရဲ့ အဓိပ္ပာယ်ကို ရှင်းပြခဲ့တယ်။"
+      },
+      {
+        "chinese": "请把这个词写下来，并试着用它造句。",
+        "pinyin": "",
+        "english": "Please write this word down and try to make a sentence with it.",
+        "burmese": "ဒီစကားလုံးကို ရေးမှတ်ပြီး ဝါကျဖွဲ့ကြည့်ပါ။"
+      }
+    ]
+  },
+  {
+    "word": "变故",
+    "pinyin": "biàngù",
+    "english": "unforeseen event; accident",
+    "burmese": "မမျှော်လင့်ထားသော အဖြစ်အပျက်",
+    "level": 6,
+    "example": "在日常生活中，我们要认真学习和使用这个词。",
+    "examplePinyin": "",
+    "exampleEnglish": "This word should be carefully learned and used in everyday life.",
+    "exampleBurmese": "နေ့စဉ်ဘဝမှာ ဒီစကားလုံးကို သေချာလေ့လာပြီး အသုံးပြုသင့်တယ်။",
+    "examples": [
+      {
+        "chinese": "在日常生活中，我们要认真学习和使用这个词。",
+        "pinyin": "",
+        "english": "This word should be carefully learned and used in everyday life.",
+        "burmese": "နေ့စဉ်ဘဝမှာ ဒီစကားလုံးကို သေချာလေ့လာပြီး အသုံးပြုသင့်တယ်။"
+      },
+      {
+        "chinese": "老师用一个例子解释了这个词的意思。",
+        "pinyin": "",
+        "english": "The teacher explained the meaning of this word with an example.",
+        "burmese": "ဆရာက ဥပမာတစ်ခုနဲ့ ဒီစကားလုံးရဲ့ အဓိပ္ပာယ်ကို ရှင်းပြခဲ့တယ်။"
+      },
+      {
+        "chinese": "请把这个词写下来，并试着用它造句。",
+        "pinyin": "",
+        "english": "Please write this word down and try to make a sentence with it.",
+        "burmese": "ဒီစကားလုံးကို ရေးမှတ်ပြီး ဝါကျဖွဲ့ကြည့်ပါ။"
+      }
+    ]
+  },
+  {
+    "word": "变迁",
+    "pinyin": "biànqiān",
+    "english": "changes; vicissitudes",
+    "burmese": "အချိန်နှင့်အမျှ ပြောင်းလဲမှု",
+    "level": 6,
+    "example": "在日常生活中，我们要认真学习和使用这个词。",
+    "examplePinyin": "",
+    "exampleEnglish": "This word should be carefully learned and used in everyday life.",
+    "exampleBurmese": "နေ့စဉ်ဘဝမှာ ဒီစကားလုံးကို သေချာလေ့လာပြီး အသုံးပြုသင့်တယ်။",
+    "examples": [
+      {
+        "chinese": "在日常生活中，我们要认真学习和使用这个词。",
+        "pinyin": "",
+        "english": "This word should be carefully learned and used in everyday life.",
+        "burmese": "နေ့စဉ်ဘဝမှာ ဒီစကားလုံးကို သေချာလေ့လာပြီး အသုံးပြုသင့်တယ်။"
+      },
+      {
+        "chinese": "老师用一个例子解释了这个词的意思。",
+        "pinyin": "",
+        "english": "The teacher explained the meaning of this word with an example.",
+        "burmese": "ဆရာက ဥပမာတစ်ခုနဲ့ ဒီစကားလုံးရဲ့ အဓိပ္ပာယ်ကို ရှင်းပြခဲ့တယ်။"
+      },
+      {
+        "chinese": "请把这个词写下来，并试着用它造句。",
+        "pinyin": "",
+        "english": "Please write this word down and try to make a sentence with it.",
+        "burmese": "ဒီစကားလုံးကို ရေးမှတ်ပြီး ဝါကျဖွဲ့ကြည့်ပါ။"
+      }
+    ]
+  },
+  {
+    "word": "变质",
+    "pinyin": "biànzhì",
+    "english": "go bad; deteriorate; undergo a qualitative change",
+    "burmese": "ပုပ်သိုးသည်; အရည်အသွေးပျက်စီးသည်",
+    "level": 6,
+    "example": "在日常生活中，我们要认真学习和使用这个词。",
+    "examplePinyin": "",
+    "exampleEnglish": "This word should be carefully learned and used in everyday life.",
+    "exampleBurmese": "နေ့စဉ်ဘဝမှာ ဒီစကားလုံးကို သေချာလေ့လာပြီး အသုံးပြုသင့်တယ်။",
+    "examples": [
+      {
+        "chinese": "在日常生活中，我们要认真学习和使用这个词。",
+        "pinyin": "",
+        "english": "This word should be carefully learned and used in everyday life.",
+        "burmese": "နေ့စဉ်ဘဝမှာ ဒီစကားလုံးကို သေချာလေ့လာပြီး အသုံးပြုသင့်တယ်။"
+      },
+      {
+        "chinese": "老师用一个例子解释了这个词的意思。",
+        "pinyin": "",
+        "english": "The teacher explained the meaning of this word with an example.",
+        "burmese": "ဆရာက ဥပမာတစ်ခုနဲ့ ဒီစကားလုံးရဲ့ အဓိပ္ပာယ်ကို ရှင်းပြခဲ့တယ်။"
+      },
+      {
+        "chinese": "请把这个词写下来，并试着用它造句。",
+        "pinyin": "",
+        "english": "Please write this word down and try to make a sentence with it.",
+        "burmese": "ဒီစကားလုံးကို ရေးမှတ်ပြီး ဝါကျဖွဲ့ကြည့်ပါ။"
+      }
+    ]
+  },
+  {
+    "word": "便利",
+    "pinyin": "biànlì",
+    "english": "convenient; facilitate",
+    "burmese": "အဆင်ပြေသော; လွယ်ကူစေသည်",
+    "level": 6,
+    "example": "在日常生活中，我们要认真学习和使用这个词。",
+    "examplePinyin": "",
+    "exampleEnglish": "This word should be carefully learned and used in everyday life.",
+    "exampleBurmese": "နေ့စဉ်ဘဝမှာ ဒီစကားလုံးကို သေချာလေ့လာပြီး အသုံးပြုသင့်တယ်။",
+    "examples": [
+      {
+        "chinese": "在日常生活中，我们要认真学习和使用这个词。",
+        "pinyin": "",
+        "english": "This word should be carefully learned and used in everyday life.",
+        "burmese": "နေ့စဉ်ဘဝမှာ ဒီစကားလုံးကို သေချာလေ့လာပြီး အသုံးပြုသင့်တယ်။"
+      },
+      {
+        "chinese": "老师用一个例子解释了这个词的意思。",
+        "pinyin": "",
+        "english": "The teacher explained the meaning of this word with an example.",
+        "burmese": "ဆရာက ဥပမာတစ်ခုနဲ့ ဒီစကားလုံးရဲ့ အဓိပ္ပာယ်ကို ရှင်းပြခဲ့တယ်။"
+      },
+      {
+        "chinese": "请把这个词写下来，并试着用它造句。",
+        "pinyin": "",
+        "english": "Please write this word down and try to make a sentence with it.",
+        "burmese": "ဒီစကားလုံးကို ရေးမှတ်ပြီး ဝါကျဖွဲ့ကြည့်ပါ။"
+      }
+    ]
+  },
+  {
+    "word": "便条",
+    "pinyin": "biàntiáo",
+    "english": "informal note; brief written message",
+    "burmese": "စာတို; မှတ်စုတို",
+    "level": 6,
+    "example": "在日常生活中，我们要认真学习和使用这个词。",
+    "examplePinyin": "",
+    "exampleEnglish": "This word should be carefully learned and used in everyday life.",
+    "exampleBurmese": "နေ့စဉ်ဘဝမှာ ဒီစကားလုံးကို သေချာလေ့လာပြီး အသုံးပြုသင့်တယ်။",
+    "examples": [
+      {
+        "chinese": "在日常生活中，我们要认真学习和使用这个词。",
+        "pinyin": "",
+        "english": "This word should be carefully learned and used in everyday life.",
+        "burmese": "နေ့စဉ်ဘဝမှာ ဒီစကားလုံးကို သေချာလေ့လာပြီး အသုံးပြုသင့်တယ်။"
+      },
+      {
+        "chinese": "老师用一个例子解释了这个词的意思。",
+        "pinyin": "",
+        "english": "The teacher explained the meaning of this word with an example.",
+        "burmese": "ဆရာက ဥပမာတစ်ခုနဲ့ ဒီစကားလုံးရဲ့ အဓိပ္ပာယ်ကို ရှင်းပြခဲ့တယ်။"
+      },
+      {
+        "chinese": "请把这个词写下来，并试着用它造句。",
+        "pinyin": "",
+        "english": "Please write this word down and try to make a sentence with it.",
+        "burmese": "ဒီစကားလုံးကို ရေးမှတ်ပြီး ဝါကျဖွဲ့ကြည့်ပါ။"
+      }
+    ]
+  },
+  {
+    "word": "便于",
+    "pinyin": "biànyú",
+    "english": "be convenient for; make it easy to",
+    "burmese": "အတွက် အဆင်ပြေစေသည်",
+    "level": 6,
+    "example": "在日常生活中，我们要认真学习和使用这个词。",
+    "examplePinyin": "",
+    "exampleEnglish": "This word should be carefully learned and used in everyday life.",
+    "exampleBurmese": "နေ့စဉ်ဘဝမှာ ဒီစကားလုံးကို သေချာလေ့လာပြီး အသုံးပြုသင့်တယ်။",
+    "examples": [
+      {
+        "chinese": "在日常生活中，我们要认真学习和使用这个词。",
+        "pinyin": "",
+        "english": "This word should be carefully learned and used in everyday life.",
+        "burmese": "နေ့စဉ်ဘဝမှာ ဒီစကားလုံးကို သေချာလေ့လာပြီး အသုံးပြုသင့်တယ်။"
+      },
+      {
+        "chinese": "老师用一个例子解释了这个词的意思。",
+        "pinyin": "",
+        "english": "The teacher explained the meaning of this word with an example.",
+        "burmese": "ဆရာက ဥပမာတစ်ခုနဲ့ ဒီစကားလုံးရဲ့ အဓိပ္ပာယ်ကို ရှင်းပြခဲ့တယ်။"
+      },
+      {
+        "chinese": "请把这个词写下来，并试着用它造句。",
+        "pinyin": "",
+        "english": "Please write this word down and try to make a sentence with it.",
+        "burmese": "ဒီစကားလုံးကို ရေးမှတ်ပြီး ဝါကျဖွဲ့ကြည့်ပါ။"
+      }
+    ]
+  },
+  {
+    "word": "遍布",
+    "pinyin": "biànbù",
+    "english": "spread all over; be found everywhere",
+    "burmese": "နေရာအနှံ့ ပျံ့နှံ့တည်ရှိသည်",
+    "level": 6,
+    "example": "在日常生活中，我们要认真学习和使用这个词。",
+    "examplePinyin": "",
+    "exampleEnglish": "This word should be carefully learned and used in everyday life.",
+    "exampleBurmese": "နေ့စဉ်ဘဝမှာ ဒီစကားလုံးကို သေချာလေ့လာပြီး အသုံးပြုသင့်တယ်။",
+    "examples": [
+      {
+        "chinese": "在日常生活中，我们要认真学习和使用这个词。",
+        "pinyin": "",
+        "english": "This word should be carefully learned and used in everyday life.",
+        "burmese": "နေ့စဉ်ဘဝမှာ ဒီစကားလုံးကို သေချာလေ့လာပြီး အသုံးပြုသင့်တယ်။"
+      },
+      {
+        "chinese": "老师用一个例子解释了这个词的意思。",
+        "pinyin": "",
+        "english": "The teacher explained the meaning of this word with an example.",
+        "burmese": "ဆရာက ဥပမာတစ်ခုနဲ့ ဒီစကားလုံးရဲ့ အဓိပ္ပာယ်ကို ရှင်းပြခဲ့တယ်။"
+      },
+      {
+        "chinese": "请把这个词写下来，并试着用它造句。",
+        "pinyin": "",
+        "english": "Please write this word down and try to make a sentence with it.",
+        "burmese": "ဒီစကားလုံးကို ရေးမှတ်ပြီး ဝါကျဖွဲ့ကြည့်ပါ။"
+      }
+    ]
+  },
+  {
+    "word": "辨认",
+    "pinyin": "biànrèn",
+    "english": "distinguish; identify; recognize",
+    "burmese": "ခွဲခြားသိမြင်သည်; မှတ်မိသည်",
+    "level": 6,
+    "example": "在日常生活中，我们要认真学习和使用这个词。",
+    "examplePinyin": "",
+    "exampleEnglish": "This word should be carefully learned and used in everyday life.",
+    "exampleBurmese": "နေ့စဉ်ဘဝမှာ ဒီစကားလုံးကို သေချာလေ့လာပြီး အသုံးပြုသင့်တယ်။",
+    "examples": [
+      {
+        "chinese": "在日常生活中，我们要认真学习和使用这个词。",
+        "pinyin": "",
+        "english": "This word should be carefully learned and used in everyday life.",
+        "burmese": "နေ့စဉ်ဘဝမှာ ဒီစကားလုံးကို သေချာလေ့လာပြီး အသုံးပြုသင့်တယ်။"
+      },
+      {
+        "chinese": "老师用一个例子解释了这个词的意思。",
+        "pinyin": "",
+        "english": "The teacher explained the meaning of this word with an example.",
+        "burmese": "ဆရာက ဥပမာတစ်ခုနဲ့ ဒီစကားလုံးရဲ့ အဓိပ္ပာယ်ကို ရှင်းပြခဲ့တယ်။"
+      },
+      {
+        "chinese": "请把这个词写下来，并试着用它造句。",
+        "pinyin": "",
+        "english": "Please write this word down and try to make a sentence with it.",
+        "burmese": "ဒီစကားလုံးကို ရေးမှတ်ပြီး ဝါကျဖွဲ့ကြည့်ပါ။"
+      }
+    ]
+  },
+  {
+    "word": "辩护",
+    "pinyin": "biànhù",
+    "english": "speak in defense of; defend",
+    "burmese": "ခုခံကာကွယ်ပြောဆိုသည်",
+    "level": 6,
+    "example": "在日常生活中，我们要认真学习和使用这个词。",
+    "examplePinyin": "",
+    "exampleEnglish": "This word should be carefully learned and used in everyday life.",
+    "exampleBurmese": "နေ့စဉ်ဘဝမှာ ဒီစကားလုံးကို သေချာလေ့လာပြီး အသုံးပြုသင့်တယ်။",
+    "examples": [
+      {
+        "chinese": "在日常生活中，我们要认真学习和使用这个词。",
+        "pinyin": "",
+        "english": "This word should be carefully learned and used in everyday life.",
+        "burmese": "နေ့စဉ်ဘဝမှာ ဒီစကားလုံးကို သေချာလေ့လာပြီး အသုံးပြုသင့်တယ်။"
+      },
+      {
+        "chinese": "老师用一个例子解释了这个词的意思。",
+        "pinyin": "",
+        "english": "The teacher explained the meaning of this word with an example.",
+        "burmese": "ဆရာက ဥပမာတစ်ခုနဲ့ ဒီစကားလုံးရဲ့ အဓိပ္ပာယ်ကို ရှင်းပြခဲ့တယ်။"
+      },
+      {
+        "chinese": "请把这个词写下来，并试着用它造句。",
+        "pinyin": "",
+        "english": "Please write this word down and try to make a sentence with it.",
+        "burmese": "ဒီစကားလုံးကို ရေးမှတ်ပြီး ဝါကျဖွဲ့ကြည့်ပါ။"
+      }
+    ]
+  },
+  {
+    "word": "辩解",
+    "pinyin": "biànjiě",
+    "english": "explain; justify; offer a defense",
+    "burmese": "ဆင်ခြေပေးရှင်းပြသည်",
+    "level": 6,
+    "example": "在日常生活中，我们要认真学习和使用这个词。",
+    "examplePinyin": "",
+    "exampleEnglish": "This word should be carefully learned and used in everyday life.",
+    "exampleBurmese": "နေ့စဉ်ဘဝမှာ ဒီစကားလုံးကို သေချာလေ့လာပြီး အသုံးပြုသင့်တယ်။",
+    "examples": [
+      {
+        "chinese": "在日常生活中，我们要认真学习和使用这个词。",
+        "pinyin": "",
+        "english": "This word should be carefully learned and used in everyday life.",
+        "burmese": "နေ့စဉ်ဘဝမှာ ဒီစကားလုံးကို သေချာလေ့လာပြီး အသုံးပြုသင့်တယ်။"
+      },
+      {
+        "chinese": "老师用一个例子解释了这个词的意思。",
+        "pinyin": "",
+        "english": "The teacher explained the meaning of this word with an example.",
+        "burmese": "ဆရာက ဥပမာတစ်ခုနဲ့ ဒီစကားလုံးရဲ့ အဓိပ္ပာယ်ကို ရှင်းပြခဲ့တယ်။"
+      },
+      {
+        "chinese": "请把这个词写下来，并试着用它造句。",
+        "pinyin": "",
+        "english": "Please write this word down and try to make a sentence with it.",
+        "burmese": "ဒီစကားလုံးကို ရေးမှတ်ပြီး ဝါကျဖွဲ့ကြည့်ပါ။"
+      }
+    ]
+  },
+  {
+    "word": "辩证",
+    "pinyin": "biànzhèng",
+    "english": "examine dialectically; dialectical",
+    "burmese": "ဘက်စုံဆင်ခြင်သုံးသပ်သည်",
+    "level": 6,
+    "example": "在日常生活中，我们要认真学习和使用这个词。",
+    "examplePinyin": "",
+    "exampleEnglish": "This word should be carefully learned and used in everyday life.",
+    "exampleBurmese": "နေ့စဉ်ဘဝမှာ ဒီစကားလုံးကို သေချာလေ့လာပြီး အသုံးပြုသင့်တယ်။",
+    "examples": [
+      {
+        "chinese": "在日常生活中，我们要认真学习和使用这个词。",
+        "pinyin": "",
+        "english": "This word should be carefully learned and used in everyday life.",
+        "burmese": "နေ့စဉ်ဘဝမှာ ဒီစကားလုံးကို သေချာလေ့လာပြီး အသုံးပြုသင့်တယ်။"
+      },
+      {
+        "chinese": "老师用一个例子解释了这个词的意思。",
+        "pinyin": "",
+        "english": "The teacher explained the meaning of this word with an example.",
+        "burmese": "ဆရာက ဥပမာတစ်ခုနဲ့ ဒီစကားလုံးရဲ့ အဓိပ္ပာယ်ကို ရှင်းပြခဲ့တယ်။"
+      },
+      {
+        "chinese": "请把这个词写下来，并试着用它造句。",
+        "pinyin": "",
+        "english": "Please write this word down and try to make a sentence with it.",
+        "burmese": "ဒီစကားလုံးကို ရေးမှတ်ပြီး ဝါကျဖွဲ့ကြည့်ပါ။"
+      }
+    ]
+  },
+  {
+    "word": "辫子",
+    "pinyin": "biànzi",
+    "english": "plait; braid; pigtail",
+    "burmese": "ကျစ်ဆံမြီး",
+    "level": 6,
+    "example": "在日常生活中，我们要认真学习和使用这个词。",
+    "examplePinyin": "",
+    "exampleEnglish": "This word should be carefully learned and used in everyday life.",
+    "exampleBurmese": "နေ့စဉ်ဘဝမှာ ဒီစကားလုံးကို သေချာလေ့လာပြီး အသုံးပြုသင့်တယ်။",
+    "examples": [
+      {
+        "chinese": "在日常生活中，我们要认真学习和使用这个词。",
+        "pinyin": "",
+        "english": "This word should be carefully learned and used in everyday life.",
+        "burmese": "နေ့စဉ်ဘဝမှာ ဒီစကားလုံးကို သေချာလေ့လာပြီး အသုံးပြုသင့်တယ်။"
+      },
+      {
+        "chinese": "老师用一个例子解释了这个词的意思。",
+        "pinyin": "",
+        "english": "The teacher explained the meaning of this word with an example.",
+        "burmese": "ဆရာက ဥပမာတစ်ခုနဲ့ ဒီစကားလုံးရဲ့ အဓိပ္ပာယ်ကို ရှင်းပြခဲ့တယ်။"
+      },
+      {
+        "chinese": "请把这个词写下来，并试着用它造句。",
+        "pinyin": "",
+        "english": "Please write this word down and try to make a sentence with it.",
+        "burmese": "ဒီစကားလုံးကို ရေးမှတ်ပြီး ဝါကျဖွဲ့ကြည့်ပါ။"
+      }
+    ]
+  },
+  {
+    "word": "标本",
+    "pinyin": "biāoběn",
+    "english": "specimen; sample",
+    "burmese": "နမူနာပစ္စည်း; စမ်းသပ်နမူနာ",
+    "level": 6,
+    "example": "在日常生活中，我们要认真学习和使用这个词。",
+    "examplePinyin": "",
+    "exampleEnglish": "This word should be carefully learned and used in everyday life.",
+    "exampleBurmese": "နေ့စဉ်ဘဝမှာ ဒီစကားလုံးကို သေချာလေ့လာပြီး အသုံးပြုသင့်တယ်။",
+    "examples": [
+      {
+        "chinese": "在日常生活中，我们要认真学习和使用这个词。",
+        "pinyin": "",
+        "english": "This word should be carefully learned and used in everyday life.",
+        "burmese": "နေ့စဉ်ဘဝမှာ ဒီစကားလုံးကို သေချာလေ့လာပြီး အသုံးပြုသင့်တယ်။"
+      },
+      {
+        "chinese": "老师用一个例子解释了这个词的意思。",
+        "pinyin": "",
+        "english": "The teacher explained the meaning of this word with an example.",
+        "burmese": "ဆရာက ဥပမာတစ်ခုနဲ့ ဒီစကားလုံးရဲ့ အဓိပ္ပာယ်ကို ရှင်းပြခဲ့တယ်။"
+      },
+      {
+        "chinese": "请把这个词写下来，并试着用它造句。",
+        "pinyin": "",
+        "english": "Please write this word down and try to make a sentence with it.",
+        "burmese": "ဒီစကားလုံးကို ရေးမှတ်ပြီး ဝါကျဖွဲ့ကြည့်ပါ။"
+      }
+    ]
+  },
+  {
+    "word": "标记",
+    "pinyin": "biāojì",
+    "english": "sign; mark; symbol",
+    "burmese": "အမှတ်အသား; သင်္ကေတ",
+    "level": 6,
+    "example": "在日常生活中，我们要认真学习和使用这个词。",
+    "examplePinyin": "",
+    "exampleEnglish": "This word should be carefully learned and used in everyday life.",
+    "exampleBurmese": "နေ့စဉ်ဘဝမှာ ဒီစကားလုံးကို သေချာလေ့လာပြီး အသုံးပြုသင့်တယ်။",
+    "examples": [
+      {
+        "chinese": "在日常生活中，我们要认真学习和使用这个词。",
+        "pinyin": "",
+        "english": "This word should be carefully learned and used in everyday life.",
+        "burmese": "နေ့စဉ်ဘဝမှာ ဒီစကားလုံးကို သေချာလေ့လာပြီး အသုံးပြုသင့်တယ်။"
+      },
+      {
+        "chinese": "老师用一个例子解释了这个词的意思。",
+        "pinyin": "",
+        "english": "The teacher explained the meaning of this word with an example.",
+        "burmese": "ဆရာက ဥပမာတစ်ခုနဲ့ ဒီစကားလုံးရဲ့ အဓိပ္ပာယ်ကို ရှင်းပြခဲ့တယ်။"
+      },
+      {
+        "chinese": "请把这个词写下来，并试着用它造句。",
+        "pinyin": "",
+        "english": "Please write this word down and try to make a sentence with it.",
+        "burmese": "ဒီစကားလုံးကို ရေးမှတ်ပြီး ဝါကျဖွဲ့ကြည့်ပါ။"
+      }
+    ]
+  },
+  {
+    "word": "标题",
+    "pinyin": "biāotí",
+    "english": "title; header; headline; caption",
+    "burmese": "ခေါင်းစဉ်; သတင်းခေါင်းစဉ်",
+    "level": 6,
+    "example": "在日常生活中，我们要认真学习和使用这个词。",
+    "examplePinyin": "",
+    "exampleEnglish": "This word should be carefully learned and used in everyday life.",
+    "exampleBurmese": "နေ့စဉ်ဘဝမှာ ဒီစကားလုံးကို သေချာလေ့လာပြီး အသုံးပြုသင့်တယ်။",
+    "examples": [
+      {
+        "chinese": "在日常生活中，我们要认真学习和使用这个词。",
+        "pinyin": "",
+        "english": "This word should be carefully learned and used in everyday life.",
+        "burmese": "နေ့စဉ်ဘဝမှာ ဒီစကားလုံးကို သေချာလေ့လာပြီး အသုံးပြုသင့်တယ်။"
+      },
+      {
+        "chinese": "老师用一个例子解释了这个词的意思。",
+        "pinyin": "",
+        "english": "The teacher explained the meaning of this word with an example.",
+        "burmese": "ဆရာက ဥပမာတစ်ခုနဲ့ ဒီစကားလုံးရဲ့ အဓိပ္ပာယ်ကို ရှင်းပြခဲ့တယ်။"
+      },
+      {
+        "chinese": "请把这个词写下来，并试着用它造句。",
+        "pinyin": "",
+        "english": "Please write this word down and try to make a sentence with it.",
+        "burmese": "ဒီစကားလုံးကို ရေးမှတ်ပြီး ဝါကျဖွဲ့ကြည့်ပါ။"
+      }
+    ]
+  },
+  {
+    "word": "表决",
+    "pinyin": "biǎojué",
+    "english": "decide by vote; vote",
+    "burmese": "မဲခွဲဆုံးဖြတ်သည်",
+    "level": 6,
+    "example": "在日常生活中，我们要认真学习和使用这个词。",
+    "examplePinyin": "",
+    "exampleEnglish": "This word should be carefully learned and used in everyday life.",
+    "exampleBurmese": "နေ့စဉ်ဘဝမှာ ဒီစကားလုံးကို သေချာလေ့လာပြီး အသုံးပြုသင့်တယ်။",
+    "examples": [
+      {
+        "chinese": "在日常生活中，我们要认真学习和使用这个词。",
+        "pinyin": "",
+        "english": "This word should be carefully learned and used in everyday life.",
+        "burmese": "နေ့စဉ်ဘဝမှာ ဒီစကားလုံးကို သေချာလေ့လာပြီး အသုံးပြုသင့်တယ်။"
+      },
+      {
+        "chinese": "老师用一个例子解释了这个词的意思。",
+        "pinyin": "",
+        "english": "The teacher explained the meaning of this word with an example.",
+        "burmese": "ဆရာက ဥပမာတစ်ခုနဲ့ ဒီစကားလုံးရဲ့ အဓိပ္ပာယ်ကို ရှင်းပြခဲ့တယ်။"
+      },
+      {
+        "chinese": "请把这个词写下来，并试着用它造句。",
+        "pinyin": "",
+        "english": "Please write this word down and try to make a sentence with it.",
+        "burmese": "ဒီစကားလုံးကို ရေးမှတ်ပြီး ဝါကျဖွဲ့ကြည့်ပါ။"
+      }
+    ]
+  },
+  {
+    "word": "表态",
+    "pinyin": "biǎotài",
+    "english": "make one's position known; state one's stand",
+    "burmese": "မိမိသဘောထားကို ထုတ်ဖော်ပြောဆိုသည်",
+    "level": 6,
+    "example": "在日常生活中，我们要认真学习和使用这个词。",
+    "examplePinyin": "",
+    "exampleEnglish": "This word should be carefully learned and used in everyday life.",
+    "exampleBurmese": "နေ့စဉ်ဘဝမှာ ဒီစကားလုံးကို သေချာလေ့လာပြီး အသုံးပြုသင့်တယ်။",
+    "examples": [
+      {
+        "chinese": "在日常生活中，我们要认真学习和使用这个词。",
+        "pinyin": "",
+        "english": "This word should be carefully learned and used in everyday life.",
+        "burmese": "နေ့စဉ်ဘဝမှာ ဒီစကားလုံးကို သေချာလေ့လာပြီး အသုံးပြုသင့်တယ်။"
+      },
+      {
+        "chinese": "老师用一个例子解释了这个词的意思。",
+        "pinyin": "",
+        "english": "The teacher explained the meaning of this word with an example.",
+        "burmese": "ဆရာက ဥပမာတစ်ခုနဲ့ ဒီစကားလုံးရဲ့ အဓိပ္ပာယ်ကို ရှင်းပြခဲ့တယ်။"
+      },
+      {
+        "chinese": "请把这个词写下来，并试着用它造句。",
+        "pinyin": "",
+        "english": "Please write this word down and try to make a sentence with it.",
+        "burmese": "ဒီစကားလုံးကို ရေးမှတ်ပြီး ဝါကျဖွဲ့ကြည့်ပါ။"
+      }
+    ]
+  },
+  {
+    "word": "表彰",
+    "pinyin": "biǎozhāng",
+    "english": "commend; recognize; honor",
+    "burmese": "ချီးကျူးဂုဏ်ပြုသည်",
+    "level": 6,
+    "example": "在日常生活中，我们要认真学习和使用这个词。",
+    "examplePinyin": "",
+    "exampleEnglish": "This word should be carefully learned and used in everyday life.",
+    "exampleBurmese": "နေ့စဉ်ဘဝမှာ ဒီစကားလုံးကို သေချာလေ့လာပြီး အသုံးပြုသင့်တယ်။",
+    "examples": [
+      {
+        "chinese": "在日常生活中，我们要认真学习和使用这个词。",
+        "pinyin": "",
+        "english": "This word should be carefully learned and used in everyday life.",
+        "burmese": "နေ့စဉ်ဘဝမှာ ဒီစကားလုံးကို သေချာလေ့လာပြီး အသုံးပြုသင့်တယ်။"
+      },
+      {
+        "chinese": "老师用一个例子解释了这个词的意思。",
+        "pinyin": "",
+        "english": "The teacher explained the meaning of this word with an example.",
+        "burmese": "ဆရာက ဥပမာတစ်ခုနဲ့ ဒီစကားလုံးရဲ့ အဓိပ္ပာယ်ကို ရှင်းပြခဲ့တယ်။"
+      },
+      {
+        "chinese": "请把这个词写下来，并试着用它造句。",
+        "pinyin": "",
+        "english": "Please write this word down and try to make a sentence with it.",
+        "burmese": "ဒီစကားလုံးကို ရေးမှတ်ပြီး ဝါကျဖွဲ့ကြည့်ပါ။"
+      }
+    ]
+  },
+  {
+    "word": "憋",
+    "pinyin": "biē",
+    "english": "hold in; hold one's breath; suppress",
+    "burmese": "အောင့်ထားသည်; ချုပ်တည်းထားသည်",
+    "level": 6,
+    "example": "在日常生活中，我们要认真学习和使用这个词。",
+    "examplePinyin": "",
+    "exampleEnglish": "This word should be carefully learned and used in everyday life.",
+    "exampleBurmese": "နေ့စဉ်ဘဝမှာ ဒီစကားလုံးကို သေချာလေ့လာပြီး အသုံးပြုသင့်တယ်။",
+    "examples": [
+      {
+        "chinese": "在日常生活中，我们要认真学习和使用这个词。",
+        "pinyin": "",
+        "english": "This word should be carefully learned and used in everyday life.",
+        "burmese": "နေ့စဉ်ဘဝမှာ ဒီစကားလုံးကို သေချာလေ့လာပြီး အသုံးပြုသင့်တယ်။"
+      },
+      {
+        "chinese": "老师用一个例子解释了这个词的意思。",
+        "pinyin": "",
+        "english": "The teacher explained the meaning of this word with an example.",
+        "burmese": "ဆရာက ဥပမာတစ်ခုနဲ့ ဒီစကားလုံးရဲ့ အဓိပ္ပာယ်ကို ရှင်းပြခဲ့တယ်။"
+      },
+      {
+        "chinese": "请把这个词写下来，并试着用它造句。",
+        "pinyin": "",
+        "english": "Please write this word down and try to make a sentence with it.",
+        "burmese": "ဒီစကားလုံးကို ရေးမှတ်ပြီး ဝါကျဖွဲ့ကြည့်ပါ။"
+      }
+    ]
+  },
+  {
+    "word": "别墅",
+    "pinyin": "biéshù",
+    "english": "villa; detached house",
+    "burmese": "ဗီလာအိမ်; သီးခြားအိမ်ကြီး",
+    "level": 6,
+    "example": "在日常生活中，我们要认真学习和使用这个词。",
+    "examplePinyin": "",
+    "exampleEnglish": "This word should be carefully learned and used in everyday life.",
+    "exampleBurmese": "နေ့စဉ်ဘဝမှာ ဒီစကားလုံးကို သေချာလေ့လာပြီး အသုံးပြုသင့်တယ်။",
+    "examples": [
+      {
+        "chinese": "在日常生活中，我们要认真学习和使用这个词。",
+        "pinyin": "",
+        "english": "This word should be carefully learned and used in everyday life.",
+        "burmese": "နေ့စဉ်ဘဝမှာ ဒီစကားလုံးကို သေချာလေ့လာပြီး အသုံးပြုသင့်တယ်။"
+      },
+      {
+        "chinese": "老师用一个例子解释了这个词的意思。",
+        "pinyin": "",
+        "english": "The teacher explained the meaning of this word with an example.",
+        "burmese": "ဆရာက ဥပမာတစ်ခုနဲ့ ဒီစကားလုံးရဲ့ အဓိပ္ပာယ်ကို ရှင်းပြခဲ့တယ်။"
+      },
+      {
+        "chinese": "请把这个词写下来，并试着用它造句。",
+        "pinyin": "",
+        "english": "Please write this word down and try to make a sentence with it.",
+        "burmese": "ဒီစကားလုံးကို ရေးမှတ်ပြီး ဝါကျဖွဲ့ကြည့်ပါ။"
+      }
+    ]
+  },
+  {
+    "word": "别致",
+    "pinyin": "biézhì",
+    "english": "unique; unconventional; distinctive",
+    "burmese": "ထူးခြားဆန်းသစ်သော",
+    "level": 6,
+    "example": "在日常生活中，我们要认真学习和使用这个词。",
+    "examplePinyin": "",
+    "exampleEnglish": "This word should be carefully learned and used in everyday life.",
+    "exampleBurmese": "နေ့စဉ်ဘဝမှာ ဒီစကားလုံးကို သေချာလေ့လာပြီး အသုံးပြုသင့်တယ်။",
+    "examples": [
+      {
+        "chinese": "在日常生活中，我们要认真学习和使用这个词。",
+        "pinyin": "",
+        "english": "This word should be carefully learned and used in everyday life.",
+        "burmese": "နေ့စဉ်ဘဝမှာ ဒီစကားလုံးကို သေချာလေ့လာပြီး အသုံးပြုသင့်တယ်။"
+      },
+      {
+        "chinese": "老师用一个例子解释了这个词的意思。",
+        "pinyin": "",
+        "english": "The teacher explained the meaning of this word with an example.",
+        "burmese": "ဆရာက ဥပမာတစ်ခုနဲ့ ဒီစကားလုံးရဲ့ အဓိပ္ပာယ်ကို ရှင်းပြခဲ့တယ်။"
+      },
+      {
+        "chinese": "请把这个词写下来，并试着用它造句。",
+        "pinyin": "",
+        "english": "Please write this word down and try to make a sentence with it.",
+        "burmese": "ဒီစကားလုံးကို ရေးမှတ်ပြီး ဝါကျဖွဲ့ကြည့်ပါ။"
+      }
+    ]
+  },
+  {
+    "word": "别扭",
+    "pinyin": "bièniu",
+    "english": "awkward; uncomfortable; unnatural",
+    "burmese": "အနေခက်သော; သဘာဝမကျသော",
+    "level": 6,
+    "example": "在日常生活中，我们要认真学习和使用这个词。",
+    "examplePinyin": "",
+    "exampleEnglish": "This word should be carefully learned and used in everyday life.",
+    "exampleBurmese": "နေ့စဉ်ဘဝမှာ ဒီစကားလုံးကို သေချာလေ့လာပြီး အသုံးပြုသင့်တယ်။",
+    "examples": [
+      {
+        "chinese": "在日常生活中，我们要认真学习和使用这个词。",
+        "pinyin": "",
+        "english": "This word should be carefully learned and used in everyday life.",
+        "burmese": "နေ့စဉ်ဘဝမှာ ဒီစကားလုံးကို သေချာလေ့လာပြီး အသုံးပြုသင့်တယ်။"
+      },
+      {
+        "chinese": "老师用一个例子解释了这个词的意思。",
+        "pinyin": "",
+        "english": "The teacher explained the meaning of this word with an example.",
+        "burmese": "ဆရာက ဥပမာတစ်ခုနဲ့ ဒီစကားလုံးရဲ့ အဓိပ္ပာယ်ကို ရှင်းပြခဲ့တယ်။"
+      },
+      {
+        "chinese": "请把这个词写下来，并试着用它造句。",
+        "pinyin": "",
+        "english": "Please write this word down and try to make a sentence with it.",
+        "burmese": "ဒီစကားလုံးကို ရေးမှတ်ပြီး ဝါကျဖွဲ့ကြည့်ပါ။"
+      }
+    ]
+  },
+  {
+    "word": "濒临",
+    "pinyin": "bīnlín",
+    "english": "be on the verge of; close to",
+    "burmese": "နီးကပ်နေသည်; ရောက်လုနီးပါးဖြစ်သည်",
+    "level": 6,
+    "example": "在日常生活中，我们要认真学习和使用这个词。",
+    "examplePinyin": "",
+    "exampleEnglish": "This word should be carefully learned and used in everyday life.",
+    "exampleBurmese": "နေ့စဉ်ဘဝမှာ ဒီစကားလုံးကို သေချာလေ့လာပြီး အသုံးပြုသင့်တယ်။",
+    "examples": [
+      {
+        "chinese": "在日常生活中，我们要认真学习和使用这个词。",
+        "pinyin": "",
+        "english": "This word should be carefully learned and used in everyday life.",
+        "burmese": "နေ့စဉ်ဘဝမှာ ဒီစကားလုံးကို သေချာလေ့လာပြီး အသုံးပြုသင့်တယ်။"
+      },
+      {
+        "chinese": "老师用一个例子解释了这个词的意思。",
+        "pinyin": "",
+        "english": "The teacher explained the meaning of this word with an example.",
+        "burmese": "ဆရာက ဥပမာတစ်ခုနဲ့ ဒီစကားလုံးရဲ့ အဓိပ္ပာယ်ကို ရှင်းပြခဲ့တယ်။"
+      },
+      {
+        "chinese": "请把这个词写下来，并试着用它造句。",
+        "pinyin": "",
+        "english": "Please write this word down and try to make a sentence with it.",
+        "burmese": "ဒီစကားလုံးကို ရေးမှတ်ပြီး ဝါကျဖွဲ့ကြည့်ပါ။"
+      }
+    ]
+  },
+  {
+    "word": "冰雹",
+    "pinyin": "bīngbáo",
+    "english": "hail; hailstones",
+    "burmese": "မိုးသီး",
+    "level": 6,
+    "example": "在日常生活中，我们要认真学习和使用这个词。",
+    "examplePinyin": "",
+    "exampleEnglish": "This word should be carefully learned and used in everyday life.",
+    "exampleBurmese": "နေ့စဉ်ဘဝမှာ ဒီစကားလုံးကို သေချာလေ့လာပြီး အသုံးပြုသင့်တယ်။",
+    "examples": [
+      {
+        "chinese": "在日常生活中，我们要认真学习和使用这个词。",
+        "pinyin": "",
+        "english": "This word should be carefully learned and used in everyday life.",
+        "burmese": "နေ့စဉ်ဘဝမှာ ဒီစကားလုံးကို သေချာလေ့လာပြီး အသုံးပြုသင့်တယ်။"
+      },
+      {
+        "chinese": "老师用一个例子解释了这个词的意思。",
+        "pinyin": "",
+        "english": "The teacher explained the meaning of this word with an example.",
+        "burmese": "ဆရာက ဥပမာတစ်ခုနဲ့ ဒီစကားလုံးရဲ့ အဓိပ္ပာယ်ကို ရှင်းပြခဲ့တယ်။"
+      },
+      {
+        "chinese": "请把这个词写下来，并试着用它造句。",
+        "pinyin": "",
+        "english": "Please write this word down and try to make a sentence with it.",
+        "burmese": "ဒီစကားလုံးကို ရေးမှတ်ပြီး ဝါကျဖွဲ့ကြည့်ပါ။"
+      }
+    ]
+  },
+  {
+    "word": "丙",
+    "pinyin": "bǐng",
+    "english": "third Heavenly Stem; third in sequence",
+    "burmese": "တတိယကောင်းကင်တိုင်; အစဉ်လိုက် တတိယ",
+    "level": 6,
+    "example": "在日常生活中，我们要认真学习和使用这个词。",
+    "examplePinyin": "",
+    "exampleEnglish": "This word should be carefully learned and used in everyday life.",
+    "exampleBurmese": "နေ့စဉ်ဘဝမှာ ဒီစကားလုံးကို သေချာလေ့လာပြီး အသုံးပြုသင့်တယ်။",
+    "examples": [
+      {
+        "chinese": "在日常生活中，我们要认真学习和使用这个词。",
+        "pinyin": "",
+        "english": "This word should be carefully learned and used in everyday life.",
+        "burmese": "နေ့စဉ်ဘဝမှာ ဒီစကားလုံးကို သေချာလေ့လာပြီး အသုံးပြုသင့်တယ်။"
+      },
+      {
+        "chinese": "老师用一个例子解释了这个词的意思。",
+        "pinyin": "",
+        "english": "The teacher explained the meaning of this word with an example.",
+        "burmese": "ဆရာက ဥပမာတစ်ခုနဲ့ ဒီစကားလုံးရဲ့ အဓိပ္ပာယ်ကို ရှင်းပြခဲ့တယ်။"
+      },
+      {
+        "chinese": "请把这个词写下来，并试着用它造句。",
+        "pinyin": "",
+        "english": "Please write this word down and try to make a sentence with it.",
+        "burmese": "ဒီစကားလုံးကို ရေးမှတ်ပြီး ဝါကျဖွဲ့ကြည့်ပါ။"
+      }
+    ]
+  },
+  {
+    "word": "并非",
+    "pinyin": "bìngfēi",
+    "english": "really is not; by no means",
+    "burmese": "လုံးဝ မဟုတ်ပါ",
+    "level": 6,
+    "example": "在日常生活中，我们要认真学习和使用这个词。",
+    "examplePinyin": "",
+    "exampleEnglish": "This word should be carefully learned and used in everyday life.",
+    "exampleBurmese": "နေ့စဉ်ဘဝမှာ ဒီစကားလုံးကို သေချာလေ့လာပြီး အသုံးပြုသင့်တယ်။",
+    "examples": [
+      {
+        "chinese": "在日常生活中，我们要认真学习和使用这个词。",
+        "pinyin": "",
+        "english": "This word should be carefully learned and used in everyday life.",
+        "burmese": "နေ့စဉ်ဘဝမှာ ဒီစကားလုံးကို သေချာလေ့လာပြီး အသုံးပြုသင့်တယ်။"
+      },
+      {
+        "chinese": "老师用一个例子解释了这个词的意思。",
+        "pinyin": "",
+        "english": "The teacher explained the meaning of this word with an example.",
+        "burmese": "ဆရာက ဥပမာတစ်ခုနဲ့ ဒီစကားလုံးရဲ့ အဓိပ္ပာယ်ကို ရှင်းပြခဲ့တယ်။"
+      },
+      {
+        "chinese": "请把这个词写下来，并试着用它造句。",
+        "pinyin": "",
+        "english": "Please write this word down and try to make a sentence with it.",
+        "burmese": "ဒီစကားလုံးကို ရေးမှတ်ပြီး ဝါကျဖွဲ့ကြည့်ပါ။"
+      }
+    ]
+  },
+  {
+    "word": "并列",
+    "pinyin": "bìngliè",
+    "english": "stand side by side; be juxtaposed",
+    "burmese": "ယှဉ်တွဲထားသည်",
+    "level": 6,
+    "example": "在日常生活中，我们要认真学习和使用这个词。",
+    "examplePinyin": "",
+    "exampleEnglish": "This word should be carefully learned and used in everyday life.",
+    "exampleBurmese": "နေ့စဉ်ဘဝမှာ ဒီစကားလုံးကို သေချာလေ့လာပြီး အသုံးပြုသင့်တယ်။",
+    "examples": [
+      {
+        "chinese": "在日常生活中，我们要认真学习和使用这个词。",
+        "pinyin": "",
+        "english": "This word should be carefully learned and used in everyday life.",
+        "burmese": "နေ့စဉ်ဘဝမှာ ဒီစကားလုံးကို သေချာလေ့လာပြီး အသုံးပြုသင့်တယ်။"
+      },
+      {
+        "chinese": "老师用一个例子解释了这个词的意思。",
+        "pinyin": "",
+        "english": "The teacher explained the meaning of this word with an example.",
+        "burmese": "ဆရာက ဥပမာတစ်ခုနဲ့ ဒီစကားလုံးရဲ့ အဓိပ္ပာယ်ကို ရှင်းပြခဲ့တယ်။"
+      },
+      {
+        "chinese": "请把这个词写下来，并试着用它造句。",
+        "pinyin": "",
+        "english": "Please write this word down and try to make a sentence with it.",
+        "burmese": "ဒီစကားလုံးကို ရေးမှတ်ပြီး ဝါကျဖွဲ့ကြည့်ပါ။"
+      }
+    ]
+  },
+  {
+    "word": "拨",
+    "pinyin": "bō",
+    "english": "dial; move with a hand; stir; allocate",
+    "burmese": "ဖုန်းနံပါတ်နှိပ်သည်; လက်ဖြင့်ရွှေ့သည်; ခွဲဝေချထားသည်",
+    "level": 6,
+    "example": "在日常生活中，我们要认真学习和使用这个词。",
+    "examplePinyin": "",
+    "exampleEnglish": "This word should be carefully learned and used in everyday life.",
+    "exampleBurmese": "နေ့စဉ်ဘဝမှာ ဒီစကားလုံးကို သေချာလေ့လာပြီး အသုံးပြုသင့်တယ်။",
+    "examples": [
+      {
+        "chinese": "在日常生活中，我们要认真学习和使用这个词。",
+        "pinyin": "",
+        "english": "This word should be carefully learned and used in everyday life.",
+        "burmese": "နေ့စဉ်ဘဝမှာ ဒီစကားလုံးကို သေချာလေ့လာပြီး အသုံးပြုသင့်တယ်။"
+      },
+      {
+        "chinese": "老师用一个例子解释了这个词的意思。",
+        "pinyin": "",
+        "english": "The teacher explained the meaning of this word with an example.",
+        "burmese": "ဆရာက ဥပမာတစ်ခုနဲ့ ဒီစကားလုံးရဲ့ အဓိပ္ပာယ်ကို ရှင်းပြခဲ့တယ်။"
+      },
+      {
+        "chinese": "请把这个词写下来，并试着用它造句。",
+        "pinyin": "",
+        "english": "Please write this word down and try to make a sentence with it.",
+        "burmese": "ဒီစကားလုံးကို ရေးမှတ်ပြီး ဝါကျဖွဲ့ကြည့်ပါ။"
+      }
+    ]
+  },
+  {
+    "word": "波浪",
+    "pinyin": "bōlàng",
+    "english": "wave; waves",
+    "burmese": "လှိုင်း; ရေလှိုင်း",
+    "level": 6,
+    "example": "在日常生活中，我们要认真学习和使用这个词。",
+    "examplePinyin": "",
+    "exampleEnglish": "This word should be carefully learned and used in everyday life.",
+    "exampleBurmese": "နေ့စဉ်ဘဝမှာ ဒီစကားလုံးကို သေချာလေ့လာပြီး အသုံးပြုသင့်တယ်။",
+    "examples": [
+      {
+        "chinese": "在日常生活中，我们要认真学习和使用这个词。",
+        "pinyin": "",
+        "english": "This word should be carefully learned and used in everyday life.",
+        "burmese": "နေ့စဉ်ဘဝမှာ ဒီစကားလုံးကို သေချာလေ့လာပြီး အသုံးပြုသင့်တယ်။"
+      },
+      {
+        "chinese": "老师用一个例子解释了这个词的意思。",
+        "pinyin": "",
+        "english": "The teacher explained the meaning of this word with an example.",
+        "burmese": "ဆရာက ဥပမာတစ်ခုနဲ့ ဒီစကားလုံးရဲ့ အဓိပ္ပာယ်ကို ရှင်းပြခဲ့တယ်။"
+      },
+      {
+        "chinese": "请把这个词写下来，并试着用它造句。",
+        "pinyin": "",
+        "english": "Please write this word down and try to make a sentence with it.",
+        "burmese": "ဒီစကားလုံးကို ရေးမှတ်ပြီး ဝါကျဖွဲ့ကြည့်ပါ။"
+      }
+    ]
+  },
+  {
+    "word": "波涛",
+    "pinyin": "bōtāo",
+    "english": "great waves; billows",
+    "burmese": "လှိုင်းလုံးကြီးများ",
+    "level": 6,
+    "example": "在日常生活中，我们要认真学习和使用这个词。",
+    "examplePinyin": "",
+    "exampleEnglish": "This word should be carefully learned and used in everyday life.",
+    "exampleBurmese": "နေ့စဉ်ဘဝမှာ ဒီစကားလုံးကို သေချာလေ့လာပြီး အသုံးပြုသင့်တယ်။",
+    "examples": [
+      {
+        "chinese": "在日常生活中，我们要认真学习和使用这个词。",
+        "pinyin": "",
+        "english": "This word should be carefully learned and used in everyday life.",
+        "burmese": "နေ့စဉ်ဘဝမှာ ဒီစကားလုံးကို သေချာလေ့လာပြီး အသုံးပြုသင့်တယ်။"
+      },
+      {
+        "chinese": "老师用一个例子解释了这个词的意思。",
+        "pinyin": "",
+        "english": "The teacher explained the meaning of this word with an example.",
+        "burmese": "ဆရာက ဥပမာတစ်ခုနဲ့ ဒီစကားလုံးရဲ့ အဓိပ္ပာယ်ကို ရှင်းပြခဲ့တယ်။"
+      },
+      {
+        "chinese": "请把这个词写下来，并试着用它造句。",
+        "pinyin": "",
+        "english": "Please write this word down and try to make a sentence with it.",
+        "burmese": "ဒီစကားလုံးကို ရေးမှတ်ပြီး ဝါကျဖွဲ့ကြည့်ပါ။"
+      }
+    ]
+  },
+  {
+    "word": "剥削",
+    "pinyin": "bōxuē",
+    "english": "exploit",
+    "burmese": "အမြတ်ထုတ်သည်; ခေါင်းပုံဖြတ်သည်",
+    "level": 6,
+    "example": "在日常生活中，我们要认真学习和使用这个词。",
+    "examplePinyin": "",
+    "exampleEnglish": "This word should be carefully learned and used in everyday life.",
+    "exampleBurmese": "နေ့စဉ်ဘဝမှာ ဒီစကားလုံးကို သေချာလေ့လာပြီး အသုံးပြုသင့်တယ်။",
+    "examples": [
+      {
+        "chinese": "在日常生活中，我们要认真学习和使用这个词。",
+        "pinyin": "",
+        "english": "This word should be carefully learned and used in everyday life.",
+        "burmese": "နေ့စဉ်ဘဝမှာ ဒီစကားလုံးကို သေချာလေ့လာပြီး အသုံးပြုသင့်တယ်။"
+      },
+      {
+        "chinese": "老师用一个例子解释了这个词的意思。",
+        "pinyin": "",
+        "english": "The teacher explained the meaning of this word with an example.",
+        "burmese": "ဆရာက ဥပမာတစ်ခုနဲ့ ဒီစကားလုံးရဲ့ အဓိပ္ပာယ်ကို ရှင်းပြခဲ့တယ်။"
+      },
+      {
+        "chinese": "请把这个词写下来，并试着用它造句。",
+        "pinyin": "",
+        "english": "Please write this word down and try to make a sentence with it.",
+        "burmese": "ဒီစကားလုံးကို ရေးမှတ်ပြီး ဝါကျဖွဲ့ကြည့်ပါ။"
+      }
+    ]
+  },
+  {
+    "word": "播种",
+    "pinyin": "bōzhǒng",
+    "english": "sow seeds; sowing",
+    "burmese": "မျိုးစေ့ကြဲသည်",
+    "level": 6,
+    "example": "在日常生活中，我们要认真学习和使用这个词。",
+    "examplePinyin": "",
+    "exampleEnglish": "This word should be carefully learned and used in everyday life.",
+    "exampleBurmese": "နေ့စဉ်ဘဝမှာ ဒီစကားလုံးကို သေချာလေ့လာပြီး အသုံးပြုသင့်တယ်။",
+    "examples": [
+      {
+        "chinese": "在日常生活中，我们要认真学习和使用这个词。",
+        "pinyin": "",
+        "english": "This word should be carefully learned and used in everyday life.",
+        "burmese": "နေ့စဉ်ဘဝမှာ ဒီစကားလုံးကို သေချာလေ့လာပြီး အသုံးပြုသင့်တယ်။"
+      },
+      {
+        "chinese": "老师用一个例子解释了这个词的意思。",
+        "pinyin": "",
+        "english": "The teacher explained the meaning of this word with an example.",
+        "burmese": "ဆရာက ဥပမာတစ်ခုနဲ့ ဒီစကားလုံးရဲ့ အဓိပ္ပာယ်ကို ရှင်းပြခဲ့တယ်။"
+      },
+      {
+        "chinese": "请把这个词写下来，并试着用它造句。",
+        "pinyin": "",
+        "english": "Please write this word down and try to make a sentence with it.",
+        "burmese": "ဒီစကားလုံးကို ရေးမှတ်ပြီး ဝါကျဖွဲ့ကြည့်ပါ။"
+      }
+    ]
+  },
+  {
+    "word": "伯母",
+    "pinyin": "bómǔ",
+    "english": "aunt; wife of father's elder brother",
+    "burmese": "အဒေါ်; ဖခင်၏ အစ်ကို၏ ဇနီး",
+    "level": 6,
+    "example": "在日常生活中，我们要认真学习和使用这个词。",
+    "examplePinyin": "",
+    "exampleEnglish": "This word should be carefully learned and used in everyday life.",
+    "exampleBurmese": "နေ့စဉ်ဘဝမှာ ဒီစကားလုံးကို သေချာလေ့လာပြီး အသုံးပြုသင့်တယ်။",
+    "examples": [
+      {
+        "chinese": "在日常生活中，我们要认真学习和使用这个词。",
+        "pinyin": "",
+        "english": "This word should be carefully learned and used in everyday life.",
+        "burmese": "နေ့စဉ်ဘဝမှာ ဒီစကားလုံးကို သေချာလေ့လာပြီး အသုံးပြုသင့်တယ်။"
+      },
+      {
+        "chinese": "老师用一个例子解释了这个词的意思。",
+        "pinyin": "",
+        "english": "The teacher explained the meaning of this word with an example.",
+        "burmese": "ဆရာက ဥပမာတစ်ခုနဲ့ ဒီစကားလုံးရဲ့ အဓိပ္ပာယ်ကို ရှင်းပြခဲ့တယ်။"
+      },
+      {
+        "chinese": "请把这个词写下来，并试着用它造句。",
+        "pinyin": "",
+        "english": "Please write this word down and try to make a sentence with it.",
+        "burmese": "ဒီစကားလုံးကို ရေးမှတ်ပြီး ဝါကျဖွဲ့ကြည့်ပါ။"
+      }
+    ]
+  },
+  {
+    "word": "博大精深",
+    "pinyin": "bódàjīngshēn",
+    "english": "broad and profound; extensive and deep",
+    "burmese": "ကျယ်ပြန့်နက်ရှိုင်းသော",
+    "level": 6,
+    "example": "在日常生活中，我们要认真学习和使用这个词。",
+    "examplePinyin": "",
+    "exampleEnglish": "This word should be carefully learned and used in everyday life.",
+    "exampleBurmese": "နေ့စဉ်ဘဝမှာ ဒီစကားလုံးကို သေချာလေ့လာပြီး အသုံးပြုသင့်တယ်။",
+    "examples": [
+      {
+        "chinese": "在日常生活中，我们要认真学习和使用这个词。",
+        "pinyin": "",
+        "english": "This word should be carefully learned and used in everyday life.",
+        "burmese": "နေ့စဉ်ဘဝမှာ ဒီစကားလုံးကို သေချာလေ့လာပြီး အသုံးပြုသင့်တယ်။"
+      },
+      {
+        "chinese": "老师用一个例子解释了这个词的意思。",
+        "pinyin": "",
+        "english": "The teacher explained the meaning of this word with an example.",
+        "burmese": "ဆရာက ဥပမာတစ်ခုနဲ့ ဒီစကားလုံးရဲ့ အဓိပ္ပာယ်ကို ရှင်းပြခဲ့တယ်။"
+      },
+      {
+        "chinese": "请把这个词写下来，并试着用它造句。",
+        "pinyin": "",
+        "english": "Please write this word down and try to make a sentence with it.",
+        "burmese": "ဒီစကားလုံးကို ရေးမှတ်ပြီး ဝါကျဖွဲ့ကြည့်ပါ။"
+      }
+    ]
+  },
+  {
+    "word": "博览会",
+    "pinyin": "bólǎnhuì",
+    "english": "(international) exhibition; exposition",
+    "burmese": "ပြပွဲကြီး; နိုင်ငံတကာပြပွဲ",
+    "level": 6,
+    "example": "在日常生活中，我们要认真学习和使用这个词。",
+    "examplePinyin": "",
+    "exampleEnglish": "This word should be carefully learned and used in everyday life.",
+    "exampleBurmese": "နေ့စဉ်ဘဝမှာ ဒီစကားလုံးကို သေချာလေ့လာပြီး အသုံးပြုသင့်တယ်။",
+    "examples": [
+      {
+        "chinese": "在日常生活中，我们要认真学习和使用这个词。",
+        "pinyin": "",
+        "english": "This word should be carefully learned and used in everyday life.",
+        "burmese": "နေ့စဉ်ဘဝမှာ ဒီစကားလုံးကို သေချာလေ့လာပြီး အသုံးပြုသင့်တယ်။"
+      },
+      {
+        "chinese": "老师用一个例子解释了这个词的意思。",
+        "pinyin": "",
+        "english": "The teacher explained the meaning of this word with an example.",
+        "burmese": "ဆရာက ဥပမာတစ်ခုနဲ့ ဒီစကားလုံးရဲ့ အဓိပ္ပာယ်ကို ရှင်းပြခဲ့တယ်။"
+      },
+      {
+        "chinese": "请把这个词写下来，并试着用它造句。",
+        "pinyin": "",
+        "english": "Please write this word down and try to make a sentence with it.",
+        "burmese": "ဒီစကားလုံးကို ရေးမှတ်ပြီး ဝါကျဖွဲ့ကြည့်ပါ။"
+      }
+    ]
+  },
+  {
+    "word": "搏斗",
+    "pinyin": "bódòu",
+    "english": "fight; struggle; wrestle",
+    "burmese": "တိုက်ခိုက်သည်; ရုန်းကန်သည်",
+    "level": 6,
+    "example": "在日常生活中，我们要认真学习和使用这个词。",
+    "examplePinyin": "",
+    "exampleEnglish": "This word should be carefully learned and used in everyday life.",
+    "exampleBurmese": "နေ့စဉ်ဘဝမှာ ဒီစကားလုံးကို သေချာလေ့လာပြီး အသုံးပြုသင့်တယ်။",
+    "examples": [
+      {
+        "chinese": "在日常生活中，我们要认真学习和使用这个词。",
+        "pinyin": "",
+        "english": "This word should be carefully learned and used in everyday life.",
+        "burmese": "နေ့စဉ်ဘဝမှာ ဒီစကားလုံးကို သေချာလေ့လာပြီး အသုံးပြုသင့်တယ်။"
+      },
+      {
+        "chinese": "老师用一个例子解释了这个词的意思。",
+        "pinyin": "",
+        "english": "The teacher explained the meaning of this word with an example.",
+        "burmese": "ဆရာက ဥပမာတစ်ခုနဲ့ ဒီစကားလုံးရဲ့ အဓိပ္ပာယ်ကို ရှင်းပြခဲ့တယ်။"
+      },
+      {
+        "chinese": "请把这个词写下来，并试着用它造句。",
+        "pinyin": "",
+        "english": "Please write this word down and try to make a sentence with it.",
+        "burmese": "ဒီစကားလုံးကို ရေးမှတ်ပြီး ဝါကျဖွဲ့ကြည့်ပါ။"
+      }
+    ]
+  },
+  {
+    "word": "薄弱",
+    "pinyin": "bóruò",
+    "english": "weak; frail; deficient",
+    "burmese": "အားနည်းသော; မခိုင်မာသော",
+    "level": 6,
+    "example": "在日常生活中，我们要认真学习和使用这个词。",
+    "examplePinyin": "",
+    "exampleEnglish": "This word should be carefully learned and used in everyday life.",
+    "exampleBurmese": "နေ့စဉ်ဘဝမှာ ဒီစကားလုံးကို သေချာလေ့လာပြီး အသုံးပြုသင့်တယ်။",
+    "examples": [
+      {
+        "chinese": "在日常生活中，我们要认真学习和使用这个词。",
+        "pinyin": "",
+        "english": "This word should be carefully learned and used in everyday life.",
+        "burmese": "နေ့စဉ်ဘဝမှာ ဒီစကားလုံးကို သေချာလေ့လာပြီး အသုံးပြုသင့်တယ်။"
+      },
+      {
+        "chinese": "老师用一个例子解释了这个词的意思。",
+        "pinyin": "",
+        "english": "The teacher explained the meaning of this word with an example.",
+        "burmese": "ဆရာက ဥပမာတစ်ခုနဲ့ ဒီစကားလုံးရဲ့ အဓိပ္ပာယ်ကို ရှင်းပြခဲ့တယ်။"
+      },
+      {
+        "chinese": "请把这个词写下来，并试着用它造句。",
+        "pinyin": "",
+        "english": "Please write this word down and try to make a sentence with it.",
+        "burmese": "ဒီစကားလုံးကို ရေးမှတ်ပြီး ဝါကျဖွဲ့ကြည့်ပါ။"
+      }
+    ]
+  },
+  {
+    "word": "补偿",
+    "pinyin": "bǔcháng",
+    "english": "compensation; compensate; make up for",
+    "burmese": "လျော်ကြေးပေးသည်; အစားထိုးဖြည့်ဆည်းသည်",
+    "level": 6,
+    "example": "在日常生活中，我们要认真学习和使用这个词。",
+    "examplePinyin": "",
+    "exampleEnglish": "This word should be carefully learned and used in everyday life.",
+    "exampleBurmese": "နေ့စဉ်ဘဝမှာ ဒီစကားလုံးကို သေချာလေ့လာပြီး အသုံးပြုသင့်တယ်။",
+    "examples": [
+      {
+        "chinese": "在日常生活中，我们要认真学习和使用这个词。",
+        "pinyin": "",
+        "english": "This word should be carefully learned and used in everyday life.",
+        "burmese": "နေ့စဉ်ဘဝမှာ ဒီစကားလုံးကို သေချာလေ့လာပြီး အသုံးပြုသင့်တယ်။"
+      },
+      {
+        "chinese": "老师用一个例子解释了这个词的意思。",
+        "pinyin": "",
+        "english": "The teacher explained the meaning of this word with an example.",
+        "burmese": "ဆရာက ဥပမာတစ်ခုနဲ့ ဒီစကားလုံးရဲ့ အဓိပ္ပာယ်ကို ရှင်းပြခဲ့တယ်။"
+      },
+      {
+        "chinese": "请把这个词写下来，并试着用它造句。",
+        "pinyin": "",
+        "english": "Please write this word down and try to make a sentence with it.",
+        "burmese": "ဒီစကားလုံးကို ရေးမှတ်ပြီး ဝါကျဖွဲ့ကြည့်ပါ။"
+      }
+    ]
+  },
+  {
+    "word": "补救",
+    "pinyin": "bǔjiù",
+    "english": "remedy; repair; take corrective action",
+    "burmese": "ပြန်လည်ကုစားသည်; ပြုပြင်ဖြေရှင်းသည်",
+    "level": 6,
+    "example": "在日常生活中，我们要认真学习和使用这个词。",
+    "examplePinyin": "",
+    "exampleEnglish": "This word should be carefully learned and used in everyday life.",
+    "exampleBurmese": "နေ့စဉ်ဘဝမှာ ဒီစကားလုံးကို သေချာလေ့လာပြီး အသုံးပြုသင့်တယ်။",
+    "examples": [
+      {
+        "chinese": "在日常生活中，我们要认真学习和使用这个词。",
+        "pinyin": "",
+        "english": "This word should be carefully learned and used in everyday life.",
+        "burmese": "နေ့စဉ်ဘဝမှာ ဒီစကားလုံးကို သေချာလေ့လာပြီး အသုံးပြုသင့်တယ်။"
+      },
+      {
+        "chinese": "老师用一个例子解释了这个词的意思。",
+        "pinyin": "",
+        "english": "The teacher explained the meaning of this word with an example.",
+        "burmese": "ဆရာက ဥပမာတစ်ခုနဲ့ ဒီစကားလုံးရဲ့ အဓိပ္ပာယ်ကို ရှင်းပြခဲ့တယ်။"
+      },
+      {
+        "chinese": "请把这个词写下来，并试着用它造句。",
+        "pinyin": "",
+        "english": "Please write this word down and try to make a sentence with it.",
+        "burmese": "ဒီစကားလုံးကို ရေးမှတ်ပြီး ဝါကျဖွဲ့ကြည့်ပါ။"
+      }
+    ]
+  },
+  {
+    "word": "补贴",
+    "pinyin": "bǔtiē",
+    "english": "subsidy; allowance; subsidize",
+    "burmese": "ထောက်ပံ့ကြေး; ထောက်ပံ့သည်",
+    "level": 6,
+    "example": "在日常生活中，我们要认真学习和使用这个词。",
+    "examplePinyin": "",
+    "exampleEnglish": "This word should be carefully learned and used in everyday life.",
+    "exampleBurmese": "နေ့စဉ်ဘဝမှာ ဒီစကားလုံးကို သေချာလေ့လာပြီး အသုံးပြုသင့်တယ်။",
+    "examples": [
+      {
+        "chinese": "在日常生活中，我们要认真学习和使用这个词。",
+        "pinyin": "",
+        "english": "This word should be carefully learned and used in everyday life.",
+        "burmese": "နေ့စဉ်ဘဝမှာ ဒီစကားလုံးကို သေချာလေ့လာပြီး အသုံးပြုသင့်တယ်။"
+      },
+      {
+        "chinese": "老师用一个例子解释了这个词的意思。",
+        "pinyin": "",
+        "english": "The teacher explained the meaning of this word with an example.",
+        "burmese": "ဆရာက ဥပမာတစ်ခုနဲ့ ဒီစကားလုံးရဲ့ အဓိပ္ပာယ်ကို ရှင်းပြခဲ့တယ်။"
+      },
+      {
+        "chinese": "请把这个词写下来，并试着用它造句。",
+        "pinyin": "",
+        "english": "Please write this word down and try to make a sentence with it.",
+        "burmese": "ဒီစကားလုံးကို ရေးမှတ်ပြီး ဝါကျဖွဲ့ကြည့်ပါ။"
+      }
+    ]
+  }];;;;;;;; 
 
 const search=document.getElementById('vocabSearch');
 const filter=document.getElementById('levelFilter');
