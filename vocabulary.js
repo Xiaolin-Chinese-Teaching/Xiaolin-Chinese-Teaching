@@ -1,4 +1,4 @@
-const vocabulary=[
+const vocabularyconst vocabulary=[
   {
     "word": "爱",
     "pinyin": "ài",
@@ -57110,14 +57110,14 @@ const vocabulary=[
       {
         "chinese": "不要用别人的缺点来贬低他们。",
         "pinyin": "",
-        "english": "",
-        "burmese": ""
+        "english": "Do not use other people's shortcomings to belittle them.",
+        "burmese": "အခြားသူတွေကို နှိမ်ချဖို့ သူတို့ရဲ့ အားနည်းချက်တွေကို မသုံးပါနဲ့။"
       },
       {
         "chinese": "他拒绝贬低竞争对手来抬高自己。",
         "pinyin": "",
-        "english": "",
-        "burmese": ""
+        "english": "He refuses to put down his competitors to make himself look better.",
+        "burmese": "သူ့ကိုယ်သူ မြှင့်တင်ပြဖို့ ပြိုင်ဘက်တွေကို နှိမ်ချပြောဆိုဖို့ သူငြင်းဆန်တယ်။"
       }
     ]
   },
@@ -57141,14 +57141,14 @@ const vocabulary=[
       {
         "chinese": "这个词有贬义，不适合用来称赞别人。",
         "pinyin": "",
-        "english": "",
-        "burmese": ""
+        "english": "This word has a negative meaning and is not suitable for praising others.",
+        "burmese": "ဒီစကားလုံးမှာ အနှုတ်သဘောရှိလို့ အခြားသူတွေကို ချီးကျူးရာမှာ မသင့်တော်ဘူး။"
       },
       {
         "chinese": "在正式写作中，要避免使用带有贬义的表达。",
         "pinyin": "",
-        "english": "",
-        "burmese": ""
+        "english": "In formal writing, avoid expressions with negative connotations.",
+        "burmese": "တရားဝင်စာရေးသားရာမှာ အနှုတ်သဘောဆောင်တဲ့ အသုံးအနှုန်းတွေကို ရှောင်သင့်တယ်။"
       }
     ]
   },
@@ -57172,14 +57172,14 @@ const vocabulary=[
       {
         "chinese": "这个枕头洗过以后变得又薄又扁。",
         "pinyin": "",
-        "english": "",
-        "burmese": ""
+        "english": "This pillow became thin and flat after being washed.",
+        "burmese": "ဒီခေါင်းအုံးက လျှော်ပြီးနောက် ပါးပြီး ပြားသွားတယ်။"
       },
       {
         "chinese": "把纸箱压扁后再放进回收箱。",
         "pinyin": "",
-        "english": "",
-        "burmese": ""
+        "english": "Flatten the cardboard box before putting it in the recycling bin.",
+        "burmese": "ကတ်ထူပုံးကို ပြားအောင်ဖိပြီးမှ ပြန်လည်အသုံးပြုရေးပုံးထဲ ထည့်ပါ။"
       }
     ]
   },
@@ -57191,26 +57191,26 @@ const vocabulary=[
     "level": 6,
     "example": "家里突然发生变故，他只好提前回去。",
     "examplePinyin": "",
-    "exampleEnglish": "An unexpected event happened in his family, so he had to return early.",
-    "exampleBurmese": "သူ့မိသားစုမှာ မမျှော်လင့်ထားတဲ့ အဖြစ်အပျက် ဖြစ်သွားလို့ စောစောပြန်ရတယ်။",
+    "exampleEnglish": "Something unexpected happened at home, so he had to return early.",
+    "exampleBurmese": "အိမ်မှာ မမျှော်လင့်ထားတဲ့ အဖြစ်အပျက်တစ်ခု ရုတ်တရက် ဖြစ်ခဲ့လို့ သူ စောစောပြန်ခဲ့ရတယ်။",
     "examples": [
       {
         "chinese": "家里突然发生变故，他只好提前回去。",
         "pinyin": "",
-        "english": "An unexpected event happened in his family, so he had to return early.",
-        "burmese": "သူ့မိသားစုမှာ မမျှော်လင့်ထားတဲ့ အဖြစ်အပျက် ဖြစ်သွားလို့ စောစောပြန်ရတယ်။"
+        "english": "Something unexpected happened at home, so he had to return early.",
+        "burmese": "အိမ်မှာ မမျှော်လင့်ထားတဲ့ အဖြစ်အပျက်တစ်ခု ရုတ်တရက် ဖြစ်ခဲ့လို့ သူ စောစောပြန်ခဲ့ရတယ်။"
       },
       {
         "chinese": "这次家庭变故让他不得不暂停学业。",
         "pinyin": "",
-        "english": "",
-        "burmese": ""
+        "english": "This family crisis forced him to suspend his studies.",
+        "burmese": "ဒီမိသားစုအရေးအခင်းကြောင့် သူ့ပညာရေးကို မဖြစ်မနေ ခေတ္တရပ်နားခဲ့ရတယ်။"
       },
       {
         "chinese": "面对生活中的变故，我们要保持冷静。",
         "pinyin": "",
-        "english": "",
-        "burmese": ""
+        "english": "When facing unexpected changes in life, we should remain calm.",
+        "burmese": "ဘဝမှာ မမျှော်လင့်ထားတဲ့ အပြောင်းအလဲတွေ ကြုံရတဲ့အခါ တည်ငြိမ်အေးဆေးနေသင့်တယ်။"
       }
     ]
   },
@@ -57223,25 +57223,25 @@ const vocabulary=[
     "example": "这座城市记录了时代的变迁。",
     "examplePinyin": "",
     "exampleEnglish": "This city bears witness to the changes of the times.",
-    "exampleBurmese": "ဒီမြို့က ခေတ်ကာလပြောင်းလဲမှုတွေကို မှတ်တမ်းတင်ထားတယ်။",
+    "exampleBurmese": "ဒီမြို့က ခေတ်ကာလအပြောင်းအလဲတွေကို သက်သေခံနေတယ်။",
     "examples": [
       {
         "chinese": "这座城市记录了时代的变迁。",
         "pinyin": "",
         "english": "This city bears witness to the changes of the times.",
-        "burmese": "ဒီမြို့က ခေတ်ကာလပြောင်းလဲမှုတွေကို မှတ်တမ်းတင်ထားတယ်။"
+        "burmese": "ဒီမြို့က ခေတ်ကာလအပြောင်းအလဲတွေကို သက်သေခံနေတယ်။"
       },
       {
         "chinese": "这本书介绍了中国社会的历史变迁。",
         "pinyin": "",
-        "english": "",
-        "burmese": ""
+        "english": "This book introduces the historical changes in Chinese society.",
+        "burmese": "ဒီစာအုပ်မှာ တရုတ်လူ့အဖွဲ့အစည်းရဲ့ သမိုင်းဝင်ပြောင်းလဲမှုတွေကို မိတ်ဆက်ထားတယ်။"
       },
       {
         "chinese": "从老街的建筑可以看出城市的变迁。",
         "pinyin": "",
-        "english": "",
-        "burmese": ""
+        "english": "The buildings on the old street reveal how the city has changed.",
+        "burmese": "လမ်းဟောင်းပေါ်က အဆောက်အအုံတွေကနေ မြို့ရဲ့ ပြောင်းလဲမှုကို မြင်နိုင်တယ်။"
       }
     ]
   },
@@ -57253,26 +57253,26 @@ const vocabulary=[
     "level": 6,
     "example": "天气太热，牛奶放在外面容易变质。",
     "examplePinyin": "",
-    "exampleEnglish": "In hot weather, milk can easily go bad if left outside.",
-    "exampleBurmese": "ရာသီဥတုပူလွန်းရင် နို့ကို အပြင်မှာထားတာနဲ့ ပုပ်သိုးလွယ်တယ်။",
+    "exampleEnglish": "In very hot weather, milk can spoil easily if left outside.",
+    "exampleBurmese": "ရာသီဥတု အရမ်းပူရင် နို့ကို အပြင်မှာထားတာနဲ့ ပုပ်သိုးလွယ်တယ်။",
     "examples": [
       {
         "chinese": "天气太热，牛奶放在外面容易变质。",
         "pinyin": "",
-        "english": "In hot weather, milk can easily go bad if left outside.",
-        "burmese": "ရာသီဥတုပူလွန်းရင် နို့ကို အပြင်မှာထားတာနဲ့ ပုပ်သိုးလွယ်တယ်။"
+        "english": "In very hot weather, milk can spoil easily if left outside.",
+        "burmese": "ရာသီဥတု အရမ်းပူရင် နို့ကို အပြင်မှာထားတာနဲ့ ပုပ်သိုးလွယ်တယ်။"
       },
       {
         "chinese": "检查一下冰箱里的食物有没有变质。",
         "pinyin": "",
-        "english": "",
-        "burmese": ""
+        "english": "Check whether the food in the refrigerator has spoiled.",
+        "burmese": "ရေခဲသေတ္တာထဲက အစားအစာတွေ ပုပ်သိုးနေသလား စစ်ကြည့်ပါ။"
       },
       {
         "chinese": "长时间暴露在阳光下，药品可能会变质。",
         "pinyin": "",
-        "english": "",
-        "burmese": ""
+        "english": "Medicines may deteriorate after being exposed to sunlight for a long time.",
+        "burmese": "ဆေးဝါးတွေကို နေရောင်ထဲမှာ အချိန်ကြာကြာထားရင် အရည်အသွေး ပျက်စီးသွားနိုင်တယ်။"
       }
     ]
   },
@@ -57285,25 +57285,25 @@ const vocabulary=[
     "example": "网络购物给人们的生活带来了便利。",
     "examplePinyin": "",
     "exampleEnglish": "Online shopping has brought convenience to people's lives.",
-    "exampleBurmese": "အွန်လိုင်းဈေးဝယ်ခြင်းက လူတွေရဲ့ဘဝကို ပိုအဆင်ပြေစေတယ်။",
+    "exampleBurmese": "အွန်လိုင်းဈေးဝယ်ခြင်းက လူတွေရဲ့ဘဝကို ပိုမိုအဆင်ပြေစေတယ်။",
     "examples": [
       {
         "chinese": "网络购物给人们的生活带来了便利。",
         "pinyin": "",
         "english": "Online shopping has brought convenience to people's lives.",
-        "burmese": "အွန်လိုင်းဈေးဝယ်ခြင်းက လူတွေရဲ့ဘဝကို ပိုအဆင်ပြေစေတယ်။"
+        "burmese": "အွန်လိုင်းဈေးဝယ်ခြင်းက လူတွေရဲ့ဘဝကို ပိုမိုအဆင်ပြေစေတယ်။"
       },
       {
         "chinese": "手机支付给购物带来了很大便利。",
         "pinyin": "",
-        "english": "",
-        "burmese": ""
+        "english": "Mobile payments have made shopping much more convenient.",
+        "burmese": "ဖုန်းနဲ့ငွေပေးချေခြင်းက ဈေးဝယ်ရာမှာ အများကြီး ပိုအဆင်ပြေစေတယ်။"
       },
       {
         "chinese": "附近有超市和车站，生活十分便利。",
         "pinyin": "",
-        "english": "",
-        "burmese": ""
+        "english": "There is a supermarket and a station nearby, so life is very convenient.",
+        "burmese": "အနီးအနားမှာ စူပါမားကတ်နဲ့ ဘူတာရှိလို့ နေထိုင်ရတာ အရမ်းအဆင်ပြေတယ်။"
       }
     ]
   },
@@ -57327,14 +57327,14 @@ const vocabulary=[
       {
         "chinese": "他留下一张便条，说明自己去了哪里。",
         "pinyin": "",
-        "english": "",
-        "burmese": ""
+        "english": "He left a note explaining where he had gone.",
+        "burmese": "သူ ဘယ်ကိုသွားတယ်ဆိုတာ ရှင်းပြတဲ့ စာတိုတစ်စောင် ထားခဲ့တယ်။"
       },
       {
         "chinese": "我在门上贴了便条，提醒大家锁门。",
         "pinyin": "",
-        "english": "",
-        "burmese": ""
+        "english": "I put a note on the door to remind everyone to lock it.",
+        "burmese": "လူတိုင်း တံခါးသော့ခတ်ဖို့ သတိပေးတဲ့ စာတိုကို တံခါးမှာ ကပ်ထားတယ်။"
       }
     ]
   },
@@ -57346,26 +57346,26 @@ const vocabulary=[
     "level": 6,
     "example": "请把文件按日期排列，便于以后查找。",
     "examplePinyin": "",
-    "exampleEnglish": "Please arrange the documents by date so they will be easy to find later.",
-    "exampleBurmese": "နောက်ပိုင်း ရှာရလွယ်အောင် စာရွက်စာတမ်းတွေကို ရက်စွဲအလိုက် စီပါ။",
+    "exampleEnglish": "Please arrange the documents by date so they will be easier to find later.",
+    "exampleBurmese": "နောက်ပိုင်း ရှာရလွယ်ကူစေဖို့ စာရွက်စာတမ်းတွေကို ရက်စွဲအလိုက် စီစဉ်ပါ။",
     "examples": [
       {
         "chinese": "请把文件按日期排列，便于以后查找。",
         "pinyin": "",
-        "english": "Please arrange the documents by date so they will be easy to find later.",
-        "burmese": "နောက်ပိုင်း ရှာရလွယ်အောင် စာရွက်စာတမ်းတွေကို ရက်စွဲအလိုက် စီပါ။"
+        "english": "Please arrange the documents by date so they will be easier to find later.",
+        "burmese": "နောက်ပိုင်း ရှာရလွယ်ကူစေဖို့ စာရွက်စာတမ်းတွေကို ရက်စွဲအလိုက် စီစဉ်ပါ။"
       },
       {
         "chinese": "请把资料分类保存，便于日后使用。",
         "pinyin": "",
-        "english": "",
-        "burmese": ""
+        "english": "Please save the materials by category for convenient future use.",
+        "burmese": "နောင်အသုံးပြုရလွယ်ကူစေဖို့ အချက်အလက်တွေကို အမျိုးအစားခွဲပြီး သိမ်းဆည်းပါ။"
       },
       {
         "chinese": "表格设计得很清楚，便于填写。",
         "pinyin": "",
-        "english": "",
-        "burmese": ""
+        "english": "The form is clearly designed and easy to fill in.",
+        "burmese": "ဖောင်ကို ရှင်းလင်းစွာ ဒီဇိုင်းလုပ်ထားလို့ ဖြည့်ရလွယ်တယ်။"
       }
     ]
   },
@@ -57378,25 +57378,25 @@ const vocabulary=[
     "example": "这种植物遍布整个山区。",
     "examplePinyin": "",
     "exampleEnglish": "This kind of plant is found throughout the mountainous area.",
-    "exampleBurmese": "ဒီအပင်မျိုးက တောင်တန်းဒေသတစ်ခုလုံးမှာ ပျံ့နှံ့တည်ရှိတယ်။",
+    "exampleBurmese": "ဒီအပင်မျိုးကို တောင်တန်းဒေသတစ်ခုလုံးမှာ တွေ့ရတယ်။",
     "examples": [
       {
         "chinese": "这种植物遍布整个山区。",
         "pinyin": "",
         "english": "This kind of plant is found throughout the mountainous area.",
-        "burmese": "ဒီအပင်မျိုးက တောင်တန်းဒေသတစ်ခုလုံးမှာ ပျံ့နှံ့တည်ရှိတယ်။"
+        "burmese": "ဒီအပင်မျိုးကို တောင်တန်းဒေသတစ်ခုလုံးမှာ တွေ့ရတယ်။"
       },
       {
         "chinese": "这种鸟遍布整个沿海地区。",
         "pinyin": "",
-        "english": "",
-        "burmese": ""
+        "english": "This kind of bird is widespread throughout the coastal region.",
+        "burmese": "ဒီငှက်မျိုးဟာ ကမ်းရိုးတန်းဒေသတစ်ခုလုံးမှာ ပျံ့နှံ့နေတယ်။"
       },
       {
         "chinese": "大街小巷遍布着节日装饰。",
         "pinyin": "",
-        "english": "",
-        "burmese": ""
+        "english": "Festival decorations can be seen throughout the streets and alleys.",
+        "burmese": "လမ်းမကြီးတွေနဲ့ လမ်းကြားတွေတစ်လျှောက် ပွဲတော်အလှဆင်ပစ္စည်းတွေ အနှံ့အပြားရှိနေတယ်。"
       }
     ]
   },
