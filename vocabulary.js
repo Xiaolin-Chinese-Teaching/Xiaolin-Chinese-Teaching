@@ -56872,8 +56872,7 @@ const vocabulary=[
         "burmese": "စီမံခန့်ခွဲမှုပုံစံတိုင်းတွင် အားသာချက်များရှိသကဲ့သို့ ဆိုးကျိုးများလည်း ရှိနိုင်သည်။"
       }
     ]
-  }
-,
+  },
   {
     "word": "臂",
     "pinyin": "bì",
@@ -57107,6 +57106,18 @@ const vocabulary=[
         "pinyin": "",
         "english": "He is always belittling other people's abilities.",
         "burmese": "သူက အခြားသူတွေရဲ့ အရည်အချင်းကို အမြဲနှိမ်ချပြောဆိုတယ်။"
+      },
+      {
+        "chinese": "不要用别人的缺点来贬低他们。",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      },
+      {
+        "chinese": "他拒绝贬低竞争对手来抬高自己。",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
       }
     ]
   },
@@ -57126,6 +57137,18 @@ const vocabulary=[
         "pinyin": "",
         "english": "This word has a clearly negative connotation.",
         "burmese": "ဒီစကားလုံးမှာ အနှုတ်သဘောဆောင်တဲ့ အဓိပ္ပာယ် ထင်ရှားစွာ ပါဝင်တယ်။"
+      },
+      {
+        "chinese": "这个词有贬义，不适合用来称赞别人。",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      },
+      {
+        "chinese": "在正式写作中，要避免使用带有贬义的表达。",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
       }
     ]
   },
@@ -57145,6 +57168,18 @@ const vocabulary=[
         "pinyin": "",
         "english": "One end of this wooden board is a little flat.",
         "burmese": "ဒီသစ်သားပြားရဲ့ တစ်ဖက်စွန်းက နည်းနည်းပြားနေတယ်။"
+      },
+      {
+        "chinese": "这个枕头洗过以后变得又薄又扁。",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      },
+      {
+        "chinese": "把纸箱压扁后再放进回收箱。",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
       }
     ]
   },
@@ -57164,6 +57199,18 @@ const vocabulary=[
         "pinyin": "",
         "english": "An unexpected event happened in his family, so he had to return early.",
         "burmese": "သူ့မိသားစုမှာ မမျှော်လင့်ထားတဲ့ အဖြစ်အပျက် ဖြစ်သွားလို့ စောစောပြန်ရတယ်။"
+      },
+      {
+        "chinese": "这次家庭变故让他不得不暂停学业。",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      },
+      {
+        "chinese": "面对生活中的变故，我们要保持冷静。",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
       }
     ]
   },
@@ -57183,6 +57230,18 @@ const vocabulary=[
         "pinyin": "",
         "english": "This city bears witness to the changes of the times.",
         "burmese": "ဒီမြို့က ခေတ်ကာလပြောင်းလဲမှုတွေကို မှတ်တမ်းတင်ထားတယ်။"
+      },
+      {
+        "chinese": "这本书介绍了中国社会的历史变迁。",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      },
+      {
+        "chinese": "从老街的建筑可以看出城市的变迁。",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
       }
     ]
   },
@@ -57202,6 +57261,18 @@ const vocabulary=[
         "pinyin": "",
         "english": "In hot weather, milk can easily go bad if left outside.",
         "burmese": "ရာသီဥတုပူလွန်းရင် နို့ကို အပြင်မှာထားတာနဲ့ ပုပ်သိုးလွယ်တယ်။"
+      },
+      {
+        "chinese": "检查一下冰箱里的食物有没有变质。",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      },
+      {
+        "chinese": "长时间暴露在阳光下，药品可能会变质。",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
       }
     ]
   },
@@ -57221,6 +57292,18 @@ const vocabulary=[
         "pinyin": "",
         "english": "Online shopping has brought convenience to people's lives.",
         "burmese": "အွန်လိုင်းဈေးဝယ်ခြင်းက လူတွေရဲ့ဘဝကို ပိုအဆင်ပြေစေတယ်။"
+      },
+      {
+        "chinese": "手机支付给购物带来了很大便利。",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      },
+      {
+        "chinese": "附近有超市和车站，生活十分便利。",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
       }
     ]
   },
@@ -57240,6 +57323,18 @@ const vocabulary=[
         "pinyin": "",
         "english": "She left a note on the table.",
         "burmese": "သူမက စားပွဲပေါ်မှာ စာတိုတစ်စောင် ထားခဲ့တယ်။"
+      },
+      {
+        "chinese": "他留下一张便条，说明自己去了哪里。",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      },
+      {
+        "chinese": "我在门上贴了便条，提醒大家锁门。",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
       }
     ]
   },
@@ -57259,6 +57354,18 @@ const vocabulary=[
         "pinyin": "",
         "english": "Please arrange the documents by date so they will be easy to find later.",
         "burmese": "နောက်ပိုင်း ရှာရလွယ်အောင် စာရွက်စာတမ်းတွေကို ရက်စွဲအလိုက် စီပါ။"
+      },
+      {
+        "chinese": "请把资料分类保存，便于日后使用。",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      },
+      {
+        "chinese": "表格设计得很清楚，便于填写。",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
       }
     ]
   },
@@ -57278,6 +57385,18 @@ const vocabulary=[
         "pinyin": "",
         "english": "This kind of plant is found throughout the mountainous area.",
         "burmese": "ဒီအပင်မျိုးက တောင်တန်းဒေသတစ်ခုလုံးမှာ ပျံ့နှံ့တည်ရှိတယ်။"
+      },
+      {
+        "chinese": "这种鸟遍布整个沿海地区。",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      },
+      {
+        "chinese": "大街小巷遍布着节日装饰。",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
       }
     ]
   },
@@ -57297,6 +57416,18 @@ const vocabulary=[
         "pinyin": "",
         "english": "It was so dark that I could hardly recognize his face.",
         "burmese": "အရမ်းမှောင်နေလို့ သူ့မျက်နှာကိုတောင် မမှတ်မိနိုင်သလောက် ဖြစ်နေတယ်။"
+      },
+      {
+        "chinese": "天色太暗，我无法辨认路标。",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      },
+      {
+        "chinese": "她凭声音辨认出了多年未见的朋友。",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
       }
     ]
   },
@@ -57316,6 +57447,18 @@ const vocabulary=[
         "pinyin": "",
         "english": "The lawyer defended the accused in court.",
         "burmese": "ရှေ့နေက တရားရုံးမှာ တရားခံဘက်က ခုခံချေပပေးတယ်။"
+      },
+      {
+        "chinese": "律师根据证据为被告辩护。",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      },
+      {
+        "chinese": "他在会上为自己的决定辩护。",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
       }
     ]
   },
@@ -57335,6 +57478,18 @@ const vocabulary=[
         "pinyin": "",
         "english": "When you do something wrong, you should admit it instead of making excuses.",
         "burmese": "အမှားလုပ်မိရင် ဝန်ခံသင့်တယ်၊ ကိုယ့်ကိုယ်ကို အကြောင်းပြချက်ပေးပြီး မချေပသင့်ဘူး။"
+      },
+      {
+        "chinese": "无论他怎样辩解，事实都不会改变。",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      },
+      {
+        "chinese": "她没有为迟到找借口，也没有多作辩解。",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
       }
     ]
   },
@@ -57354,6 +57509,18 @@ const vocabulary=[
         "pinyin": "",
         "english": "We should look at this issue from a dialectical perspective.",
         "burmese": "ဒီပြဿနာကို ဘက်စုံဆက်စပ်စဉ်းစားတဲ့ အမြင်နဲ့ ကြည့်သင့်တယ်။"
+      },
+      {
+        "chinese": "我们应该辩证地看待网络带来的影响。",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      },
+      {
+        "chinese": "这位学者善于用辩证的方法分析问题。",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
       }
     ]
   },
@@ -57373,6 +57540,18 @@ const vocabulary=[
         "pinyin": "",
         "english": "The little girl has her hair in two braids.",
         "burmese": "ကလေးမလေးက ဆံပင်ကို ကျစ်ဆံမြီးနှစ်ဖက် ကျစ်ထားတယ်။"
+      },
+      {
+        "chinese": "妹妹今天扎了一条漂亮的辫子。",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      },
+      {
+        "chinese": "风把她的辫子吹到了肩膀前面。",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
       }
     ]
   },
@@ -57392,6 +57571,18 @@ const vocabulary=[
         "pinyin": "",
         "english": "The museum displays many animal specimens.",
         "burmese": "ပြတိုက်မှာ တိရစ္ဆာန်နမူနာအရုပ်တွေ အများကြီး ပြသထားတယ်။"
+      },
+      {
+        "chinese": "学生把叶子压好，制成植物标本。",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      },
+      {
+        "chinese": "这些昆虫标本展示了不同的种类。",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
       }
     ]
   },
@@ -57411,6 +57602,18 @@ const vocabulary=[
         "pinyin": "",
         "english": "Please mark the meeting place on the map.",
         "burmese": "မြေပုံပေါ်မှာ တွေ့ဆုံမယ့်နေရာကို အမှတ်အသားလုပ်ပါ။"
+      },
+      {
+        "chinese": "请用星号标记最重要的内容。",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      },
+      {
+        "chinese": "地图上的红色标记代表医院。",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
       }
     ]
   },
@@ -57430,6 +57633,18 @@ const vocabulary=[
         "pinyin": "",
         "english": "The title of this article is very attractive.",
         "burmese": "ဒီဆောင်းပါးရဲ့ ခေါင်းစဉ်က အရမ်းစိတ်ဝင်စားစရာကောင်းတယ်။"
+      },
+      {
+        "chinese": "请给这篇作文起一个简洁的标题。",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      },
+      {
+        "chinese": "标题虽然简短，却准确概括了文章内容。",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
       }
     ]
   },
@@ -57449,6 +57664,18 @@ const vocabulary=[
         "pinyin": "",
         "english": "The committee will vote on this proposal.",
         "burmese": "ကော်မတီက ဒီအဆိုပြုချက်ကို မဲခွဲဆုံးဖြတ်မယ်။"
+      },
+      {
+        "chinese": "全体成员将通过投票方式表决。",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      },
+      {
+        "chinese": "这项建议还没有经过正式表决。",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
       }
     ]
   },
@@ -57468,6 +57695,18 @@ const vocabulary=[
         "pinyin": "",
         "english": "He has not stated his position on this issue.",
         "burmese": "ဒီကိစ္စနဲ့ပတ်သက်ပြီး သူက အခုထိ သဘောထားမပြောသေးဘူး။"
+      },
+      {
+        "chinese": "他明确表态支持这项改革。",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      },
+      {
+        "chinese": "在了解全部情况以前，我暂时不便表态。",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
       }
     ]
   },
@@ -57487,6 +57726,18 @@ const vocabulary=[
         "pinyin": "",
         "english": "The school decided to commend students with outstanding performance.",
         "burmese": "ကျောင်းက ထူးချွန်တဲ့ ကျောင်းသားတွေကို ဂုဏ်ပြုချီးမြှင့်ဖို့ ဆုံးဖြတ်ခဲ့တယ်။"
+      },
+      {
+        "chinese": "学校公开表彰了优秀志愿者。",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      },
+      {
+        "chinese": "受到表彰以后，她更加努力工作。",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
       }
     ]
   },
@@ -57506,6 +57757,18 @@ const vocabulary=[
         "pinyin": "",
         "english": "He has something to say but keeps it bottled up.",
         "burmese": "သူပြောချင်တာရှိပေမဲ့ စိတ်ထဲမှာပဲ အမြဲအောင့်ထားတယ်။"
+      },
+      {
+        "chinese": "有意见就说出来，不要一直憋着。",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      },
+      {
+        "chinese": "他憋了半天，终于把心里的话说了出来。",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
       }
     ]
   },
@@ -57525,6 +57788,18 @@ const vocabulary=[
         "pinyin": "",
         "english": "Their family often spends weekends at their villa in the suburbs.",
         "burmese": "သူတို့မိသားစုက စနေ၊ တနင်္ဂနွေတွေမှာ မြို့ပြင်က ဗီလာကို အပန်းဖြေဖို့ မကြာခဏ သွားကြတယ်။"
+      },
+      {
+        "chinese": "他们在郊区租了一栋别墅度假。",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      },
+      {
+        "chinese": "这栋别墅有一个宽敞的花园。",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
       }
     ]
   },
@@ -57544,6 +57819,18 @@ const vocabulary=[
         "pinyin": "",
         "english": "The décor of this café is very distinctive.",
         "burmese": "ဒီကော်ဖီဆိုင်ရဲ့ အလှဆင်ပုံက ထူးခြားပြီး လှပတယ်။"
+      },
+      {
+        "chinese": "这家店的招牌设计得很别致。",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      },
+      {
+        "chinese": "她选择了一条别致的围巾。",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
       }
     ]
   },
@@ -57563,6 +57850,18 @@ const vocabulary=[
         "pinyin": "",
         "english": "Hearing this sentence made me feel a little uncomfortable.",
         "burmese": "ဒီစကားကို ကြားရတော့ စိတ်ထဲမှာ နည်းနည်းမသက်မသာ ဖြစ်သွားတယ်။"
+      },
+      {
+        "chinese": "他总觉得这样求人帮忙有些别扭。",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      },
+      {
+        "chinese": "这句话读起来不太自然，听着有点儿别扭。",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
       }
     ]
   },
@@ -57582,6 +57881,18 @@ const vocabulary=[
         "pinyin": "",
         "english": "This old building is on the verge of collapsing.",
         "burmese": "ဒီရှေးဟောင်းအဆောက်အအုံက ပြိုကျလုနီးပါး ဖြစ်နေတယ်။"
+      },
+      {
+        "chinese": "这片森林因过度砍伐而濒临消失。",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      },
+      {
+        "chinese": "那家小店资金不足，已经濒临倒闭。",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
       }
     ]
   },
@@ -57601,6 +57912,18 @@ const vocabulary=[
         "pinyin": "",
         "english": "There was a hailstorm yesterday afternoon.",
         "burmese": "မနေ့နေ့လယ်က မိုးသီးကြွေခဲ့တယ်။"
+      },
+      {
+        "chinese": "突如其来的冰雹打坏了农田里的蔬菜。",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      },
+      {
+        "chinese": "天气预报提醒农民注意防范冰雹。",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
       }
     ]
   },
@@ -57620,6 +57943,18 @@ const vocabulary=[
         "pinyin": "",
         "english": "Please enter your address in column C of the form.",
         "burmese": "ဖောင်ရဲ့ C ကော်လံမှာ သင့်လိပ်စာကို ဖြည့်ပါ။"
+      },
+      {
+        "chinese": "请阅读丙组的实验结果。",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      },
+      {
+        "chinese": "甲、乙、丙三份文件都需要签字。",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
       }
     ]
   },
@@ -57639,6 +57974,18 @@ const vocabulary=[
         "pinyin": "",
         "english": "Success cannot be achieved overnight.",
         "burmese": "အောင်မြင်မှုဆိုတာ တစ်ရက်တည်းနဲ့ ရရှိနိုင်တာ မဟုတ်ဘူး။"
+      },
+      {
+        "chinese": "问题并非出在设备上，而是操作不当。",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      },
+      {
+        "chinese": "他并非没有能力，只是缺少经验。",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
       }
     ]
   },
@@ -57658,6 +58005,18 @@ const vocabulary=[
         "pinyin": "",
         "english": "These two competitors tied for first place in the competition.",
         "burmese": "ဒီပြိုင်ပွဲဝင်နှစ်ယောက်က ပထမနေရာကို ပူးတွဲရရှိခဲ့တယ်။"
+      },
+      {
+        "chinese": "这两个项目在名单上并列显示。",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      },
+      {
+        "chinese": "他们的成绩相同，因此并列获得冠军。",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
       }
     ]
   },
@@ -57677,6 +58036,18 @@ const vocabulary=[
         "pinyin": "",
         "english": "He dialed the customer's phone number.",
         "burmese": "သူက ဖောက်သည်ရဲ့ ဖုန်းနံပါတ်ကို နှိပ်ခေါ်လိုက်တယ်။"
+      },
+      {
+        "chinese": "请拨开窗帘，让阳光照进来。",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      },
+      {
+        "chinese": "她拨通了老师的电话，询问作业要求。",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
       }
     ]
   },
@@ -57696,6 +58067,18 @@ const vocabulary=[
         "pinyin": "",
         "english": "The waves on the sea are getting bigger and bigger.",
         "burmese": "ပင်လယ်ပြင်ပေါ်က လှိုင်းတွေ ပိုပိုကြီးလာတယ်။"
+      },
+      {
+        "chinese": "小船随着波浪轻轻摇晃。",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      },
+      {
+        "chinese": "风吹过湖面，形成一道道波浪。",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
       }
     ]
   },
@@ -57715,6 +58098,18 @@ const vocabulary=[
         "pinyin": "",
         "english": "The sound of waves crashing against the shore came from afar.",
         "burmese": "အဝေးက ကမ်းခြေကို လှိုင်းလုံးတွေ ရိုက်ခတ်တဲ့အသံ ကြားလာတယ်။"
+      },
+      {
+        "chinese": "远处的波涛不断涌向海岸。",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      },
+      {
+        "chinese": "渔船在波涛中努力保持平衡。",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
       }
     ]
   },
@@ -57734,6 +58129,18 @@ const vocabulary=[
         "pinyin": "",
         "english": "In the old society, workers were often subjected to cruel exploitation.",
         "burmese": "အရင်ခေတ် လူ့အဖွဲ့အစည်းမှာ အလုပ်သမားတွေဟာ ရက်စက်တဲ့ ခေါင်းပုံဖြတ်မှုကို မကြာခဏ ခံခဲ့ရတယ်။"
+      },
+      {
+        "chinese": "工人要求改善待遇，反对不合理的剥削。",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      },
+      {
+        "chinese": "法律保护劳动者，禁止任何形式的剥削。",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
       }
     ]
   },
@@ -57753,6 +58160,18 @@ const vocabulary=[
         "pinyin": "",
         "english": "Farmers sow seeds in spring and harvest in autumn.",
         "burmese": "လယ်သမားတွေက နွေဦးမှာ မျိုးစေ့ချပြီး ဆောင်းဦးမှာ ရိတ်သိမ်းကြတယ်။"
+      },
+      {
+        "chinese": "农民已经完成春季播种。",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      },
+      {
+        "chinese": "只有先播种，秋天才可能有收获。",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
       }
     ]
   },
@@ -57772,6 +58191,18 @@ const vocabulary=[
         "pinyin": "",
         "english": "I went to visit my aunt who lives next door.",
         "burmese": "ဘေးအိမ်မှာနေတဲ့ အဒေါ်ကို သွားတွေ့ခဲ့တယ်။"
+      },
+      {
+        "chinese": "伯母每年春节都会来看望我们。",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      },
+      {
+        "chinese": "我向伯母请教了做菜的方法。",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
       }
     ]
   },
@@ -57791,6 +58222,18 @@ const vocabulary=[
         "pinyin": "",
         "english": "Chinese culture is extensive and profound, and deserves in-depth study.",
         "burmese": "တရုတ်ယဉ်ကျေးမှုက ကျယ်ပြန့်နက်ရှိုင်းပြီး နက်နက်ရှိုင်းရှိုင်း လေ့လာထိုက်တယ်။"
+      },
+      {
+        "chinese": "汉字文化博大精深，值得深入研究。",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      },
+      {
+        "chinese": "这部经典著作内容博大精深。",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
       }
     ]
   },
@@ -57810,6 +58253,18 @@ const vocabulary=[
         "pinyin": "",
         "english": "Many countries took part in this international expo.",
         "burmese": "နိုင်ငံအများအပြား ဒီနိုင်ငံတကာ ကုန်စည်ပြပွဲမှာ ပါဝင်ခဲ့ကြတယ်။"
+      },
+      {
+        "chinese": "我们在国际博览会上了解了各国文化。",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      },
+      {
+        "chinese": "这次博览会吸引了许多科技企业。",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
       }
     ]
   },
@@ -57829,6 +58284,18 @@ const vocabulary=[
         "pinyin": "",
         "english": "The firefighters battled the blaze for several hours.",
         "burmese": "မီးသတ်သမားတွေက နာရီပေါင်းများစွာ မီးလောင်မှုကို ရင်ဆိုင်ငြှိမ်းသတ်ခဲ့ကြတယ်။"
+      },
+      {
+        "chinese": "两名队员在比赛中展开激烈搏斗。",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      },
+      {
+        "chinese": "他与困难搏斗了多年，始终没有放弃。",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
       }
     ]
   },
@@ -57848,6 +58315,18 @@ const vocabulary=[
         "pinyin": "",
         "english": "His foundation is relatively weak, so he needs more practice.",
         "burmese": "သူ့ရဲ့ အခြေခံက အတော်အားနည်းလို့ လေ့ကျင့်ခန်းတွေ ပိုလုပ်ဖို့ လိုတယ်။"
+      },
+      {
+        "chinese": "这个地区的医疗资源比较薄弱。",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      },
+      {
+        "chinese": "我们要加强薄弱环节，提升整体水平。",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
       }
     ]
   },
@@ -57867,6 +58346,18 @@ const vocabulary=[
         "pinyin": "",
         "english": "The company will compensate employees for their losses according to the rules.",
         "burmese": "ကုမ္ပဏီက စည်းမျဉ်းအတိုင်း ဝန်ထမ်းတွေရဲ့ ဆုံးရှုံးမှုကို လျော်ကြေးပေးမယ်။"
+      },
+      {
+        "chinese": "商家愿意为损坏的商品提供补偿。",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      },
+      {
+        "chinese": "合理的补偿减轻了居民搬迁带来的损失。",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
       }
     ]
   },
@@ -57886,6 +58377,18 @@ const vocabulary=[
         "pinyin": "",
         "english": "After discovering the mistake, we should take steps to remedy it promptly.",
         "burmese": "အမှားကို တွေ့ပြီးတာနဲ့ အချိန်မီ ပြုပြင်ဖို့ အစီအမံတွေ လုပ်သင့်တယ်။"
+      },
+      {
+        "chinese": "发现数据错误后，工作人员马上采取措施补救。",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      },
+      {
+        "chinese": "我们应该及时补救，而不是互相责怪。",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
       }
     ]
   },
@@ -57905,6 +58408,18 @@ const vocabulary=[
         "pinyin": "",
         "english": "The government provides living subsidies to low-income families.",
         "burmese": "အစိုးရက ဝင်ငွေနည်းတဲ့ မိသားစုတွေကို နေထိုင်မှုထောက်ပံ့ကြေး ပေးတယ်。"
+      },
+      {
+        "chinese": "学生可以申请交通补贴。",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      },
+      {
+        "chinese": "这笔补贴帮助低收入家庭减轻生活负担。",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
       }
     ]
   },
@@ -57918,7 +58433,26 @@ const vocabulary=[
     "examplePinyin": "",
     "exampleEnglish": "",
     "exampleBurmese": "",
-    "examples": []
+    "examples": [
+      {
+        "chinese": "",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      },
+      {
+        "chinese": "记者捕捉到了现场最真实的画面。",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      },
+      {
+        "chinese": "猫很快捕捉到草丛里的动静。",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      }
+    ]
   },
   {
     "word": "哺乳",
@@ -57930,7 +58464,26 @@ const vocabulary=[
     "examplePinyin": "",
     "exampleEnglish": "",
     "exampleBurmese": "",
-    "examples": []
+    "examples": [
+      {
+        "chinese": "",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      },
+      {
+        "chinese": "这种动物通常在夜间出来哺乳。",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      },
+      {
+        "chinese": "哺乳期间，母亲要注意饮食和休息。",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      }
+    ]
   },
   {
     "word": "不得已",
@@ -57942,7 +58495,26 @@ const vocabulary=[
     "examplePinyin": "",
     "exampleEnglish": "",
     "exampleBurmese": "",
-    "examples": []
+    "examples": [
+      {
+        "chinese": "",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      },
+      {
+        "chinese": "情况紧急，我们不得已取消了活动。",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      },
+      {
+        "chinese": "他不得已接受了临时调动。",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      }
+    ]
   },
   {
     "word": "不妨",
@@ -57954,7 +58526,26 @@ const vocabulary=[
     "examplePinyin": "",
     "exampleEnglish": "",
     "exampleBurmese": "",
-    "examples": []
+    "examples": [
+      {
+        "chinese": "",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      },
+      {
+        "chinese": "你不妨先试一试，再决定是否继续。",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      },
+      {
+        "chinese": "有空的时候不妨读读这本书。",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      }
+    ]
   },
   {
     "word": "不敢当",
@@ -57966,7 +58557,26 @@ const vocabulary=[
     "examplePinyin": "",
     "exampleEnglish": "",
     "exampleBurmese": "",
-    "examples": []
+    "examples": [
+      {
+        "chinese": "",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      },
+      {
+        "chinese": "您这样称赞我，我实在不敢当。",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      },
+      {
+        "chinese": "他谦虚地回答：“这点成绩不敢当。”",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      }
+    ]
   },
   {
     "word": "不顾",
@@ -57978,7 +58588,26 @@ const vocabulary=[
     "examplePinyin": "",
     "exampleEnglish": "",
     "exampleBurmese": "",
-    "examples": []
+    "examples": [
+      {
+        "chinese": "",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      },
+      {
+        "chinese": "他不顾危险，冲进屋里救人。",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      },
+      {
+        "chinese": "不能只顾眼前利益而不顾长远发展。",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      }
+    ]
   },
   {
     "word": "不禁",
@@ -57990,7 +58619,26 @@ const vocabulary=[
     "examplePinyin": "",
     "exampleEnglish": "",
     "exampleBurmese": "",
-    "examples": []
+    "examples": [
+      {
+        "chinese": "",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      },
+      {
+        "chinese": "听到这个消息，她不禁流下眼泪。",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      },
+      {
+        "chinese": "看到大家热情鼓掌，他不禁笑了。",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      }
+    ]
   },
   {
     "word": "不堪",
@@ -58002,7 +58650,26 @@ const vocabulary=[
     "examplePinyin": "",
     "exampleEnglish": "",
     "exampleBurmese": "",
-    "examples": []
+    "examples": [
+      {
+        "chinese": "",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      },
+      {
+        "chinese": "道路被洪水冲坏，已经不堪使用。",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      },
+      {
+        "chinese": "屋子多年没有打扫，脏乱不堪。",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      }
+    ]
   },
   {
     "word": "不可思议",
@@ -58014,7 +58681,26 @@ const vocabulary=[
     "examplePinyin": "",
     "exampleEnglish": "",
     "exampleBurmese": "",
-    "examples": []
+    "examples": [
+      {
+        "chinese": "",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      },
+      {
+        "chinese": "他在短短一天内完成了所有工作，真不可思议。",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      },
+      {
+        "chinese": "这么小的孩子能说三种语言，令人不可思议。",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      }
+    ]
   },
   {
     "word": "不愧",
@@ -58026,7 +58712,26 @@ const vocabulary=[
     "examplePinyin": "",
     "exampleEnglish": "",
     "exampleBurmese": "",
-    "examples": []
+    "examples": [
+      {
+        "chinese": "",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      },
+      {
+        "chinese": "她不愧是优秀的医生，处理问题非常冷静。",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      },
+      {
+        "chinese": "这本书不愧是经典，读起来很有启发。",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      }
+    ]
   },
   {
     "word": "不料",
@@ -58038,7 +58743,26 @@ const vocabulary=[
     "examplePinyin": "",
     "exampleEnglish": "",
     "exampleBurmese": "",
-    "examples": []
+    "examples": [
+      {
+        "chinese": "",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      },
+      {
+        "chinese": "我们刚出门，不料天就下起大雨。",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      },
+      {
+        "chinese": "他以为自己会获胜，不料结果正好相反。",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      }
+    ]
   },
   {
     "word": "不免",
@@ -58050,7 +58774,26 @@ const vocabulary=[
     "examplePinyin": "",
     "exampleEnglish": "",
     "exampleBurmese": "",
-    "examples": []
+    "examples": [
+      {
+        "chinese": "",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      },
+      {
+        "chinese": "第一次参加比赛，他不免有些紧张。",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      },
+      {
+        "chinese": "遇到这种情况，大家不免感到担忧。",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      }
+    ]
   },
   {
     "word": "不时",
@@ -58062,7 +58805,26 @@ const vocabulary=[
     "examplePinyin": "",
     "exampleEnglish": "",
     "exampleBurmese": "",
-    "examples": []
+    "examples": [
+      {
+        "chinese": "",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      },
+      {
+        "chinese": "老师不时停下来回答学生的问题。",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      },
+      {
+        "chinese": "远处不时传来汽车的声音。",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      }
+    ]
   },
   {
     "word": "不惜",
@@ -58074,7 +58836,26 @@ const vocabulary=[
     "examplePinyin": "",
     "exampleEnglish": "",
     "exampleBurmese": "",
-    "examples": []
+    "examples": [
+      {
+        "chinese": "",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      },
+      {
+        "chinese": "为了完成研究，她不惜投入大量时间。",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      },
+      {
+        "chinese": "他不惜一切代价保护家人。",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      }
+    ]
   },
   {
     "word": "不相上下",
@@ -58086,7 +58867,26 @@ const vocabulary=[
     "examplePinyin": "",
     "exampleEnglish": "",
     "exampleBurmese": "",
-    "examples": []
+    "examples": [
+      {
+        "chinese": "",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      },
+      {
+        "chinese": "两队的实力不相上下，比赛很难预测。",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      },
+      {
+        "chinese": "这两种方法的效果不相上下。",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      }
+    ]
   },
   {
     "word": "不像话",
@@ -58098,7 +58898,26 @@ const vocabulary=[
     "examplePinyin": "",
     "exampleEnglish": "",
     "exampleBurmese": "",
-    "examples": []
+    "examples": [
+      {
+        "chinese": "",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      },
+      {
+        "chinese": "把公共场所弄得这么脏，真不像话。",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      },
+      {
+        "chinese": "答应了别人却不守信用，实在不像话。",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      }
+    ]
   },
   {
     "word": "不屑一顾",
@@ -58110,7 +58929,26 @@ const vocabulary=[
     "examplePinyin": "",
     "exampleEnglish": "",
     "exampleBurmese": "",
-    "examples": []
+    "examples": [
+      {
+        "chinese": "",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      },
+      {
+        "chinese": "他对毫无根据的批评不屑一顾。",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      },
+      {
+        "chinese": "她不屑一顾地拒绝了这种无理要求。",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      }
+    ]
   },
   {
     "word": "不言而喻",
@@ -58122,7 +58960,26 @@ const vocabulary=[
     "examplePinyin": "",
     "exampleEnglish": "",
     "exampleBurmese": "",
-    "examples": []
+    "examples": [
+      {
+        "chinese": "",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      },
+      {
+        "chinese": "学习语言需要坚持，这是不言而喻的道理。",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      },
+      {
+        "chinese": "安全的重要性不言而喻。",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      }
+    ]
   },
   {
     "word": "不由得",
@@ -58134,7 +58991,26 @@ const vocabulary=[
     "examplePinyin": "",
     "exampleEnglish": "",
     "exampleBurmese": "",
-    "examples": []
+    "examples": [
+      {
+        "chinese": "",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      },
+      {
+        "chinese": "听到这首歌，我不由得想起小时候。",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      },
+      {
+        "chinese": "看到这样的风景，游客不由得停下脚步。",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      }
+    ]
   },
   {
     "word": "不择手段",
@@ -58146,7 +59022,26 @@ const vocabulary=[
     "examplePinyin": "",
     "exampleEnglish": "",
     "exampleBurmese": "",
-    "examples": []
+    "examples": [
+      {
+        "chinese": "",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      },
+      {
+        "chinese": "不能为了赚钱而不择手段。",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      },
+      {
+        "chinese": "他不择手段地争夺职位，最终受到处分。",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      }
+    ]
   },
   {
     "word": "不止",
@@ -58158,7 +59053,26 @@ const vocabulary=[
     "examplePinyin": "",
     "exampleEnglish": "",
     "exampleBurmese": "",
-    "examples": []
+    "examples": [
+      {
+        "chinese": "",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      },
+      {
+        "chinese": "来参加讲座的人不止本校学生。",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      },
+      {
+        "chinese": "这项工作不止需要技术，还需要耐心。",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      }
+    ]
   },
   {
     "word": "布告",
@@ -58170,7 +59084,26 @@ const vocabulary=[
     "examplePinyin": "",
     "exampleEnglish": "",
     "exampleBurmese": "",
-    "examples": []
+    "examples": [
+      {
+        "chinese": "",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      },
+      {
+        "chinese": "校门口贴着一张停课布告。",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      },
+      {
+        "chinese": "请留意公告栏里的最新布告。",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      }
+    ]
   },
   {
     "word": "布局",
@@ -58182,7 +59115,26 @@ const vocabulary=[
     "examplePinyin": "",
     "exampleEnglish": "",
     "exampleBurmese": "",
-    "examples": []
+    "examples": [
+      {
+        "chinese": "",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      },
+      {
+        "chinese": "设计师重新安排了房间布局。",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      },
+      {
+        "chinese": "公司正在调整海外业务布局。",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      }
+    ]
   },
   {
     "word": "布置",
@@ -58194,7 +59146,26 @@ const vocabulary=[
     "examplePinyin": "",
     "exampleEnglish": "",
     "exampleBurmese": "",
-    "examples": []
+    "examples": [
+      {
+        "chinese": "",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      },
+      {
+        "chinese": "老师布置了周末阅读任务。",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      },
+      {
+        "chinese": "工作人员正在布置会议室。",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      }
+    ]
   },
   {
     "word": "步伐",
@@ -58206,7 +59177,26 @@ const vocabulary=[
     "examplePinyin": "",
     "exampleEnglish": "",
     "exampleBurmese": "",
-    "examples": []
+    "examples": [
+      {
+        "chinese": "",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      },
+      {
+        "chinese": "我们要稳步加快发展的步伐。",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      },
+      {
+        "chinese": "他放慢步伐，等候后面的同伴。",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      }
+    ]
   },
   {
     "word": "部署",
@@ -58218,7 +59208,26 @@ const vocabulary=[
     "examplePinyin": "",
     "exampleEnglish": "",
     "exampleBurmese": "",
-    "examples": []
+    "examples": [
+      {
+        "chinese": "",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      },
+      {
+        "chinese": "警方已经部署人员维持现场秩序。",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      },
+      {
+        "chinese": "项目开始前，经理详细部署了任务。",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      }
+    ]
   },
   {
     "word": "部位",
@@ -58230,7 +59239,26 @@ const vocabulary=[
     "examplePinyin": "",
     "exampleEnglish": "",
     "exampleBurmese": "",
-    "examples": []
+    "examples": [
+      {
+        "chinese": "",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      },
+      {
+        "chinese": "医生指出需要进一步检查的部位。",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      },
+      {
+        "chinese": "机器的这个部位必须定期保养。",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      }
+    ]
   },
   {
     "word": "才干",
@@ -58242,7 +59270,26 @@ const vocabulary=[
     "examplePinyin": "",
     "exampleEnglish": "",
     "exampleBurmese": "",
-    "examples": []
+    "examples": [
+      {
+        "chinese": "",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      },
+      {
+        "chinese": "她凭借出众的才干获得了晋升机会。",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      },
+      {
+        "chinese": "领导很欣赏他的组织才干。",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      }
+    ]
   },
   {
     "word": "财富",
@@ -58254,7 +59301,26 @@ const vocabulary=[
     "examplePinyin": "",
     "exampleEnglish": "",
     "exampleBurmese": "",
-    "examples": []
+    "examples": [
+      {
+        "chinese": "",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      },
+      {
+        "chinese": "健康比金钱更是一种宝贵的财富。",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      },
+      {
+        "chinese": "这段经历成为他人生中的重要财富。",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      }
+    ]
   },
   {
     "word": "财务",
@@ -58266,7 +59332,26 @@ const vocabulary=[
     "examplePinyin": "",
     "exampleEnglish": "",
     "exampleBurmese": "",
-    "examples": []
+    "examples": [
+      {
+        "chinese": "",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      },
+      {
+        "chinese": "财务部门负责审核所有报销单据。",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      },
+      {
+        "chinese": "请把发票交给财务处理。",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      }
+    ]
   },
   {
     "word": "财政",
@@ -58278,7 +59363,26 @@ const vocabulary=[
     "examplePinyin": "",
     "exampleEnglish": "",
     "exampleBurmese": "",
-    "examples": []
+    "examples": [
+      {
+        "chinese": "",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      },
+      {
+        "chinese": "政府正在增加教育方面的财政投入。",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      },
+      {
+        "chinese": "财政政策需要考虑长期发展。",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      }
+    ]
   },
   {
     "word": "裁缝",
@@ -58290,7 +59394,26 @@ const vocabulary=[
     "examplePinyin": "",
     "exampleEnglish": "",
     "exampleBurmese": "",
-    "examples": []
+    "examples": [
+      {
+        "chinese": "",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      },
+      {
+        "chinese": "裁缝按照尺寸为他修改了西装。",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      },
+      {
+        "chinese": "这位裁缝做工细致，顾客很多。",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      }
+    ]
   },
   {
     "word": "裁判",
@@ -58302,7 +59425,26 @@ const vocabulary=[
     "examplePinyin": "",
     "exampleEnglish": "",
     "exampleBurmese": "",
-    "examples": []
+    "examples": [
+      {
+        "chinese": "",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      },
+      {
+        "chinese": "裁判吹响哨子，宣布比赛结束。",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      },
+      {
+        "chinese": "双方队员都接受了裁判的判决。",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      }
+    ]
   },
   {
     "word": "裁员",
@@ -58314,7 +59456,26 @@ const vocabulary=[
     "examplePinyin": "",
     "exampleEnglish": "",
     "exampleBurmese": "",
-    "examples": []
+    "examples": [
+      {
+        "chinese": "",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      },
+      {
+        "chinese": "公司因业务调整宣布裁员。",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      },
+      {
+        "chinese": "裁员消息让员工开始担心自己的工作。",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      }
+    ]
   },
   {
     "word": "采购",
@@ -58326,7 +59487,26 @@ const vocabulary=[
     "examplePinyin": "",
     "exampleEnglish": "",
     "exampleBurmese": "",
-    "examples": []
+    "examples": [
+      {
+        "chinese": "",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      },
+      {
+        "chinese": "办公室安排明天采购新的电脑。",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      },
+      {
+        "chinese": "采购人员必须核实商品的质量和价格。",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      }
+    ]
   },
   {
     "word": "采集",
@@ -58338,7 +59518,26 @@ const vocabulary=[
     "examplePinyin": "",
     "exampleEnglish": "",
     "exampleBurmese": "",
-    "examples": []
+    "examples": [
+      {
+        "chinese": "",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      },
+      {
+        "chinese": "科学家到森林里采集土壤样本。",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      },
+      {
+        "chinese": "软件会自动采集并整理相关信息。",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      }
+    ]
   },
   {
     "word": "采纳",
@@ -58350,7 +59549,26 @@ const vocabulary=[
     "examplePinyin": "",
     "exampleEnglish": "",
     "exampleBurmese": "",
-    "examples": []
+    "examples": [
+      {
+        "chinese": "",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      },
+      {
+        "chinese": "学校采纳了学生提出的建议。",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      },
+      {
+        "chinese": "他的意见很有价值，值得采纳。",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      }
+    ]
   },
   {
     "word": "彩票",
@@ -58362,7 +59580,26 @@ const vocabulary=[
     "examplePinyin": "",
     "exampleEnglish": "",
     "exampleBurmese": "",
-    "examples": []
+    "examples": [
+      {
+        "chinese": "",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      },
+      {
+        "chinese": "他买了一张彩票，试试运气。",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      },
+      {
+        "chinese": "不要把买彩票当成赚钱的办法。",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      }
+    ]
   },
   {
     "word": "参谋",
@@ -58374,7 +59611,26 @@ const vocabulary=[
     "examplePinyin": "",
     "exampleEnglish": "",
     "exampleBurmese": "",
-    "examples": []
+    "examples": [
+      {
+        "chinese": "",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      },
+      {
+        "chinese": "遇到难题时，她常请朋友帮忙参谋。",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      },
+      {
+        "chinese": "他是经理信任的参谋。",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      }
+    ]
   },
   {
     "word": "参照",
@@ -58386,7 +59642,26 @@ const vocabulary=[
     "examplePinyin": "",
     "exampleEnglish": "",
     "exampleBurmese": "",
-    "examples": []
+    "examples": [
+      {
+        "chinese": "",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      },
+      {
+        "chinese": "请参照说明书进行安装。",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      },
+      {
+        "chinese": "我们可以参照去年的数据作出判断。",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      }
+    ]
   },
   {
     "word": "残疾",
@@ -58398,7 +59673,26 @@ const vocabulary=[
     "examplePinyin": "",
     "exampleEnglish": "",
     "exampleBurmese": "",
-    "examples": []
+    "examples": [
+      {
+        "chinese": "",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      },
+      {
+        "chinese": "公共设施应考虑残疾人的实际需要。",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      },
+      {
+        "chinese": "他虽然有残疾，却一直积极参加工作。",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      }
+    ]
   },
   {
     "word": "残酷",
@@ -58410,7 +59704,26 @@ const vocabulary=[
     "examplePinyin": "",
     "exampleEnglish": "",
     "exampleBurmese": "",
-    "examples": []
+    "examples": [
+      {
+        "chinese": "",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      },
+      {
+        "chinese": "这场灾难让人们看到了现实的残酷。",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      },
+      {
+        "chinese": "竞争虽然残酷，但也能促使人进步。",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      }
+    ]
   },
   {
     "word": "残留",
@@ -58422,7 +59735,26 @@ const vocabulary=[
     "examplePinyin": "",
     "exampleEnglish": "",
     "exampleBurmese": "",
-    "examples": []
+    "examples": [
+      {
+        "chinese": "",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      },
+      {
+        "chinese": "瓶底还残留着少量药液。",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      },
+      {
+        "chinese": "清洗后，衣服上不应残留洗涤剂。",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      }
+    ]
   },
   {
     "word": "残忍",
@@ -58434,7 +59766,26 @@ const vocabulary=[
     "examplePinyin": "",
     "exampleEnglish": "",
     "exampleBurmese": "",
-    "examples": []
+    "examples": [
+      {
+        "chinese": "",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      },
+      {
+        "chinese": "用暴力解决问题是一种残忍的行为。",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      },
+      {
+        "chinese": "他不忍心对受伤的小动物那么残忍。",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      }
+    ]
   },
   {
     "word": "灿烂",
@@ -58446,7 +59797,26 @@ const vocabulary=[
     "examplePinyin": "",
     "exampleEnglish": "",
     "exampleBurmese": "",
-    "examples": []
+    "examples": [
+      {
+        "chinese": "",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      },
+      {
+        "chinese": "夜空中绽放出灿烂的烟花。",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      },
+      {
+        "chinese": "孩子们露出了灿烂的笑容。",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      }
+    ]
   },
   {
     "word": "仓促",
@@ -58458,7 +59828,26 @@ const vocabulary=[
     "examplePinyin": "",
     "exampleEnglish": "",
     "exampleBurmese": "",
-    "examples": []
+    "examples": [
+      {
+        "chinese": "",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      },
+      {
+        "chinese": "由于时间仓促，我们没能仔细检查。",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      },
+      {
+        "chinese": "仓促作出的决定可能带来问题。",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      }
+    ]
   },
   {
     "word": "仓库",
@@ -58470,7 +59859,26 @@ const vocabulary=[
     "examplePinyin": "",
     "exampleEnglish": "",
     "exampleBurmese": "",
-    "examples": []
+    "examples": [
+      {
+        "chinese": "",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      },
+      {
+        "chinese": "所有货物都已经运进仓库。",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      },
+      {
+        "chinese": "仓库管理员每天检查库存。",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      }
+    ]
   },
   {
     "word": "苍白",
@@ -58482,7 +59890,26 @@ const vocabulary=[
     "examplePinyin": "",
     "exampleEnglish": "",
     "exampleBurmese": "",
-    "examples": []
+    "examples": [
+      {
+        "chinese": "",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      },
+      {
+        "chinese": "她脸色苍白，需要休息一下。",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      },
+      {
+        "chinese": "缺乏证据的解释显得十分苍白。",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      }
+    ]
   },
   {
     "word": "舱",
@@ -58494,7 +59921,26 @@ const vocabulary=[
     "examplePinyin": "",
     "exampleEnglish": "",
     "exampleBurmese": "",
-    "examples": []
+    "examples": [
+      {
+        "chinese": "",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      },
+      {
+        "chinese": "飞机起飞后，请不要随意离开客舱。",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      },
+      {
+        "chinese": "船舱里传来乘客的说话声。",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      }
+    ]
   },
   {
     "word": "操劳",
@@ -58506,8 +59952,28 @@ const vocabulary=[
     "examplePinyin": "",
     "exampleEnglish": "",
     "exampleBurmese": "",
-    "examples": []
-  }];;;;;;;; 
+    "examples": [
+      {
+        "chinese": "",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      },
+      {
+        "chinese": "母亲为孩子的成长操劳了许多年。",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      },
+      {
+        "chinese": "别再为这些小事操劳，好好休息吧。",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      }
+    ]
+  }
+];;;;;;;; 
 
 const search=document.getElementById('vocabSearch');
 const filter=document.getElementById('levelFilter');
