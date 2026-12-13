@@ -997,3 +997,16 @@ footer > span {
   max-width: none;
   line-height: 1.2;
 }
+
+
+/* Vocabulary word-count summary */
+.vocab-level-counts{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:10px;margin:18px 0 8px}
+.vocab-count-card{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;padding:13px 8px;border:1px solid rgba(152,43,45,.14);border-radius:12px;background:#fff;text-align:center;min-width:0}
+.vocab-count-card strong{font-size:11px;letter-spacing:.04em;color:#6c6060}
+.vocab-count-card b{font-size:23px;line-height:1.25;color:#982b2d;font-variant-numeric:tabular-nums}
+.vocab-count-card small{font-size:11px;color:#817777}
+.vocab-count-total{background:#982b2d;border-color:#982b2d}
+.vocab-count-total strong,.vocab-count-total b,.vocab-count-total small{color:#fff}
+.vocab-count-summary{margin:8px 0 14px;color:#6c6060;font-size:13px}
+@media(max-width:760px){.vocab-level-counts{grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}.vocab-count-card{padding:10px 6px}.vocab-count-card b{font-size:20px}}
+@media(max-width:420px){.vocab-level-counts{grid-template-columns:repeat(2,minmax(0,1fr))}}
