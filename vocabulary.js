@@ -58435,9 +58435,20 @@ function speakChinese(text){
  const voice=window.speechSynthesis.getVoices().find(v=>v.lang&&v.lang.toLowerCase().startsWith('zh'));
  if(voice)utterance.voice=voice;window.speechSynthesis.speak(utterance);
 }
+const vocabLevelCounts=document.getElementById('vocabLevelCounts');
+const vocabCountSummary=document.getElementById('vocabCountSummary');
+const levelWordCounts=Object.fromEntries([1,2,3,4,5,6].map(level=>[level,vocabulary.filter(v=>Number(v.level)===level).length]));
+const totalVocabularyWords=vocabulary.length;
+if(vocabLevelCounts){
+ vocabLevelCounts.innerHTML=[1,2,3,4,5,6].map(level=>`<span class="vocab-count-card"><strong>HSK ${level}</strong><b>${levelWordCounts[level].toLocaleString()}</b><small>words</small></span>`).join('')+`<span class="vocab-count-card vocab-count-total"><strong>ALL LEVELS</strong><b>${totalVocabularyWords.toLocaleString()}</b><small>words</small></span>`;
+}
 function renderVocabulary(){
  const term=search.value.trim().toLowerCase(),level=filter.value;
  const found=vocabulary.filter(v=>(level==='all'||String(v.level)===level)&&[v.word,v.pinyin,v.english,v.burmese,...(v.examples||[]).flatMap(e=>[e.chinese,e.pinyin,e.english,e.burmese])].some(x=>String(x).toLowerCase().includes(term)));
+ if(vocabCountSummary){
+  const scope=level==='all'?'all HSK levels':`HSK ${level}`;
+  vocabCountSummary.textContent=`Showing ${found.length.toLocaleString()} of ${(level==='all'?totalVocabularyWords:levelWordCounts[Number(level)]).toLocaleString()} words in ${scope}${term?` matching “${search.value.trim()}”`:''}.`;
+ }
  rows.innerHTML=found.length?found.map(v=>{
   const i=vocabulary.indexOf(v),examples=v.examples||((v.example||v.examplePinyin||v.exampleEnglish||v.exampleBurmese)?[{chinese:v.example,pinyin:v.examplePinyin,english:v.exampleEnglish,burmese:v.exampleBurmese}]:[]);
   return `<tr><td><strong class="vocab-word">${v.word}</strong><button class="speak-button" type="button" data-audio="word" data-index="${i}" aria-label="Listen to ${v.word}">🔊</button></td><td>${v.pinyin}</td><td>${v.english}</td><td>${v.burmese||'—'}</td><td><span class="level-pill">HSK ${v.level}</span></td></tr>${examples.length?`<tr class="vocab-example-row"><td colspan="5"><div class="vocab-example"><strong>例句 · EXAMPLE SENTENCES</strong>${examples.map((e,j)=>`<div class="vocab-example-item"><p class="example-chinese">${e.chinese}<button class="speak-button" type="button" data-audio="sentence" data-index="${i}" data-example="${j}">🔊 Listen</button></p><p class="example-pinyin">${e.pinyin}</p><p class="example-english">${e.english}</p><p class="example-burmese">${e.burmese}</p></div>`).join('')}</div></td></tr>`:''}`;
