@@ -1,4 +1,4 @@
-const vocabularyconst vocabularyconst vocabularyconst vocabulary=[
+const vocabulary = [
   {
     "word": "爱",
     "pinyin": "ài",
@@ -59967,6 +59967,1256 @@ const vocabularyconst vocabularyconst vocabularyconst vocabulary=[
       },
       {
         "chinese": "别再为这些小事操劳，好好休息吧。",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      }
+    ]
+  },
+  {
+    "word": "操纵",
+    "pinyin": "cāozòng",
+    "english": "control; manipulate",
+    "burmese": "ထိန်းချုပ်သည်; ကြိုးကိုင်သည်",
+    "level": 6,
+    "example": "",
+    "examplePinyin": "",
+    "exampleEnglish": "",
+    "exampleBurmese": "",
+    "examples": [
+      {
+        "chinese": "",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      },
+      {
+        "chinese": "",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      }
+    ]
+  },
+  {
+    "word": "操练",
+    "pinyin": "cāoliàn",
+    "english": "drill; train",
+    "burmese": "လေ့ကျင့်သည်; စစ်ရေးလေ့ကျင့်သည်",
+    "level": 6,
+    "example": "",
+    "examplePinyin": "",
+    "exampleEnglish": "",
+    "exampleBurmese": "",
+    "examples": [
+      {
+        "chinese": "",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      },
+      {
+        "chinese": "",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      }
+    ]
+  },
+  {
+    "word": "攀登",
+    "pinyin": "pāndēng",
+    "english": "climb; scale",
+    "burmese": "တက်ရောက်သည်; တောင်တက်သည်",
+    "level": 6,
+    "example": "",
+    "examplePinyin": "",
+    "exampleEnglish": "",
+    "exampleBurmese": "",
+    "examples": [
+      {
+        "chinese": "",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      },
+      {
+        "chinese": "",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      }
+    ]
+  },
+  {
+    "word": "支出",
+    "pinyin": "zhīchū",
+    "english": "expenditure; spend",
+    "burmese": "အသုံးစရိတ်; ငွေသုံးစွဲသည်",
+    "level": 6,
+    "example": "",
+    "examplePinyin": "",
+    "exampleEnglish": "",
+    "exampleBurmese": "",
+    "examples": [
+      {
+        "chinese": "",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      },
+      {
+        "chinese": "",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      }
+    ]
+  },
+  {
+    "word": "支援",
+    "pinyin": "zhīyuán",
+    "english": "support; aid",
+    "burmese": "ကူညီထောက်ပံ့သည်",
+    "level": 6,
+    "example": "",
+    "examplePinyin": "",
+    "exampleEnglish": "",
+    "exampleBurmese": "",
+    "examples": [
+      {
+        "chinese": "",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      },
+      {
+        "chinese": "",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      }
+    ]
+  },
+  {
+    "word": "支撑",
+    "pinyin": "zhīchēng",
+    "english": "support; prop up; sustain",
+    "burmese": "ထောက်ပံ့ထားသည်; ထိန်းထားသည်",
+    "level": 6,
+    "example": "",
+    "examplePinyin": "",
+    "exampleEnglish": "",
+    "exampleBurmese": "",
+    "examples": [
+      {
+        "chinese": "",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      },
+      {
+        "chinese": "",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      }
+    ]
+  },
+  {
+    "word": "支柱",
+    "pinyin": "zhīzhù",
+    "english": "pillar; mainstay",
+    "burmese": "တိုင်; အဓိက အားထားရာ",
+    "level": 6,
+    "example": "",
+    "examplePinyin": "",
+    "exampleEnglish": "",
+    "exampleBurmese": "",
+    "examples": [
+      {
+        "chinese": "",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      },
+      {
+        "chinese": "",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      }
+    ]
+  },
+  {
+    "word": "支流",
+    "pinyin": "zhīliú",
+    "english": "tributary; branch stream",
+    "burmese": "မြစ်လက်တက်",
+    "level": 6,
+    "example": "",
+    "examplePinyin": "",
+    "exampleEnglish": "",
+    "exampleBurmese": "",
+    "examples": [
+      {
+        "chinese": "",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      },
+      {
+        "chinese": "",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      }
+    ]
+  },
+  {
+    "word": "支配",
+    "pinyin": "zhīpèi",
+    "english": "control; dominate; allocate",
+    "burmese": "ထိန်းချုပ်သည်; ခွဲဝေသတ်မှတ်သည်",
+    "level": 6,
+    "example": "",
+    "examplePinyin": "",
+    "exampleEnglish": "",
+    "exampleBurmese": "",
+    "examples": [
+      {
+        "chinese": "",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      },
+      {
+        "chinese": "",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      }
+    ]
+  },
+  {
+    "word": "收益",
+    "pinyin": "shōuyì",
+    "english": "income; earnings; benefit",
+    "burmese": "ဝင်ငွေ; အကျိုးအမြတ်",
+    "level": 6,
+    "example": "",
+    "examplePinyin": "",
+    "exampleEnglish": "",
+    "exampleBurmese": "",
+    "examples": [
+      {
+        "chinese": "",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      },
+      {
+        "chinese": "",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      }
+    ]
+  },
+  {
+    "word": "收缩",
+    "pinyin": "shōusuō",
+    "english": "shrink; contract",
+    "burmese": "ကျုံ့သည်; လျော့ကျသည်",
+    "level": 6,
+    "example": "",
+    "examplePinyin": "",
+    "exampleEnglish": "",
+    "exampleBurmese": "",
+    "examples": [
+      {
+        "chinese": "",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      },
+      {
+        "chinese": "",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      }
+    ]
+  },
+  {
+    "word": "收藏",
+    "pinyin": "shōucáng",
+    "english": "collect; collection",
+    "burmese": "စုဆောင်းသိမ်းဆည်းသည်; စုဆောင်းပစ္စည်း",
+    "level": 6,
+    "example": "",
+    "examplePinyin": "",
+    "exampleEnglish": "",
+    "exampleBurmese": "",
+    "examples": [
+      {
+        "chinese": "",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      },
+      {
+        "chinese": "",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      }
+    ]
+  },
+  {
+    "word": "改良",
+    "pinyin": "gǎiliáng",
+    "english": "improve; ameliorate",
+    "burmese": "ပြုပြင်တိုးတက်စေသည်",
+    "level": 6,
+    "example": "",
+    "examplePinyin": "",
+    "exampleEnglish": "",
+    "exampleBurmese": "",
+    "examples": [
+      {
+        "chinese": "",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      },
+      {
+        "chinese": "",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      }
+    ]
+  },
+  {
+    "word": "攻克",
+    "pinyin": "gōngkè",
+    "english": "overcome; capture; solve",
+    "burmese": "အောင်မြင်စွာ ကျော်လွှားသည်; သိမ်းပိုက်သည်",
+    "level": 6,
+    "example": "",
+    "examplePinyin": "",
+    "exampleEnglish": "",
+    "exampleBurmese": "",
+    "examples": [
+      {
+        "chinese": "",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      },
+      {
+        "chinese": "",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      }
+    ]
+  },
+  {
+    "word": "攻击",
+    "pinyin": "gōngjī",
+    "english": "attack; criticize",
+    "burmese": "တိုက်ခိုက်သည်; ဝေဖန်တိုက်ခိုက်သည်",
+    "level": 6,
+    "example": "",
+    "examplePinyin": "",
+    "exampleEnglish": "",
+    "exampleBurmese": "",
+    "examples": [
+      {
+        "chinese": "",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      },
+      {
+        "chinese": "",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      }
+    ]
+  },
+  {
+    "word": "放大",
+    "pinyin": "fàngdà",
+    "english": "enlarge; magnify",
+    "burmese": "ချဲ့သည်; ကြီးအောင်လုပ်သည်",
+    "level": 6,
+    "example": "",
+    "examplePinyin": "",
+    "exampleEnglish": "",
+    "exampleBurmese": "",
+    "examples": [
+      {
+        "chinese": "",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      },
+      {
+        "chinese": "",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      }
+    ]
+  },
+  {
+    "word": "政策",
+    "pinyin": "zhèngcè",
+    "english": "policy",
+    "burmese": "မူဝါဒ",
+    "level": 6,
+    "example": "",
+    "examplePinyin": "",
+    "exampleEnglish": "",
+    "exampleBurmese": "",
+    "examples": [
+      {
+        "chinese": "",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      },
+      {
+        "chinese": "",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      }
+    ]
+  },
+  {
+    "word": "故乡",
+    "pinyin": "gùxiāng",
+    "english": "hometown; native place",
+    "burmese": "ဇာတိမြို့; မွေးရပ်မြေ",
+    "level": 6,
+    "example": "",
+    "examplePinyin": "",
+    "exampleEnglish": "",
+    "exampleBurmese": "",
+    "examples": [
+      {
+        "chinese": "",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      },
+      {
+        "chinese": "",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      }
+    ]
+  },
+  {
+    "word": "故障",
+    "pinyin": "gùzhàng",
+    "english": "malfunction; breakdown",
+    "burmese": "ချို့ယွင်းမှု; ပျက်စီးမှု",
+    "level": 6,
+    "example": "",
+    "examplePinyin": "",
+    "exampleEnglish": "",
+    "exampleBurmese": "",
+    "examples": [
+      {
+        "chinese": "",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      },
+      {
+        "chinese": "",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      }
+    ]
+  },
+  {
+    "word": "效益",
+    "pinyin": "xiàoyì",
+    "english": "benefit; effectiveness; economic returns",
+    "burmese": "အကျိုးအမြတ်; ထိရောက်မှု",
+    "level": 6,
+    "example": "",
+    "examplePinyin": "",
+    "exampleEnglish": "",
+    "exampleBurmese": "",
+    "examples": [
+      {
+        "chinese": "",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      },
+      {
+        "chinese": "",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      }
+    ]
+  },
+  {
+    "word": "敏捷",
+    "pinyin": "mǐnjié",
+    "english": "nimble; agile",
+    "burmese": "လျင်မြန်သွက်လက်သော",
+    "level": 6,
+    "example": "",
+    "examplePinyin": "",
+    "exampleEnglish": "",
+    "exampleBurmese": "",
+    "examples": [
+      {
+        "chinese": "",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      },
+      {
+        "chinese": "",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      }
+    ]
+  },
+  {
+    "word": "敏锐",
+    "pinyin": "mǐnruì",
+    "english": "keen; sharp; perceptive",
+    "burmese": "ထက်မြက်သော; အာရုံခံနိုင်စွမ်းကောင်းသော",
+    "level": 6,
+    "example": "",
+    "examplePinyin": "",
+    "exampleEnglish": "",
+    "exampleBurmese": "",
+    "examples": [
+      {
+        "chinese": "",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      },
+      {
+        "chinese": "",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      }
+    ]
+  },
+  {
+    "word": "救济",
+    "pinyin": "jiùjì",
+    "english": "relief; aid; provide assistance",
+    "burmese": "ကယ်ဆယ်ထောက်ပံ့သည်; အကူအညီပေးသည်",
+    "level": 6,
+    "example": "",
+    "examplePinyin": "",
+    "exampleEnglish": "",
+    "exampleBurmese": "",
+    "examples": [
+      {
+        "chinese": "",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      },
+      {
+        "chinese": "",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      }
+    ]
+  },
+  {
+    "word": "教养",
+    "pinyin": "jiàoyǎng",
+    "english": "upbringing; manners; cultivation",
+    "burmese": "ပျိုးထောင်မှု; အမူအကျင့်ကောင်း",
+    "level": 6,
+    "example": "",
+    "examplePinyin": "",
+    "exampleEnglish": "",
+    "exampleBurmese": "",
+    "examples": [
+      {
+        "chinese": "",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      },
+      {
+        "chinese": "",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      }
+    ]
+  },
+  {
+    "word": "敞开",
+    "pinyin": "chǎngkāi",
+    "english": "open wide; unfasten",
+    "burmese": "ကျယ်ကျယ်ဖွင့်သည်",
+    "level": 6,
+    "example": "",
+    "examplePinyin": "",
+    "exampleEnglish": "",
+    "exampleBurmese": "",
+    "examples": [
+      {
+        "chinese": "",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      },
+      {
+        "chinese": "",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      }
+    ]
+  },
+  {
+    "word": "散发",
+    "pinyin": "sànfā",
+    "english": "give off; emit; distribute",
+    "burmese": "ထုတ်လွှတ်သည်; ဖြန့်ဝေသည်",
+    "level": 6,
+    "example": "",
+    "examplePinyin": "",
+    "exampleEnglish": "",
+    "exampleBurmese": "",
+    "examples": [
+      {
+        "chinese": "",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      },
+      {
+        "chinese": "",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      }
+    ]
+  },
+  {
+    "word": "散文",
+    "pinyin": "sǎnwén",
+    "english": "prose; essay",
+    "burmese": "စကားပြေ; စာစီစာကုံး",
+    "level": 6,
+    "example": "",
+    "examplePinyin": "",
+    "exampleEnglish": "",
+    "exampleBurmese": "",
+    "examples": [
+      {
+        "chinese": "",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      },
+      {
+        "chinese": "",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      }
+    ]
+  },
+  {
+    "word": "敬礼",
+    "pinyin": "jìnglǐ",
+    "english": "salute; pay respect",
+    "burmese": "အလေးပြုသည်; ဂါရဝပြုသည်",
+    "level": 6,
+    "example": "",
+    "examplePinyin": "",
+    "exampleEnglish": "",
+    "exampleBurmese": "",
+    "examples": [
+      {
+        "chinese": "",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      },
+      {
+        "chinese": "",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      }
+    ]
+  },
+  {
+    "word": "数额",
+    "pinyin": "shù'é",
+    "english": "amount; sum",
+    "burmese": "ပမာဏ; ငွေပမာဏ",
+    "level": 6,
+    "example": "",
+    "examplePinyin": "",
+    "exampleEnglish": "",
+    "exampleBurmese": "",
+    "examples": [
+      {
+        "chinese": "",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      },
+      {
+        "chinese": "",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      }
+    ]
+  },
+  {
+    "word": "敷衍",
+    "pinyin": "fūyǎn",
+    "english": "be perfunctory; give a superficial response",
+    "burmese": "ဖြစ်သလိုလုပ်သည်; ပေါ့ပေါ့တန်တန် ဖြေဆိုသည်",
+    "level": 6,
+    "example": "",
+    "examplePinyin": "",
+    "exampleEnglish": "",
+    "exampleBurmese": "",
+    "examples": [
+      {
+        "chinese": "",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      },
+      {
+        "chinese": "",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      }
+    ]
+  },
+  {
+    "word": "文凭",
+    "pinyin": "wénpíng",
+    "english": "diploma; certificate",
+    "burmese": "ဒီပလိုမာ; အောင်လက်မှတ်",
+    "level": 6,
+    "example": "",
+    "examplePinyin": "",
+    "exampleEnglish": "",
+    "exampleBurmese": "",
+    "examples": [
+      {
+        "chinese": "",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      },
+      {
+        "chinese": "",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      }
+    ]
+  },
+  {
+    "word": "文物",
+    "pinyin": "wénwù",
+    "english": "cultural relic; historical artifact",
+    "burmese": "ယဉ်ကျေးမှုအမွေအနှစ်ပစ္စည်း; ရှေးဟောင်းပစ္စည်း",
+    "level": 6,
+    "example": "",
+    "examplePinyin": "",
+    "exampleEnglish": "",
+    "exampleBurmese": "",
+    "examples": [
+      {
+        "chinese": "",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      },
+      {
+        "chinese": "",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      }
+    ]
+  },
+  {
+    "word": "文艺",
+    "pinyin": "wényì",
+    "english": "literature and art; cultural arts",
+    "burmese": "စာပေနှင့် အနုပညာ",
+    "level": 6,
+    "example": "",
+    "examplePinyin": "",
+    "exampleEnglish": "",
+    "exampleBurmese": "",
+    "examples": [
+      {
+        "chinese": "",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      },
+      {
+        "chinese": "",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      }
+    ]
+  },
+  {
+    "word": "文雅",
+    "pinyin": "wényǎ",
+    "english": "elegant; refined; cultured",
+    "burmese": "ယဉ်ကျေးသိမ်မွေ့သော; သပ်ရပ်သော",
+    "level": 6,
+    "example": "",
+    "examplePinyin": "",
+    "exampleEnglish": "",
+    "exampleBurmese": "",
+    "examples": [
+      {
+        "chinese": "",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      },
+      {
+        "chinese": "",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      }
+    ]
+  },
+  {
+    "word": "斟酌",
+    "pinyin": "zhēnzhuó",
+    "english": "consider carefully; deliberate",
+    "burmese": "သေချာစဉ်းစားချင့်ချိန်သည်",
+    "level": 6,
+    "example": "",
+    "examplePinyin": "",
+    "exampleEnglish": "",
+    "exampleBurmese": "",
+    "examples": [
+      {
+        "chinese": "",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      },
+      {
+        "chinese": "",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      }
+    ]
+  },
+  {
+    "word": "断定",
+    "pinyin": "duàndìng",
+    "english": "conclude; determine; assert",
+    "burmese": "အတိအကျ ဆုံးဖြတ်သည်; ကောက်ချက်ချသည်",
+    "level": 6,
+    "example": "",
+    "examplePinyin": "",
+    "exampleEnglish": "",
+    "exampleBurmese": "",
+    "examples": [
+      {
+        "chinese": "",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      },
+      {
+        "chinese": "",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      }
+    ]
+  },
+  {
+    "word": "斯文",
+    "pinyin": "sīwen",
+    "english": "refined; gentle; scholarly",
+    "burmese": "ယဉ်ကျေးသိမ်မွေ့သော; ပညာတတ်ဆန်သော",
+    "level": 6,
+    "example": "",
+    "examplePinyin": "",
+    "exampleEnglish": "",
+    "exampleBurmese": "",
+    "examples": [
+      {
+        "chinese": "",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      },
+      {
+        "chinese": "",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      }
+    ]
+  },
+  {
+    "word": "新娘",
+    "pinyin": "xīnniáng",
+    "english": "bride",
+    "burmese": "သတို့သမီး",
+    "level": 6,
+    "example": "",
+    "examplePinyin": "",
+    "exampleEnglish": "",
+    "exampleBurmese": "",
+    "examples": [
+      {
+        "chinese": "",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      },
+      {
+        "chinese": "",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      }
+    ]
+  },
+  {
+    "word": "新郎",
+    "pinyin": "xīnláng",
+    "english": "bridegroom; groom",
+    "burmese": "သတို့သား",
+    "level": 6,
+    "example": "",
+    "examplePinyin": "",
+    "exampleEnglish": "",
+    "exampleBurmese": "",
+    "examples": [
+      {
+        "chinese": "",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      },
+      {
+        "chinese": "",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      }
+    ]
+  },
+  {
+    "word": "新颖",
+    "pinyin": "xīnyǐng",
+    "english": "novel; original; fresh",
+    "burmese": "ဆန်းသစ်သော; ထူးခြားသော",
+    "level": 6,
+    "example": "",
+    "examplePinyin": "",
+    "exampleEnglish": "",
+    "exampleBurmese": "",
+    "examples": [
+      {
+        "chinese": "",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      },
+      {
+        "chinese": "",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      }
+    ]
+  },
+  {
+    "word": "方位",
+    "pinyin": "fāngwèi",
+    "english": "direction; orientation",
+    "burmese": "ဦးတည်ရာ; အရပ်မျက်နှာ",
+    "level": 6,
+    "example": "",
+    "examplePinyin": "",
+    "exampleEnglish": "",
+    "exampleBurmese": "",
+    "examples": [
+      {
+        "chinese": "",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      },
+      {
+        "chinese": "",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      }
+    ]
+  },
+  {
+    "word": "方圆",
+    "pinyin": "fāngyuán",
+    "english": "a radius around a place; area",
+    "burmese": "အနီးပတ်ဝန်းကျင်ဧရိယာ; အကွာအဝေး",
+    "level": 6,
+    "example": "",
+    "examplePinyin": "",
+    "exampleEnglish": "",
+    "exampleBurmese": "",
+    "examples": [
+      {
+        "chinese": "",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      },
+      {
+        "chinese": "",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      }
+    ]
+  },
+  {
+    "word": "方言",
+    "pinyin": "fāngyán",
+    "english": "dialect",
+    "burmese": "ဒေသိယစကား",
+    "level": 6,
+    "example": "",
+    "examplePinyin": "",
+    "exampleEnglish": "",
+    "exampleBurmese": "",
+    "examples": [
+      {
+        "chinese": "",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      },
+      {
+        "chinese": "",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      }
+    ]
+  },
+  {
+    "word": "施加",
+    "pinyin": "shījiā",
+    "english": "impose; exert; apply",
+    "burmese": "သက်ရောက်စေသည်; ချမှတ်သည်",
+    "level": 6,
+    "example": "",
+    "examplePinyin": "",
+    "exampleEnglish": "",
+    "exampleBurmese": "",
+    "examples": [
+      {
+        "chinese": "",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      },
+      {
+        "chinese": "",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      }
+    ]
+  },
+  {
+    "word": "施展",
+    "pinyin": "shīzhǎn",
+    "english": "put to use; give full play to",
+    "burmese": "စွမ်းရည်ကို အပြည့်အဝ အသုံးချသည်",
+    "level": 6,
+    "example": "",
+    "examplePinyin": "",
+    "exampleEnglish": "",
+    "exampleBurmese": "",
+    "examples": [
+      {
+        "chinese": "",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      },
+      {
+        "chinese": "",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      }
+    ]
+  },
+  {
+    "word": "旋律",
+    "pinyin": "xuánlǜ",
+    "english": "melody; tune",
+    "burmese": "တေးသွား; သံစဉ်",
+    "level": 6,
+    "example": "",
+    "examplePinyin": "",
+    "exampleEnglish": "",
+    "exampleBurmese": "",
+    "examples": [
+      {
+        "chinese": "",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      },
+      {
+        "chinese": "",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      }
+    ]
+  },
+  {
+    "word": "旋转",
+    "pinyin": "xuánzhuǎn",
+    "english": "rotate; revolve; spin",
+    "burmese": "လည်ပတ်သည်; လှည့်သည်",
+    "level": 6,
+    "example": "",
+    "examplePinyin": "",
+    "exampleEnglish": "",
+    "exampleBurmese": "",
+    "examples": [
+      {
+        "chinese": "",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      },
+      {
+        "chinese": "",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      }
+    ]
+  },
+  {
+    "word": "旗帜",
+    "pinyin": "qízhì",
+    "english": "flag; banner; standard",
+    "burmese": "အလံ; တံခွန်",
+    "level": 6,
+    "example": "",
+    "examplePinyin": "",
+    "exampleEnglish": "",
+    "exampleBurmese": "",
+    "examples": [
+      {
+        "chinese": "",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      },
+      {
+        "chinese": "",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      }
+    ]
+  },
+  {
+    "word": "旗袍",
+    "pinyin": "qípáo",
+    "english": "qipao; traditional Chinese dress",
+    "burmese": "ချီပေါင်း; တရုတ်ရိုးရာအမျိုးသမီးဝတ်စုံ",
+    "level": 6,
+    "example": "",
+    "examplePinyin": "",
+    "exampleEnglish": "",
+    "exampleBurmese": "",
+    "examples": [
+      {
+        "chinese": "",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      },
+      {
+        "chinese": "",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      }
+    ]
+  },
+  {
+    "word": "无偿",
+    "pinyin": "wúcháng",
+    "english": "free of charge; without compensation",
+    "burmese": "အခမဲ့; လျော်ကြေးမယူဘဲ",
+    "level": 6,
+    "example": "",
+    "examplePinyin": "",
+    "exampleEnglish": "",
+    "exampleBurmese": "",
+    "examples": [
+      {
+        "chinese": "",
+        "pinyin": "",
+        "english": "",
+        "burmese": ""
+      },
+      {
+        "chinese": "",
         "pinyin": "",
         "english": "",
         "burmese": ""
