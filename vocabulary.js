@@ -55322,6 +55322,1556 @@ const vocabulary=[
     "examplePinyin": "Qǐng duì zhè jiàn shì bǎomì.",
     "exampleEnglish": "Please keep this matter confidential.",
     "exampleBurmese": "ဤကိစ္စကို လျှို့ဝှက်ထားပေးပါ။"
+  },
+  {
+    "word": "保姆",
+    "pinyin": "bǎomǔ",
+    "english": "nanny; housekeeper",
+    "burmese": "ကလေးထိန်း; အိမ်အကူ",
+    "level": 6,
+    "example": "她请了一位保姆照顾孩子。",
+    "examplePinyin": "Tā qǐng le yí wèi bǎomǔ zhàogù háizi.",
+    "exampleEnglish": "She hired a nanny to look after the child.",
+    "exampleBurmese": "ကလေးကို စောင့်ရှောက်ရန် ကလေးထိန်းတစ်ဦး ငှားခဲ့သည်။",
+    "examples": [
+      {
+        "chinese": "她请了一位保姆照顾孩子。",
+        "pinyin": "Tā qǐng le yí wèi bǎomǔ zhàogù háizi.",
+        "english": "She hired a nanny to look after the child.",
+        "burmese": "ကလေးကို စောင့်ရှောက်ရန် ကလေးထိန်းတစ်ဦး ငှားခဲ့သည်။"
+      },
+      {
+        "chinese": "保姆每天早上七点来上班。",
+        "pinyin": "Bǎomǔ měitiān zǎoshang qī diǎn lái shàngbān.",
+        "english": "The housekeeper comes to work at seven every morning.",
+        "burmese": "အိမ်အကူသည် မနက်တိုင်း ခုနစ်နာရီတွင် အလုပ်လာသည်။"
+      },
+      {
+        "chinese": "我们希望找一位有经验的保姆。",
+        "pinyin": "Wǒmen xīwàng zhǎo yí wèi yǒu jīngyàn de bǎomǔ.",
+        "english": "We hope to find an experienced nanny.",
+        "burmese": "အတွေ့အကြုံရှိသော ကလေးထိန်းတစ်ဦးကို ရှာလိုသည်။"
+      }
+    ]
+  },
+  {
+    "word": "保守",
+    "pinyin": "bǎoshǒu",
+    "english": "conservative; to guard; to keep",
+    "burmese": "ရှေးရိုးစွဲသော; ထိန်းသိမ်းကာကွယ်သည်",
+    "level": 6,
+    "example": "他的想法比较保守。",
+    "examplePinyin": "Tā de xiǎngfǎ bǐjiào bǎoshǒu.",
+    "exampleEnglish": "His ideas are relatively conservative.",
+    "exampleBurmese": "သူ၏ အတွေးအမြင်များသည် အတော်လေး ရှေးရိုးစွဲသည်။",
+    "examples": [
+      {
+        "chinese": "他的想法比较保守。",
+        "pinyin": "Tā de xiǎngfǎ bǐjiào bǎoshǒu.",
+        "english": "His ideas are relatively conservative.",
+        "burmese": "သူ၏ အတွေးအမြင်များသည် အတော်လေး ရှေးရိုးစွဲသည်။"
+      },
+      {
+        "chinese": "医生对治疗效果的估计很保守。",
+        "pinyin": "Yīshēng duì zhìliáo xiàoguǒ de gūjì hěn bǎoshǒu.",
+        "english": "The doctor's estimate of the treatment's effect is conservative.",
+        "burmese": "ကုသမှုရလဒ်အပေါ် ဆရာဝန်၏ ခန့်မှန်းချက်သည် အတော်လေး သတိထားထားသည်။"
+      },
+      {
+        "chinese": "这家公司一直保守着重要的商业秘密。",
+        "pinyin": "Zhè jiā gōngsī yìzhí bǎoshǒu zhe zhòngyào de shāngyè mìmì.",
+        "english": "This company has always kept important business secrets.",
+        "burmese": "ဤကုမ္ပဏီသည် အရေးကြီးသော စီးပွားရေးလျှို့ဝှက်ချက်များကို အမြဲထိန်းသိမ်းထားသည်။"
+      }
+    ]
+  },
+  {
+    "word": "保卫",
+    "pinyin": "bǎowèi",
+    "english": "defend; safeguard",
+    "burmese": "ကာကွယ်စောင့်ရှောက်သည်",
+    "level": 6,
+    "example": "士兵负责保卫国家。",
+    "examplePinyin": "Shìbīng fùzé bǎowèi guójiā.",
+    "exampleEnglish": "Soldiers are responsible for defending the country.",
+    "exampleBurmese": "စစ်သားများသည် နိုင်ငံကို ကာကွယ်စောင့်ရှောက်ရန် တာဝန်ရှိသည်။",
+    "examples": [
+      {
+        "chinese": "士兵负责保卫国家。",
+        "pinyin": "Shìbīng fùzé bǎowèi guójiā.",
+        "english": "Soldiers are responsible for defending the country.",
+        "burmese": "စစ်သားများသည် နိုင်ငံကို ကာကွယ်စောင့်ရှောက်ရန် တာဝန်ရှိသည်။"
+      },
+      {
+        "chinese": "我们应该共同保卫环境。",
+        "pinyin": "Wǒmen yīnggāi gòngtóng bǎowèi huánjìng.",
+        "english": "We should work together to protect the environment.",
+        "burmese": "ပတ်ဝန်းကျင်ကို အတူတကွ ကာကွယ်စောင့်ရှောက်သင့်သည်။"
+      },
+      {
+        "chinese": "警察日夜保卫这座城市的安全。",
+        "pinyin": "Jǐngchá rìyè bǎowèi zhè zuò chéngshì de ānquán.",
+        "english": "The police protect the safety of this city day and night.",
+        "burmese": "ရဲများသည် ဤမြို့၏ လုံခြုံရေးကို နေ့ညမပြတ် ကာကွယ်ပေးသည်။"
+      }
+    ]
+  },
+  {
+    "word": "保养",
+    "pinyin": "bǎoyǎng",
+    "english": "take care of one's health; maintain; keep in good repair",
+    "burmese": "ကျန်းမာရေးဂရုစိုက်သည်; ပြုပြင်ထိန်းသိမ်းသည်",
+    "level": 6,
+    "example": "平时要注意保养身体。",
+    "examplePinyin": "Píngshí yào zhùyì bǎoyǎng shēntǐ.",
+    "exampleEnglish": "You should take care of your health regularly.",
+    "exampleBurmese": "ပုံမှန်အားဖြင့် ကိုယ်ခန္ဓာကျန်းမာရေးကို ဂရုစိုက်သင့်သည်။",
+    "examples": [
+      {
+        "chinese": "平时要注意保养身体。",
+        "pinyin": "Píngshí yào zhùyì bǎoyǎng shēntǐ.",
+        "english": "You should take care of your health regularly.",
+        "burmese": "ပုံမှန်အားဖြင့် ကိုယ်ခန္ဓာကျန်းမာရေးကို ဂရုစိုက်သင့်သည်။"
+      },
+      {
+        "chinese": "这辆车保养得很好。",
+        "pinyin": "Zhè liàng chē bǎoyǎng de hěn hǎo.",
+        "english": "This car is very well maintained.",
+        "burmese": "ဤကားကို ကောင်းစွာ ပြုပြင်ထိန်းသိမ်းထားသည်။"
+      },
+      {
+        "chinese": "机器需要定期保养。",
+        "pinyin": "Jīqì xūyào dìngqī bǎoyǎng.",
+        "english": "The machine needs regular maintenance.",
+        "burmese": "စက်ကို ပုံမှန်ပြုပြင်ထိန်းသိမ်းရန် လိုအပ်သည်။"
+      }
+    ]
+  },
+  {
+    "word": "保障",
+    "pinyin": "bǎozhàng",
+    "english": "ensure; guarantee; protect",
+    "burmese": "အာမခံပေးသည်; ကာကွယ်စောင့်ရှောက်သည်",
+    "level": 6,
+    "example": "法律保障每个人的基本权利。",
+    "examplePinyin": "Fǎlǜ bǎozhàng měi ge rén de jīběn quánlì.",
+    "exampleEnglish": "The law guarantees everyone's basic rights.",
+    "exampleBurmese": "ဥပဒေသည် လူတိုင်း၏ အခြေခံအခွင့်အရေးများကို အာမခံပေးသည်။",
+    "examples": [
+      {
+        "chinese": "法律保障每个人的基本权利。",
+        "pinyin": "Fǎlǜ bǎozhàng měi ge rén de jīběn quánlì.",
+        "english": "The law guarantees everyone's basic rights.",
+        "burmese": "ဥပဒေသည် လူတိုင်း၏ အခြေခံအခွင့်အရေးများကို အာမခံပေးသည်။"
+      },
+      {
+        "chinese": "公司为员工提供医疗保障。",
+        "pinyin": "Gōngsī wèi yuángōng tígōng yīliáo bǎozhàng.",
+        "english": "The company provides medical coverage for employees.",
+        "burmese": "ကုမ္ပဏီသည် ဝန်ထမ်းများအတွက် ဆေးကုသမှုအာမခံ ပေးသည်။"
+      },
+      {
+        "chinese": "充足的资金是项目成功的保障。",
+        "pinyin": "Chōngzú de zījīn shì xiàngmù chénggōng de bǎozhàng.",
+        "english": "Sufficient funding is a guarantee of the project's success.",
+        "burmese": "လုံလောက်သော ရန်ပုံငွေသည် စီမံကိန်းအောင်မြင်မှုအတွက် အာမခံချက်ဖြစ်သည်။"
+      }
+    ]
+  },
+  {
+    "word": "保重",
+    "pinyin": "bǎozhòng",
+    "english": "take care of oneself",
+    "burmese": "ကိုယ့်ကျန်းမာရေးကို ဂရုစိုက်သည်",
+    "level": 6,
+    "example": "天气变冷了，你要多保重。",
+    "examplePinyin": "Tiānqì biàn lěng le, nǐ yào duō bǎozhòng.",
+    "exampleEnglish": "The weather is getting colder; take good care of yourself.",
+    "exampleBurmese": "ရာသီဥတုအေးလာပြီ၊ ကိုယ့်ကိုယ်ကိုယ် ဂရုစိုက်ပါ။",
+    "examples": [
+      {
+        "chinese": "天气变冷了，你要多保重。",
+        "pinyin": "Tiānqì biàn lěng le, nǐ yào duō bǎozhòng.",
+        "english": "The weather is getting colder; take good care of yourself.",
+        "burmese": "ရာသီဥတုအေးလာပြီ၊ ကိုယ့်ကိုယ်ကိုယ် ဂရုစိုက်ပါ။"
+      },
+      {
+        "chinese": "路上小心，保重身体。",
+        "pinyin": "Lùshang xiǎoxīn, bǎozhòng shēntǐ.",
+        "english": "Be careful on the way and take care of your health.",
+        "burmese": "လမ်းခရီးမှာ သတိထားပြီး ကျန်းမာရေးဂရုစိုက်ပါ။"
+      },
+      {
+        "chinese": "我们下个月再见，你多保重。",
+        "pinyin": "Wǒmen xià ge yuè zàijiàn, nǐ duō bǎozhòng.",
+        "english": "See you next month; take care.",
+        "burmese": "နောက်လမှာ ပြန်တွေ့မယ်၊ ကိုယ့်ကိုယ်ကိုယ် ဂရုစိုက်ပါ။"
+      }
+    ]
+  },
+  {
+    "word": "报仇",
+    "pinyin": "bàochóu",
+    "english": "take revenge; avenge",
+    "burmese": "လက်စားချေသည်",
+    "level": 6,
+    "example": "他发誓要为家人报仇。",
+    "examplePinyin": "Tā fāshì yào wèi jiārén bàochóu.",
+    "exampleEnglish": "He swore to avenge his family.",
+    "exampleBurmese": "သူသည် မိသားစုအတွက် လက်စားချေမည်ဟု ကျိန်ဆိုခဲ့သည်။",
+    "examples": [
+      {
+        "chinese": "他发誓要为家人报仇。",
+        "pinyin": "Tā fāshì yào wèi jiārén bàochóu.",
+        "english": "He swore to avenge his family.",
+        "burmese": "သူသည် မိသားစုအတွက် လက်စားချေမည်ဟု ကျိန်ဆိုခဲ့သည်။"
+      },
+      {
+        "chinese": "报仇不能真正解决问题。",
+        "pinyin": "Bàochóu bù néng zhēnzhèng jiějué wèntí.",
+        "english": "Revenge cannot truly solve the problem.",
+        "burmese": "လက်စားချေခြင်းသည် ပြဿနာကို အမှန်တကယ် မဖြေရှင်းနိုင်ပါ။"
+      },
+      {
+        "chinese": "他放弃了报仇的念头。",
+        "pinyin": "Tā fàngqì le bàochóu de niàntou.",
+        "english": "He gave up the idea of taking revenge.",
+        "burmese": "သူသည် လက်စားချေရန် အကြံအစည်ကို စွန့်လွှတ်ခဲ့သည်။"
+      }
+    ]
+  },
+  {
+    "word": "报酬",
+    "pinyin": "bàochou",
+    "english": "reward; remuneration",
+    "burmese": "လုပ်ခလစာ; အခကြေးငွေ",
+    "level": 6,
+    "example": "这份工作的报酬很合理。",
+    "examplePinyin": "Zhè fèn gōngzuò de bàochou hěn hélǐ.",
+    "exampleEnglish": "The pay for this job is reasonable.",
+    "exampleBurmese": "ဤအလုပ်၏ အခကြေးငွေသည် သင့်တင့်မျှတသည်။",
+    "examples": [
+      {
+        "chinese": "这份工作的报酬很合理。",
+        "pinyin": "Zhè fèn gōngzuò de bàochou hěn hélǐ.",
+        "english": "The pay for this job is reasonable.",
+        "burmese": "ဤအလုပ်၏ အခကြေးငွေသည် သင့်တင့်မျှတသည်။"
+      },
+      {
+        "chinese": "他希望得到与工作相符的报酬。",
+        "pinyin": "Tā xīwàng dédào yǔ gōngzuò xiāngfú de bàochou.",
+        "english": "He hopes to receive compensation that matches the work.",
+        "burmese": "သူသည် အလုပ်နှင့်ကိုက်ညီသော အခကြေးငွေ ရရှိရန် မျှော်လင့်သည်။"
+      },
+      {
+        "chinese": "志愿者没有报酬，但他们很有热情。",
+        "pinyin": "Zhìyuànzhě méiyǒu bàochou, dàn tāmen hěn yǒu rèqíng.",
+        "english": "The volunteers receive no pay, but they are enthusiastic.",
+        "burmese": "စေတနာ့ဝန်ထမ်းများသည် အခကြေးငွေမရသော်လည်း စိတ်အားထက်သန်ကြသည်။"
+      }
+    ]
+  },
+  {
+    "word": "报答",
+    "pinyin": "bàodá",
+    "english": "repay; requite",
+    "burmese": "ကျေးဇူးဆပ်သည်; ပြန်လည်ပေးဆပ်သည်",
+    "level": 6,
+    "example": "我不知道怎样报答你的帮助。",
+    "examplePinyin": "Wǒ bù zhīdào zěnyàng bàodá nǐ de bāngzhù.",
+    "exampleEnglish": "I don't know how to repay your help.",
+    "exampleBurmese": "သင်၏ အကူအညီကို မည်သို့ ကျေးဇူးဆပ်ရမည် မသိပါ။",
+    "examples": [
+      {
+        "chinese": "我不知道怎样报答你的帮助。",
+        "pinyin": "Wǒ bù zhīdào zěnyàng bàodá nǐ de bāngzhù.",
+        "english": "I don't know how to repay your help.",
+        "burmese": "သင်၏ အကူအညီကို မည်သို့ ကျေးဇူးဆပ်ရမည် မသိပါ။"
+      },
+      {
+        "chinese": "他努力学习，希望报答父母。",
+        "pinyin": "Tā nǔlì xuéxí, xīwàng bàodá fùmǔ.",
+        "english": "He studies hard, hoping to repay his parents.",
+        "burmese": "မိဘကျေးဇူးဆပ်ရန် သူသည် ကြိုးစားလေ့လာနေသည်။"
+      },
+      {
+        "chinese": "我们应该用行动报答别人的信任。",
+        "pinyin": "Wǒmen yīnggāi yòng xíngdòng bàodá biérén de xìnrèn.",
+        "english": "We should repay others' trust through our actions.",
+        "burmese": "အခြားသူများ၏ ယုံကြည်မှုကို လုပ်ရပ်ဖြင့် ပြန်လည်ပေးဆပ်သင့်သည်။"
+      }
+    ]
+  },
+  {
+    "word": "报复",
+    "pinyin": "bàofu",
+    "english": "retaliate; take revenge",
+    "burmese": "လက်တုံ့ပြန်သည်; လက်စားချေသည်",
+    "level": 6,
+    "example": "他不应该因为一点误会就报复别人。",
+    "examplePinyin": "Tā bù yīnggāi yīnwèi yìdiǎn wùhuì jiù bàofu biérén.",
+    "exampleEnglish": "He shouldn't retaliate against others over a small misunderstanding.",
+    "exampleBurmese": "နားလည်မှုလွဲမှားမှုလေးတစ်ခုကြောင့် အခြားသူများကို လက်တုံ့မပြန်သင့်ပါ။",
+    "examples": [
+      {
+        "chinese": "他不应该因为一点误会就报复别人。",
+        "pinyin": "Tā bù yīnggāi yīnwèi yìdiǎn wùhuì jiù bàofu biérén.",
+        "english": "He shouldn't retaliate against others over a small misunderstanding.",
+        "burmese": "နားလည်မှုလွဲမှားမှုလေးတစ်ခုကြောင့် အခြားသူများကို လက်တုံ့မပြန်သင့်ပါ။"
+      },
+      {
+        "chinese": "报复只会让矛盾更加严重。",
+        "pinyin": "Bàofu zhǐ huì ràng máodùn gèngjiā yánzhòng.",
+        "english": "Revenge will only make the conflict worse.",
+        "burmese": "လက်တုံ့ပြန်ခြင်းသည် ပဋိပက္ခကို ပိုမိုပြင်းထန်စေမည်သာဖြစ်သည်။"
+      },
+      {
+        "chinese": "她选择通过法律解决问题，而不是报复。",
+        "pinyin": "Tā xuǎnzé tōngguò fǎlǜ jiějué wèntí, ér bú shì bàofu.",
+        "english": "She chose to resolve the issue through the law rather than retaliate.",
+        "burmese": "သူမသည် လက်တုံ့ပြန်မည့်အစား ဥပဒေမှတစ်ဆင့် ပြဿနာဖြေရှင်းရန် ရွေးချယ်ခဲ့သည်။"
+      }
+    ]
+  },
+  {
+    "word": "报警",
+    "pinyin": "bàojǐng",
+    "english": "report an incident to the police; call the police",
+    "burmese": "ရဲတိုင်ကြားသည်; ရဲကို ဖုန်းဆက်သည်",
+    "level": 6,
+    "example": "发现有人闯入房间后，他马上报警。",
+    "examplePinyin": "Fāxiàn yǒu rén chuǎngrù fángjiān hòu, tā mǎshàng bàojǐng.",
+    "exampleEnglish": "After discovering someone had entered the room, he immediately called the police.",
+    "exampleBurmese": "တစ်စုံတစ်ယောက် အခန်းထဲ ဝင်လာကြောင်း တွေ့ပြီးနောက် သူသည် ချက်ချင်း ရဲကို ဖုန်းဆက်ခဲ့သည်။",
+    "examples": [
+      {
+        "chinese": "发现有人闯入房间后，他马上报警。",
+        "pinyin": "Fāxiàn yǒu rén chuǎngrù fángjiān hòu, tā mǎshàng bàojǐng.",
+        "english": "After discovering someone had entered the room, he immediately called the police.",
+        "burmese": "တစ်စုံတစ်ယောက် အခန်းထဲ ဝင်လာကြောင်း တွေ့ပြီးနောက် သူသည် ချက်ချင်း ရဲကို ဖုန်းဆက်ခဲ့သည်။"
+      },
+      {
+        "chinese": "如果遇到危险，请及时报警。",
+        "pinyin": "Rúguǒ yùdào wēixiǎn, qǐng jíshí bàojǐng.",
+        "english": "If you encounter danger, report it to the police promptly.",
+        "burmese": "အန္တရာယ်ကြုံတွေ့ပါက အချိန်မီ ရဲတိုင်ကြားပါ။"
+      },
+      {
+        "chinese": "邻居听到呼救声后立刻报警。",
+        "pinyin": "Línjū tīngdào hūjiù shēng hòu lìkè bàojǐng.",
+        "english": "The neighbor called the police immediately after hearing cries for help.",
+        "burmese": "အကူအညီတောင်းသံကြားပြီးနောက် အိမ်နီးချင်းသည် ချက်ချင်း ရဲကို ဖုန်းဆက်ခဲ့သည်။"
+      }
+    ]
+  },
+  {
+    "word": "报销",
+    "pinyin": "bàoxiāo",
+    "english": "submit expenses; claim reimbursement; write off",
+    "burmese": "ကုန်ကျစရိတ်ပြန်လည်တောင်းခံသည်; စာရင်းမှပယ်ဖျက်သည်",
+    "level": 6,
+    "example": "出差回来以后，他把车票拿去报销。",
+    "examplePinyin": "Chūchāi huílái yǐhòu, tā bǎ chēpiào ná qù bàoxiāo.",
+    "exampleEnglish": "After returning from the business trip, he submitted his travel tickets for reimbursement.",
+    "exampleBurmese": "အလုပ်ခရီးမှ ပြန်လာပြီးနောက် သူသည် ခရီးစရိတ်ပြန်တောင်းရန် လက်မှတ်များကို တင်ပြခဲ့သည်။",
+    "examples": [
+      {
+        "chinese": "出差回来以后，他把车票拿去报销。",
+        "pinyin": "Chūchāi huílái yǐhòu, tā bǎ chēpiào ná qù bàoxiāo.",
+        "english": "After returning from the business trip, he submitted his travel tickets for reimbursement.",
+        "burmese": "အလုပ်ခရီးမှ ပြန်လာပြီးနောက် သူသည် ခရီးစရိတ်ပြန်တောင်းရန် လက်မှတ်များကို တင်ပြခဲ့သည်။"
+      },
+      {
+        "chinese": "这些费用可以向公司报销吗？",
+        "pinyin": "Zhèxiē fèiyòng kěyǐ xiàng gōngsī bàoxiāo ma?",
+        "english": "Can these expenses be reimbursed by the company?",
+        "burmese": "ဤကုန်ကျစရိတ်များကို ကုမ္ပဏီထံမှ ပြန်လည်တောင်းခံနိုင်ပါသလား။"
+      },
+      {
+        "chinese": "请保留收据，以便月底报销。",
+        "pinyin": "Qǐng bǎoliú shōujù, yǐbiàn yuèdǐ bàoxiāo.",
+        "english": "Please keep the receipts so you can claim reimbursement at the end of the month.",
+        "burmese": "လကုန်တွင် ကုန်ကျစရိတ်ပြန်တောင်းနိုင်ရန် ပြေစာများကို သိမ်းထားပါ။"
+      }
+    ]
+  },
+  {
+    "word": "抱负",
+    "pinyin": "bàofù",
+    "english": "aspiration; ambition",
+    "burmese": "ရည်မှန်းချက်; ကြီးမားသော မျှော်မှန်းချက်",
+    "level": 6,
+    "example": "年轻人应该有远大的抱负。",
+    "examplePinyin": "Niánqīngrén yīnggāi yǒu yuǎndà de bàofù.",
+    "exampleEnglish": "Young people should have great ambitions.",
+    "exampleBurmese": "လူငယ်များတွင် ကြီးမားသော ရည်မှန်းချက်များ ရှိသင့်သည်။",
+    "examples": [
+      {
+        "chinese": "年轻人应该有远大的抱负。",
+        "pinyin": "Niánqīngrén yīnggāi yǒu yuǎndà de bàofù.",
+        "english": "Young people should have great ambitions.",
+        "burmese": "လူငယ်များတွင် ကြီးမားသော ရည်မှန်းချက်များ ရှိသင့်သည်။"
+      },
+      {
+        "chinese": "他有抱负，也愿意为目标努力。",
+        "pinyin": "Tā yǒu bàofù, yě yuànyì wèi mùbiāo nǔlì.",
+        "english": "He is ambitious and willing to work toward his goals.",
+        "burmese": "သူသည် ရည်မှန်းချက်ကြီးမားပြီး ပန်းတိုင်အတွက် ကြိုးစားလိုစိတ်ရှိသည်။"
+      },
+      {
+        "chinese": "不要因为困难而放弃自己的抱负。",
+        "pinyin": "Búyào yīnwèi kùnnan ér fàngqì zìjǐ de bàofù.",
+        "english": "Don't give up your ambitions because of difficulties.",
+        "burmese": "အခက်အခဲများကြောင့် ကိုယ့်ရည်မှန်းချက်များကို မစွန့်လွှတ်ပါနှင့်။"
+      }
+    ]
+  },
+  {
+    "word": "暴力",
+    "pinyin": "bàolì",
+    "english": "violence; use of force",
+    "burmese": "အကြမ်းဖက်မှု; အင်အားသုံးမှု",
+    "level": 6,
+    "example": "我们应该用沟通解决问题，而不是暴力。",
+    "examplePinyin": "Wǒmen yīnggāi yòng gōutōng jiějué wèntí, ér bú shì bàolì.",
+    "exampleEnglish": "We should solve problems through communication, not violence.",
+    "exampleBurmese": "ပြဿနာများကို အကြမ်းဖက်မှုမဟုတ်ဘဲ ဆက်သွယ်ဆွေးနွေးခြင်းဖြင့် ဖြေရှင်းသင့်သည်။",
+    "examples": [
+      {
+        "chinese": "我们应该用沟通解决问题，而不是暴力。",
+        "pinyin": "Wǒmen yīnggāi yòng gōutōng jiějué wèntí, ér bú shì bàolì.",
+        "english": "We should solve problems through communication, not violence.",
+        "burmese": "ပြဿနာများကို အကြမ်းဖက်မှုမဟုတ်ဘဲ ဆက်သွယ်ဆွေးနွေးခြင်းဖြင့် ဖြေရှင်းသင့်သည်။"
+      },
+      {
+        "chinese": "社会应该共同反对家庭暴力。",
+        "pinyin": "Shèhuì yīnggāi gòngtóng fǎnduì jiātíng bàolì.",
+        "english": "Society should work together to oppose domestic violence.",
+        "burmese": "လူ့အဖွဲ့အစည်းသည် အိမ်တွင်းအကြမ်းဖက်မှုကို အတူတကွ ဆန့်ကျင်သင့်သည်။"
+      },
+      {
+        "chinese": "暴力不能带来真正的和平。",
+        "pinyin": "Bàolì bù néng dàilái zhēnzhèng de hépíng.",
+        "english": "Violence cannot bring true peace.",
+        "burmese": "အကြမ်းဖက်မှုသည် စစ်မှန်သော ငြိမ်းချမ်းရေးကို မယူဆောင်နိုင်ပါ။"
+      }
+    ]
+  },
+  {
+    "word": "暴露",
+    "pinyin": "bàolù",
+    "english": "expose; reveal; lay bare",
+    "burmese": "ဖော်ထုတ်သည်; ပေါ်လွင်စေသည်",
+    "level": 6,
+    "example": "这次调查暴露了管理上的问题。",
+    "examplePinyin": "Zhè cì diàochá bàolù le guǎnlǐ shàng de wèntí.",
+    "exampleEnglish": "This investigation exposed management problems.",
+    "exampleBurmese": "ဤစုံစမ်းစစ်ဆေးမှုသည် စီမံခန့်ခွဲမှုဆိုင်ရာ ပြဿနာများကို ဖော်ထုတ်ခဲ့သည်။",
+    "examples": [
+      {
+        "chinese": "这次调查暴露了管理上的问题。",
+        "pinyin": "Zhè cì diàochá bàolù le guǎnlǐ shàng de wèntí.",
+        "english": "This investigation exposed management problems.",
+        "burmese": "ဤစုံစမ်းစစ်ဆေးမှုသည် စီမံခန့်ခွဲမှုဆိုင်ရာ ပြဿနာများကို ဖော်ထုတ်ခဲ့သည်။"
+      },
+      {
+        "chinese": "不要把皮肤长时间暴露在阳光下。",
+        "pinyin": "Búyào bǎ pífū cháng shíjiān bàolù zài yángguāng xià.",
+        "english": "Do not expose your skin to sunlight for a long time.",
+        "burmese": "အရေပြားကို နေရောင်အောက်တွင် အချိန်ကြာမြင့်စွာ မထားပါနှင့်။"
+      },
+      {
+        "chinese": "他的紧张从声音中暴露出来了。",
+        "pinyin": "Tā de jǐnzhāng cóng shēngyīn zhōng bàolù chūlái le.",
+        "english": "His nervousness was revealed in his voice.",
+        "burmese": "သူ၏ စိတ်လှုပ်ရှားမှုသည် အသံမှတစ်ဆင့် ပေါ်လွင်လာခဲ့သည်။"
+      }
+    ]
+  },
+  {
+    "word": "曝光",
+    "pinyin": "bàoguāng",
+    "english": "expose; make public",
+    "burmese": "ဖော်ထုတ်ပြသသည်; လူသိရှင်ကြား ထုတ်ဖော်သည်",
+    "level": 6,
+    "example": "媒体曝光了这家公司的违规行为。",
+    "examplePinyin": "Méitǐ bàoguāng le zhè jiā gōngsī de wéiguī xíngwéi.",
+    "exampleEnglish": "The media exposed this company's violations.",
+    "exampleBurmese": "မီဒီယာသည် ဤကုမ္ပဏီ၏ စည်းမျဉ်းချိုးဖောက်မှုများကို ဖော်ထုတ်ခဲ့သည်။",
+    "examples": [
+      {
+        "chinese": "媒体曝光了这家公司的违规行为。",
+        "pinyin": "Méitǐ bàoguāng le zhè jiā gōngsī de wéiguī xíngwéi.",
+        "english": "The media exposed this company's violations.",
+        "burmese": "မီဒီယာသည် ဤကုမ္ပဏီ၏ စည်းမျဉ်းချိုးဖောက်မှုများကို ဖော်ထုတ်ခဲ့သည်။"
+      },
+      {
+        "chinese": "这张照片曝光不足，所以看起来很暗。",
+        "pinyin": "Zhè zhāng zhàopiàn bàoguāng bùzú, suǒyǐ kàn qǐlái hěn àn.",
+        "english": "This photo is underexposed, so it looks dark.",
+        "burmese": "ဤဓာတ်ပုံသည် အလင်းဝင်မှုမလုံလောက်သောကြောင့် မှောင်နေသည်။"
+      },
+      {
+        "chinese": "公众希望真相能够尽快曝光。",
+        "pinyin": "Gōngzhòng xīwàng zhēnxiàng nénggòu jǐnkuài bàoguāng.",
+        "english": "The public hopes the truth will be revealed as soon as possible.",
+        "burmese": "အမှန်တရားကို အမြန်ဆုံး ဖော်ထုတ်နိုင်မည်ဟု ပြည်သူများ မျှော်လင့်ကြသည်။"
+      }
+    ]
+  },
+  {
+    "word": "爆发",
+    "pinyin": "bàofā",
+    "english": "break out; erupt; burst out",
+    "burmese": "ရုတ်တရက်ဖြစ်ပွားသည်; ပေါက်ကွဲထွက်ပေါ်သည်",
+    "level": 6,
+    "example": "两国之间爆发了冲突。",
+    "examplePinyin": "Liǎng guó zhījiān bàofā le chōngtū.",
+    "exampleEnglish": "A conflict broke out between the two countries.",
+    "exampleBurmese": "နိုင်ငံနှစ်နိုင်ငံအကြား ပဋိပက္ခဖြစ်ပွားခဲ့သည်။",
+    "examples": [
+      {
+        "chinese": "两国之间爆发了冲突。",
+        "pinyin": "Liǎng guó zhījiān bàofā le chōngtū.",
+        "english": "A conflict broke out between the two countries.",
+        "burmese": "နိုင်ငံနှစ်နိုင်ငံအကြား ပဋိပက္ခဖြစ်ပွားခဲ့သည်။"
+      },
+      {
+        "chinese": "火山可能随时爆发。",
+        "pinyin": "Huǒshān kěnéng suíshí bàofā.",
+        "english": "The volcano may erupt at any time.",
+        "burmese": "မီးတောင်သည် မည်သည့်အချိန်မဆို ပေါက်ကွဲနိုင်သည်။"
+      },
+      {
+        "chinese": "听到这个消息后，大家爆发出热烈的掌声。",
+        "pinyin": "Tīngdào zhège xiāoxi hòu, dàjiā bàofā chū rèliè de zhǎngshēng.",
+        "english": "After hearing the news, everyone burst into enthusiastic applause.",
+        "burmese": "ဤသတင်းကို ကြားပြီးနောက် အားလုံးက လက်ခုပ်သံများ ပြင်းပြင်းထန်ထန် တီးခဲ့ကြသည်။"
+      }
+    ]
+  },
+  {
+    "word": "爆炸",
+    "pinyin": "bàozhà",
+    "english": "explode; explosion; blow up",
+    "burmese": "ပေါက်ကွဲသည်; ပေါက်ကွဲမှု",
+    "level": 6,
+    "example": "远处传来一声巨大的爆炸声。",
+    "examplePinyin": "Yuǎnchù chuánlái yì shēng jùdà de bàozhà shēng.",
+    "exampleEnglish": "A loud explosion came from far away.",
+    "exampleBurmese": "အဝေးမှ ပေါက်ကွဲသံကြီးတစ်ခု ကြားလာသည်။",
+    "examples": [
+      {
+        "chinese": "远处传来一声巨大的爆炸声。",
+        "pinyin": "Yuǎnchù chuánlái yì shēng jùdà de bàozhà shēng.",
+        "english": "A loud explosion came from far away.",
+        "burmese": "အဝေးမှ ပေါက်ကွဲသံကြီးတစ်ခု ကြားလာသည်။"
+      },
+      {
+        "chinese": "消防员正在调查爆炸原因。",
+        "pinyin": "Xiāofángyuán zhèngzài diàochá bàozhà yuányīn.",
+        "english": "Firefighters are investigating the cause of the explosion.",
+        "burmese": "မီးသတ်သမားများသည် ပေါက်ကွဲမှုဖြစ်ရသည့် အကြောင်းရင်းကို စုံစမ်းနေကြသည်။"
+      },
+      {
+        "chinese": "高温可能导致电池爆炸。",
+        "pinyin": "Gāowēn kěnéng dǎozhì diànchí bàozhà.",
+        "english": "High temperatures may cause a battery to explode.",
+        "burmese": "အပူချိန်မြင့်မားခြင်းသည် ဘက်ထရီပေါက်ကွဲမှုကို ဖြစ်စေနိုင်သည်။"
+      }
+    ]
+  },
+  {
+    "word": "卑鄙",
+    "pinyin": "bēibǐ",
+    "english": "base; mean; despicable; unprincipled",
+    "burmese": "ယုတ်ညံ့သော; အောက်တန်းကျသော; မရိုးသားသော",
+    "level": 6,
+    "example": "用谎言伤害别人是一种卑鄙的行为。",
+    "examplePinyin": "Yòng huǎngyán shānghài biérén shì yì zhǒng bēibǐ de xíngwéi.",
+    "exampleEnglish": "Hurting others with lies is a despicable act.",
+    "exampleBurmese": "လိမ်လည်မှုဖြင့် အခြားသူများကို ထိခိုက်စေခြင်းသည် ယုတ်ညံ့သော အပြုအမူဖြစ်သည်။",
+    "examples": [
+      {
+        "chinese": "用谎言伤害别人是一种卑鄙的行为。",
+        "pinyin": "Yòng huǎngyán shānghài biérén shì yì zhǒng bēibǐ de xíngwéi.",
+        "english": "Hurting others with lies is a despicable act.",
+        "burmese": "လိမ်လည်မှုဖြင့် အခြားသူများကို ထိခိုက်စေခြင်းသည် ယုတ်ညံ့သော အပြုအမူဖြစ်သည်။"
+      },
+      {
+        "chinese": "他拒绝使用卑鄙的手段竞争。",
+        "pinyin": "Tā jùjué shǐyòng bēibǐ de shǒuduàn jìngzhēng.",
+        "english": "He refused to compete using despicable methods.",
+        "burmese": "သူသည် ယုတ်ညံ့သော နည်းလမ်းများဖြင့် ယှဉ်ပြိုင်ရန် ငြင်းဆိုခဲ့သည်။"
+      },
+      {
+        "chinese": "这种卑鄙的做法最终损害了大家的利益。",
+        "pinyin": "Zhè zhǒng bēibǐ de zuòfǎ zuìzhōng sǔnhài le dàjiā de lìyì.",
+        "english": "This despicable practice ultimately harmed everyone's interests.",
+        "burmese": "ဤယုတ်ညံ့သော လုပ်ရပ်သည် နောက်ဆုံးတွင် အားလုံး၏ အကျိုးစီးပွားကို ထိခိုက်စေခဲ့သည်။"
+      }
+    ]
+  },
+  {
+    "word": "悲哀",
+    "pinyin": "bēi'āi",
+    "english": "grieved; sorrowful; sad",
+    "burmese": "ဝမ်းနည်းကြေကွဲသော; စိတ်မကောင်းဖွယ်",
+    "level": 6,
+    "example": "听到这个不幸的消息，我感到很悲哀。",
+    "examplePinyin": "Tīngdào zhège bùxìng de xiāoxi, wǒ gǎndào hěn bēi'āi.",
+    "exampleEnglish": "I felt very sad when I heard the unfortunate news.",
+    "exampleBurmese": "ကံမကောင်းသော သတင်းကို ကြားရသောအခါ အလွန်ဝမ်းနည်းခဲ့သည်။",
+    "examples": [
+      {
+        "chinese": "听到这个不幸的消息，我感到很悲哀。",
+        "pinyin": "Tīngdào zhège bùxìng de xiāoxi, wǒ gǎndào hěn bēi'āi.",
+        "english": "I felt very sad when I heard the unfortunate news.",
+        "burmese": "ကံမကောင်းသော သတင်းကို ကြားရသောအခါ အလွန်ဝမ်းနည်းခဲ့သည်။"
+      },
+      {
+        "chinese": "他用平静的语气讲述那段悲哀的经历。",
+        "pinyin": "Tā yòng píngjìng de yǔqì jiǎngshù nà duàn bēi'āi de jīnglì.",
+        "english": "He described that sad experience in a calm tone.",
+        "burmese": "သူသည် ထိုဝမ်းနည်းဖွယ် အတွေ့အကြုံကို တည်ငြိမ်သော လေသံဖြင့် ပြောပြခဲ့သည်။"
+      },
+      {
+        "chinese": "看到老人独自生活的情景，大家都觉得悲哀。",
+        "pinyin": "Kàndào lǎorén dúzì shēnghuó de qíngjǐng, dàjiā dōu juéde bēi'āi.",
+        "english": "Everyone felt sad seeing the elderly person living alone.",
+        "burmese": "သက်ကြီးရွယ်အိုတစ်ဦး တစ်ယောက်တည်း နေထိုင်နေသည်ကို မြင်ရ၍ အားလုံး ဝမ်းနည်းကြသည်။"
+      }
+    ]
+  },
+  {
+    "word": "悲惨",
+    "pinyin": "bēicǎn",
+    "english": "miserable; tragic",
+    "burmese": "သနားစရာကောင်းသော; ကြေကွဲဖွယ်",
+    "level": 6,
+    "example": "战争给许多家庭带来了悲惨的命运。",
+    "examplePinyin": "Zhànzhēng gěi xǔduō jiātíng dàilái le bēicǎn de mìngyùn.",
+    "exampleEnglish": "War brought a tragic fate to many families.",
+    "exampleBurmese": "စစ်ပွဲသည် မိသားစုများစွာအတွက် ကြေကွဲဖွယ် ကံကြမ္မာကို ယူဆောင်လာခဲ့သည်။",
+    "examples": [
+      {
+        "chinese": "战争给许多家庭带来了悲惨的命运。",
+        "pinyin": "Zhànzhēng gěi xǔduō jiātíng dàilái le bēicǎn de mìngyùn.",
+        "english": "War brought a tragic fate to many families.",
+        "burmese": "စစ်ပွဲသည် မိသားစုများစွာအတွက် ကြေကွဲဖွယ် ကံကြမ္မာကို ယူဆောင်လာခဲ့သည်။"
+      },
+      {
+        "chinese": "这部电影讲述了一个悲惨的故事。",
+        "pinyin": "Zhè bù diànyǐng jiǎngshù le yí ge bēicǎn de gùshi.",
+        "english": "This film tells a tragic story.",
+        "burmese": "ဤရုပ်ရှင်သည် ကြေကွဲဖွယ် ဇာတ်လမ်းတစ်ပုဒ်ကို ပြောပြထားသည်။"
+      },
+      {
+        "chinese": "我们不应该忘记那段悲惨的历史。",
+        "pinyin": "Wǒmen bù yīnggāi wàngjì nà duàn bēicǎn de lìshǐ.",
+        "english": "We should not forget that tragic history.",
+        "burmese": "ထိုကြေကွဲဖွယ် သမိုင်းကာလကို မမေ့သင့်ပါ။"
+      }
+    ]
+  },
+  {
+    "word": "北极",
+    "pinyin": "běijí",
+    "english": "the North Pole; the Arctic",
+    "burmese": "မြောက်ဝင်ရိုးစွန်း; အာတိတ်ဒေသ",
+    "level": 6,
+    "example": "北极的冬天非常寒冷。",
+    "examplePinyin": "Běijí de dōngtiān fēicháng hánlěng.",
+    "exampleEnglish": "Winter at the North Pole is extremely cold.",
+    "exampleBurmese": "မြောက်ဝင်ရိုးစွန်း၏ ဆောင်းရာသီသည် အလွန်အေးသည်။",
+    "examples": [
+      {
+        "chinese": "北极的冬天非常寒冷。",
+        "pinyin": "Běijí de dōngtiān fēicháng hánlěng.",
+        "english": "Winter at the North Pole is extremely cold.",
+        "burmese": "မြောက်ဝင်ရိုးစွန်း၏ ဆောင်းရာသီသည် အလွန်အေးသည်။"
+      },
+      {
+        "chinese": "科学家在北极进行气候研究。",
+        "pinyin": "Kēxuéjiā zài Běijí jìnxíng qìhòu yánjiū.",
+        "english": "Scientists conduct climate research in the Arctic.",
+        "burmese": "သိပ္ပံပညာရှင်များသည် အာတိတ်ဒေသတွင် ရာသီဥတုဆိုင်ရာ သုတေသနပြုလုပ်ကြသည်။"
+      },
+      {
+        "chinese": "北极熊生活在北极地区。",
+        "pinyin": "Běijíxióng shēnghuó zài Běijí dìqū.",
+        "english": "Polar bears live in the Arctic region.",
+        "burmese": "ဝင်ရိုးစွန်းဝက်ဝံများသည် အာတိတ်ဒေသတွင် နေထိုင်ကြသည်။"
+      }
+    ]
+  },
+  {
+    "word": "贝壳",
+    "pinyin": "bèiké",
+    "english": "shell; conch; cowry",
+    "burmese": "ခရုခွံ; ပင်လယ်ခွံ",
+    "level": 6,
+    "example": "孩子们在海边捡贝壳。",
+    "examplePinyin": "Háizimen zài hǎibiān jiǎn bèiké.",
+    "exampleEnglish": "The children collect shells by the sea.",
+    "exampleBurmese": "ကလေးများသည် ပင်လယ်ကမ်းခြေတွင် ခရုခွံများ ကောက်ယူကြသည်။",
+    "examples": [
+      {
+        "chinese": "孩子们在海边捡贝壳。",
+        "pinyin": "Háizimen zài hǎibiān jiǎn bèiké.",
+        "english": "The children collect shells by the sea.",
+        "burmese": "ကလေးများသည် ပင်လယ်ကမ်းခြေတွင် ခရုခွံများ ကောက်ယူကြသည်။"
+      },
+      {
+        "chinese": "这个贝壳的颜色很特别。",
+        "pinyin": "Zhège bèiké de yánsè hěn tèbié.",
+        "english": "The color of this shell is very special.",
+        "burmese": "ဤပင်လယ်ခွံ၏ အရောင်သည် ထူးခြားသည်။"
+      },
+      {
+        "chinese": "她把贝壳做成了一条项链。",
+        "pinyin": "Tā bǎ bèiké zuòchéng le yì tiáo xiàngliàn.",
+        "english": "She made a necklace out of shells.",
+        "burmese": "သူမသည် ပင်လယ်ခွံများဖြင့် လည်ဆွဲတစ်条 ပြုလုပ်ခဲ့သည်။"
+      }
+    ]
+  },
+  {
+    "word": "备份",
+    "pinyin": "bèifèn",
+    "english": "back up; a backup",
+    "burmese": "အရန်မိတ္တူ; အရန်သိမ်းဆည်းသည်",
+    "level": 6,
+    "example": "记得定期备份电脑里的文件。",
+    "examplePinyin": "Jìde dìngqī bèifèn diànnǎo lǐ de wénjiàn.",
+    "exampleEnglish": "Remember to back up the files on your computer regularly.",
+    "exampleBurmese": "ကွန်ပျူတာထဲရှိ ဖိုင်များကို ပုံမှန် အရန်သိမ်းရန် မမေ့ပါနှင့်။",
+    "examples": [
+      {
+        "chinese": "记得定期备份电脑里的文件。",
+        "pinyin": "Jìde dìngqī bèifèn diànnǎo lǐ de wénjiàn.",
+        "english": "Remember to back up the files on your computer regularly.",
+        "burmese": "ကွန်ပျူတာထဲရှိ ဖိုင်များကို ပုံမှန် အရန်သိမ်းရန် မမေ့ပါနှင့်။"
+      },
+      {
+        "chinese": "我把照片备份到云端了。",
+        "pinyin": "Wǒ bǎ zhàopiàn bèifèn dào yúnduān le.",
+        "english": "I backed up the photos to the cloud.",
+        "burmese": "ဓာတ်ပုံများကို cloud ထဲသို့ အရန်သိမ်းထားသည်။"
+      },
+      {
+        "chinese": "没有备份的话，数据丢失后很难恢复。",
+        "pinyin": "Méiyǒu bèifèn de huà, shùjù diūshī hòu hěn nán huīfù.",
+        "english": "Without a backup, lost data is difficult to recover.",
+        "burmese": "အရန်မိတ္တူမရှိပါက ဒေတာပျောက်ဆုံးသွားပြီးနောက် ပြန်လည်ရယူရန် ခက်ခဲသည်။"
+      }
+    ]
+  },
+  {
+    "word": "备忘录",
+    "pinyin": "bèiwànglù",
+    "english": "memorandum; aide-memoire; memo",
+    "burmese": "မှတ်တမ်းတို; သတိပေးမှတ်စု",
+    "level": 6,
+    "example": "我把会议内容写进备忘录。",
+    "examplePinyin": "Wǒ bǎ huìyì nèiróng xiě jìn bèiwànglù.",
+    "exampleEnglish": "I wrote the meeting details in a memo.",
+    "exampleBurmese": "အစည်းအဝေးအကြောင်းအရာများကို မှတ်တမ်းတိုထဲတွင် ရေးမှတ်ခဲ့သည်။",
+    "examples": [
+      {
+        "chinese": "我把会议内容写进备忘录。",
+        "pinyin": "Wǒ bǎ huìyì nèiróng xiě jìn bèiwànglù.",
+        "english": "I wrote the meeting details in a memo.",
+        "burmese": "အစည်းအဝေးအကြောင်းအရာများကို မှတ်တမ်းတိုထဲတွင် ရေးမှတ်ခဲ့သည်။"
+      },
+      {
+        "chinese": "请查看桌上的备忘录。",
+        "pinyin": "Qǐng chákàn zhuō shàng de bèiwànglù.",
+        "english": "Please check the memo on the desk.",
+        "burmese": "စားပွဲပေါ်ရှိ မှတ်စုကို ကြည့်ပါ။"
+      },
+      {
+        "chinese": "他用手机备忘录记录每天的计划。",
+        "pinyin": "Tā yòng shǒujī bèiwànglù jìlù měitiān de jìhuà.",
+        "english": "He records his daily plans in his phone's notes app.",
+        "burmese": "သူသည် ဖုန်းမှတ်စုအက်ပ်တွင် နေ့စဉ်အစီအစဉ်များကို မှတ်တမ်းတင်သည်။"
+      }
+    ]
+  },
+  {
+    "word": "背叛",
+    "pinyin": "bèipàn",
+    "english": "betray; forsake",
+    "burmese": "သစ္စာဖောက်သည်; သစ္စာဖျက်သည်",
+    "level": 6,
+    "example": "他不能接受朋友的背叛。",
+    "examplePinyin": "Tā bù néng jiēshòu péngyou de bèipàn.",
+    "exampleEnglish": "He cannot accept his friend's betrayal.",
+    "exampleBurmese": "သူသည် မိတ်ဆွေ၏ သစ္စာဖောက်မှုကို လက်မခံနိုင်ပါ။",
+    "examples": [
+      {
+        "chinese": "他不能接受朋友的背叛。",
+        "pinyin": "Tā bù néng jiēshòu péngyou de bèipàn.",
+        "english": "He cannot accept his friend's betrayal.",
+        "burmese": "သူသည် မိတ်ဆွေ၏ သစ္စာဖောက်မှုကို လက်မခံနိုင်ပါ။"
+      },
+      {
+        "chinese": "无论发生什么，都不要背叛自己的原则。",
+        "pinyin": "Wúlùn fāshēng shénme, dōu búyào bèipàn zìjǐ de yuánzé.",
+        "english": "Whatever happens, don't betray your principles.",
+        "burmese": "ဘာပဲဖြစ်ဖြစ် ကိုယ့်မူဝါဒများကို သစ္စာမဖောက်ပါနှင့်။"
+      },
+      {
+        "chinese": "她觉得自己被最信任的人背叛了。",
+        "pinyin": "Tā juéde zìjǐ bèi zuì xìnrèn de rén bèipàn le.",
+        "english": "She felt betrayed by the person she trusted most.",
+        "burmese": "သူမသည် အယုံကြည်ရဆုံးသူ၏ သစ္စာဖောက်ခြင်းကို ခံခဲ့ရသည်ဟု ခံစားရသည်။"
+      }
+    ]
+  },
+  {
+    "word": "背诵",
+    "pinyin": "bèisòng",
+    "english": "recite; learn by heart",
+    "burmese": "အလွတ်ကျက်ရွတ်ဆိုသည်",
+    "level": 6,
+    "example": "老师要求我们背诵这首诗。",
+    "examplePinyin": "Lǎoshī yāoqiú wǒmen bèisòng zhè shǒu shī.",
+    "exampleEnglish": "The teacher asked us to recite this poem.",
+    "exampleBurmese": "ဆရာသည် ဤကဗျာကို အလွတ်ကျက်ရွတ်ဆိုရန် ကျွန်ုပ်တို့အား တောင်းဆိုခဲ့သည်။",
+    "examples": [
+      {
+        "chinese": "老师要求我们背诵这首诗。",
+        "pinyin": "Lǎoshī yāoqiú wǒmen bèisòng zhè shǒu shī.",
+        "english": "The teacher asked us to recite this poem.",
+        "burmese": "ဆရာသည် ဤကဗျာကို အလွတ်ကျက်ရွတ်ဆိုရန် ကျွန်ုပ်တို့အား တောင်းဆိုခဲ့သည်။"
+      },
+      {
+        "chinese": "每天背诵十个新单词有助于记忆。",
+        "pinyin": "Měitiān bèisòng shí ge xīn dāncí yǒuzhù yú jìyì.",
+        "english": "Memorizing ten new words every day helps memory.",
+        "burmese": "နေ့စဉ် စကားလုံးအသစ် ဆယ်လုံး အလွတ်ကျက်ခြင်းသည် မှတ်ဉာဏ်အတွက် အထောက်အကူပြုသည်။"
+      },
+      {
+        "chinese": "他已经能够流利地背诵课文。",
+        "pinyin": "Tā yǐjīng nénggòu liúlì de bèisòng kèwén.",
+        "english": "He can now recite the text fluently.",
+        "burmese": "သူသည် သင်ခန်းစာစာသားကို ချောမွေ့စွာ အလွတ်ရွတ်ဆိုနိုင်ပြီဖြစ်သည်။"
+      }
+    ]
+  },
+  {
+    "word": "被动",
+    "pinyin": "bèidòng",
+    "english": "passive",
+    "burmese": "တုံ့ပြန်မှုမရှိသော; အခြေအနေကို လိုက်နာရသော",
+    "level": 6,
+    "example": "遇到问题时，我们不能总是被动等待。",
+    "examplePinyin": "Yùdào wèntí shí, wǒmen bù néng zǒngshì bèidòng děngdài.",
+    "exampleEnglish": "When problems arise, we cannot always wait passively.",
+    "exampleBurmese": "ပြဿနာကြုံသောအခါ အမြဲတမ်း လက်ပိုက်စောင့်နေ၍ မရပါ။",
+    "examples": [
+      {
+        "chinese": "遇到问题时，我们不能总是被动等待。",
+        "pinyin": "Yùdào wèntí shí, wǒmen bù néng zǒngshì bèidòng děngdài.",
+        "english": "When problems arise, we cannot always wait passively.",
+        "burmese": "ပြဿနာကြုံသောအခါ အမြဲတမ်း လက်ပိုက်စောင့်နေ၍ မရပါ။"
+      },
+      {
+        "chinese": "他在讨论中采取了比较被动的态度。",
+        "pinyin": "Tā zài tǎolùn zhōng cǎiqǔ le bǐjiào bèidòng de tàidu.",
+        "english": "He took a relatively passive attitude in the discussion.",
+        "burmese": "ဆွေးနွေးမှုတွင် သူသည် အတော်လေး တုံ့ပြန်မှုမရှိသော သဘောထားကို ယူခဲ့သည်။"
+      },
+      {
+        "chinese": "学习时太被动，进步就会很慢。",
+        "pinyin": "Xuéxí shí tài bèidòng, jìnbù jiù huì hěn màn.",
+        "english": "If you are too passive when studying, progress will be slow.",
+        "burmese": "လေ့လာရာတွင် အလွန်တုံ့ပြန်မှုမရှိပါက တိုးတက်မှုနှေးကွေးမည်။"
+      }
+    ]
+  },
+  {
+    "word": "被告",
+    "pinyin": "bèigào",
+    "english": "defendant",
+    "burmese": "တရားခံ; တရားစွဲခံရသူ",
+    "level": 6,
+    "example": "被告在法庭上陈述了自己的意见。",
+    "examplePinyin": "Bèigào zài fǎtíng shàng chénshù le zìjǐ de yìjiàn.",
+    "exampleEnglish": "The defendant stated their position in court.",
+    "exampleBurmese": "တရားခံသည် တရားရုံးတွင် မိမိ၏ အမြင်ကို တင်ပြခဲ့သည်။",
+    "examples": [
+      {
+        "chinese": "被告在法庭上陈述了自己的意见。",
+        "pinyin": "Bèigào zài fǎtíng shàng chénshù le zìjǐ de yìjiàn.",
+        "english": "The defendant stated their position in court.",
+        "burmese": "တရားခံသည် တရားရုံးတွင် မိမိ၏ အမြင်ကို တင်ပြခဲ့သည်။"
+      },
+      {
+        "chinese": "法官要求被告回答问题。",
+        "pinyin": "Fǎguān yāoqiú bèigào huídá wèntí.",
+        "english": "The judge asked the defendant to answer the questions.",
+        "burmese": "တရားသူကြီးသည် တရားခံအား မေးခွန်းများ ဖြေရန် တောင်းဆိုခဲ့သည်။"
+      },
+      {
+        "chinese": "被告有权请律师为自己辩护。",
+        "pinyin": "Bèigào yǒuquán qǐng lǜshī wèi zìjǐ biànhù.",
+        "english": "The defendant has the right to hire a lawyer for their defense.",
+        "burmese": "တရားခံတွင် မိမိကိုယ်စား ခုခံချေပရန် ရှေ့နေငှားခွင့်ရှိသည်။"
+      }
+    ]
+  },
+  {
+    "word": "奔波",
+    "pinyin": "bēnbō",
+    "english": "rush about; be busy running around",
+    "burmese": "အလုပ်ကိစ္စများဖြင့် ဟိုဟိုဒီဒီ သွားလာပင်ပန်းသည်",
+    "level": 6,
+    "example": "为了孩子上学，父母四处奔波。",
+    "examplePinyin": "Wèile háizi shàngxué, fùmǔ sìchù bēnbō.",
+    "exampleEnglish": "The parents run around everywhere for their child's schooling.",
+    "exampleBurmese": "ကလေးကျောင်းတက်နိုင်ရန် မိဘများသည် နေရာအနှံ့ သွားလာကြိုးစားကြသည်။",
+    "examples": [
+      {
+        "chinese": "为了孩子上学，父母四处奔波。",
+        "pinyin": "Wèile háizi shàngxué, fùmǔ sìchù bēnbō.",
+        "english": "The parents run around everywhere for their child's schooling.",
+        "burmese": "ကလေးကျောင်းတက်နိုင်ရန် မိဘများသည် နေရာအနှံ့ သွားလာကြိုးစားကြသည်။"
+      },
+      {
+        "chinese": "他为了工作每天奔波于几个城市之间。",
+        "pinyin": "Tā wèile gōngzuò měitiān bēnbō yú jǐ ge chéngshì zhījiān.",
+        "english": "He travels between several cities every day for work.",
+        "burmese": "အလုပ်ကြောင့် သူသည် နေ့တိုင်း မြို့အချို့အကြား သွားလာနေရသည်။"
+      },
+      {
+        "chinese": "经过多年的奔波，她终于实现了梦想。",
+        "pinyin": "Jīngguò duō nián de bēnbō, tā zhōngyú shíxiàn le mèngxiǎng.",
+        "english": "After years of hard traveling and effort, she finally achieved her dream.",
+        "burmese": "နှစ်ပေါင်းများစွာ ပင်ပန်းစွာ သွားလာကြိုးစားပြီးနောက် သူမသည် အိပ်မက်ကို အကောင်အထည်ဖော်နိုင်ခဲ့သည်။"
+      }
+    ]
+  },
+  {
+    "word": "奔驰",
+    "pinyin": "bēnchí",
+    "english": "gallop; speed; Mercedes-Benz",
+    "burmese": "အရှိန်ဖြင့် ပြေးလွှားသည်; မာစီဒီးစ်-ဘင်ဇ်",
+    "level": 6,
+    "example": "骏马在草原上奔驰。",
+    "examplePinyin": "Jùnmǎ zài cǎoyuán shàng bēnchí.",
+    "exampleEnglish": "Fine horses gallop across the grassland.",
+    "exampleBurmese": "မြင်းကောင်းများသည် မြက်ခင်းပြင်ပေါ်တွင် အရှိန်ဖြင့် ပြေးလွှားကြသည်။",
+    "examples": [
+      {
+        "chinese": "骏马在草原上奔驰。",
+        "pinyin": "Jùnmǎ zài cǎoyuán shàng bēnchí.",
+        "english": "Fine horses gallop across the grassland.",
+        "burmese": "မြင်းကောင်းများသည် မြက်ခင်းပြင်ပေါ်တွင် အရှိန်ဖြင့် ပြေးလွှားကြသည်။"
+      },
+      {
+        "chinese": "汽车在高速公路上飞快奔驰。",
+        "pinyin": "Qìchē zài gāosù gōnglù shàng fēikuài bēnchí.",
+        "english": "Cars speed along the highway.",
+        "burmese": "ကားများသည် အမြန်လမ်းပေါ်တွင် အရှိန်ပြင်းစွာ မောင်းနှင်နေကြသည်။"
+      },
+      {
+        "chinese": "他买了一辆奔驰汽车。",
+        "pinyin": "Tā mǎi le yí liàng Bēnchí qìchē.",
+        "english": "He bought a Mercedes-Benz car.",
+        "burmese": "သူသည် မာစီဒီးစ်-ဘင်ဇ်ကားတစ်စီး ဝယ်ခဲ့သည်။"
+      }
+    ]
+  },
+  {
+    "word": "本能",
+    "pinyin": "běnnéng",
+    "english": "instinct",
+    "burmese": "ပင်ကိုယ်ဗီဇ; သဘာဝအလျောက် တုံ့ပြန်မှု",
+    "level": 6,
+    "example": "听到巨响时，她本能地捂住了耳朵。",
+    "examplePinyin": "Tīngdào jùxiǎng shí, tā běnnéng de wǔzhù le ěrduo.",
+    "exampleEnglish": "When she heard the loud noise, she instinctively covered her ears.",
+    "exampleBurmese": "အသံကျယ်ကြီးကြားသောအခါ သူမသည် ပင်ကိုယ်ဗီဇအရ နားကို ပိတ်လိုက်သည်။",
+    "examples": [
+      {
+        "chinese": "听到巨响时，她本能地捂住了耳朵。",
+        "pinyin": "Tīngdào jùxiǎng shí, tā běnnéng de wǔzhù le ěrduo.",
+        "english": "When she heard the loud noise, she instinctively covered her ears.",
+        "burmese": "အသံကျယ်ကြီးကြားသောအခါ သူမသည် ပင်ကိုယ်ဗီဇအရ နားကို ပိတ်လိုက်သည်။"
+      },
+      {
+        "chinese": "保护孩子是父母的本能。",
+        "pinyin": "Bǎohù háizi shì fùmǔ de běnnéng.",
+        "english": "Protecting children is a parental instinct.",
+        "burmese": "ကလေးများကို ကာကွယ်ခြင်းသည် မိဘတို့၏ ပင်ကိုယ်ဗီဇဖြစ်သည်။"
+      },
+      {
+        "chinese": "动物依靠本能寻找食物。",
+        "pinyin": "Dòngwù yīkào běnnéng xúnzhǎo shíwù.",
+        "english": "Animals rely on instinct to find food.",
+        "burmese": "တိရစ္ဆာန်များသည် အစာရှာရန် ပင်ကိုယ်ဗီဇကို အားကိုးကြသည်။"
+      }
+    ]
+  },
+  {
+    "word": "本钱",
+    "pinyin": "běnqián",
+    "english": "capital; financial principal",
+    "burmese": "မတည်ရင်းနှီးငွေ; အရင်းအနှီး",
+    "level": 6,
+    "example": "开店需要一定的本钱。",
+    "examplePinyin": "Kāidiàn xūyào yídìng de běnqián.",
+    "exampleEnglish": "Opening a shop requires some capital.",
+    "exampleBurmese": "ဆိုင်ဖွင့်ရန် အရင်းအနှီးတစ်စုံတစ်ရာ လိုအပ်သည်။",
+    "examples": [
+      {
+        "chinese": "开店需要一定的本钱。",
+        "pinyin": "Kāidiàn xūyào yídìng de běnqián.",
+        "english": "Opening a shop requires some capital.",
+        "burmese": "ဆိုင်ဖွင့်ရန် အရင်းအနှီးတစ်စုံတစ်ရာ လိုအပ်သည်။"
+      },
+      {
+        "chinese": "他把全部本钱都投入了生意。",
+        "pinyin": "Tā bǎ quánbù běnqián dōu tóurù le shēngyi.",
+        "english": "He invested all his capital in the business.",
+        "burmese": "သူသည် အရင်းအနှီးအားလုံးကို စီးပွားရေးလုပ်ငန်းထဲ ထည့်ဝင်ခဲ့သည်။"
+      },
+      {
+        "chinese": "做生意不能只靠本钱，还要有经验。",
+        "pinyin": "Zuò shēngyi bù néng zhǐ kào běnqián, hái yào yǒu jīngyàn.",
+        "english": "Running a business requires more than capital; experience is also needed.",
+        "burmese": "စီးပွားရေးလုပ်ရာတွင် အရင်းအနှီးတစ်ခုတည်းကိုသာ အားကိုး၍မရဘဲ အတွေ့အကြုံလည်း လိုအပ်သည်။"
+      }
+    ]
+  },
+  {
+    "word": "本人",
+    "pinyin": "běnrén",
+    "english": "I; me; myself; oneself; in person",
+    "burmese": "ကိုယ်တိုင်; မိမိကိုယ်တိုင်",
+    "level": 6,
+    "example": "这份申请必须由本人签名。",
+    "examplePinyin": "Zhè fèn shēnqǐng bìxū yóu běnrén qiānmíng.",
+    "exampleEnglish": "This application must be signed by the applicant personally.",
+    "exampleBurmese": "ဤလျှောက်လွှာကို ကာယကံရှင်ကိုယ်တိုင် လက်မှတ်ရေးထိုးရမည်။",
+    "examples": [
+      {
+        "chinese": "这份申请必须由本人签名。",
+        "pinyin": "Zhè fèn shēnqǐng bìxū yóu běnrén qiānmíng.",
+        "english": "This application must be signed by the applicant personally.",
+        "burmese": "ဤလျှောက်လွှာကို ကာယကံရှင်ကိုယ်တိုင် လက်မှတ်ရေးထိုးရမည်။"
+      },
+      {
+        "chinese": "本人今天不在办公室。",
+        "pinyin": "Běnrén jīntiān bú zài bàngōngshì.",
+        "english": "I am not in the office today.",
+        "burmese": "ကျွန်ုပ်သည် ယနေ့ ရုံးတွင် မရှိပါ။"
+      },
+      {
+        "chinese": "请本人携带身份证办理手续。",
+        "pinyin": "Qǐng běnrén xiédài shēnfènzhèng bànlǐ shǒuxù.",
+        "english": "Please bring your identity card in person to complete the procedures.",
+        "burmese": "လုပ်ငန်းစဉ်များ ဆောင်ရွက်ရန် ကာယကံရှင်ကိုယ်တိုင် မှတ်ပုံတင်ယူဆောင်လာပါ။"
+      }
+    ]
+  },
+  {
+    "word": "本身",
+    "pinyin": "běnshēn",
+    "english": "itself; in itself; per se",
+    "burmese": "ကိုယ်တိုင်; မူလသဘောအရ",
+    "level": 6,
+    "example": "问题本身并不复杂。",
+    "examplePinyin": "Wèntí běnshēn bìng bù fùzá.",
+    "exampleEnglish": "The problem itself is not complicated.",
+    "exampleBurmese": "ပြဿနာကိုယ်တိုင်က မရှုပ်ထွေးပါ။",
+    "examples": [
+      {
+        "chinese": "问题本身并不复杂。",
+        "pinyin": "Wèntí běnshēn bìng bù fùzá.",
+        "english": "The problem itself is not complicated.",
+        "burmese": "ပြဿနာကိုယ်တိုင်က မရှုပ်ထွေးပါ။"
+      },
+      {
+        "chinese": "这项工作本身很有意义。",
+        "pinyin": "Zhè xiàng gōngzuò běnshēn hěn yǒu yìyì.",
+        "english": "The work itself is very meaningful.",
+        "burmese": "ဤအလုပ်ကိုယ်တိုင်သည် အလွန်အဓိပ္ပာယ်ရှိသည်။"
+      },
+      {
+        "chinese": "语言本身就是一种文化。",
+        "pinyin": "Yǔyán běnshēn jiù shì yì zhǒng wénhuà.",
+        "english": "Language itself is a form of culture.",
+        "burmese": "ဘာသာစကားကိုယ်တိုင်သည် ယဉ်ကျေးမှုပုံစံတစ်မျိုးဖြစ်သည်။"
+      }
+    ]
+  },
+  {
+    "word": "本事",
+    "pinyin": "běnshi",
+    "english": "ability; skill; capability",
+    "burmese": "စွမ်းရည်; ကျွမ်းကျင်မှု",
+    "level": 6,
+    "example": "他很有本事，什么困难都能解决。",
+    "examplePinyin": "Tā hěn yǒu běnshi, shénme kùnnan dōu néng jiějué.",
+    "exampleEnglish": "He is very capable and can solve any difficulty.",
+    "exampleBurmese": "သူသည် စွမ်းရည်အလွန်ရှိပြီး အခက်အခဲမည်သည့်အရာကိုမဆို ဖြေရှင်းနိုင်သည်။",
+    "examples": [
+      {
+        "chinese": "他很有本事，什么困难都能解决。",
+        "pinyin": "Tā hěn yǒu běnshi, shénme kùnnan dōu néng jiějué.",
+        "english": "He is very capable and can solve any difficulty.",
+        "burmese": "သူသည် စွမ်းရည်အလွန်ရှိပြီး အခက်အခဲမည်သည့်အရာကိုမဆို ဖြေရှင်းနိုင်သည်။"
+      },
+      {
+        "chinese": "真正的本事要靠长期练习。",
+        "pinyin": "Zhēnzhèng de běnshi yào kào chángqī liànxí.",
+        "english": "Real skill comes from long-term practice.",
+        "burmese": "စစ်မှန်သော ကျွမ်းကျင်မှုသည် ရေရှည်လေ့ကျင့်မှုမှ ရရှိသည်။"
+      },
+      {
+        "chinese": "别光说大话，要拿出本事来。",
+        "pinyin": "Bié guāng shuō dàhuà, yào ná chū běnshi lái.",
+        "english": "Don't just make big claims; show what you can do.",
+        "burmese": "စကားကြီးစကားကျယ်သာ မပြောဘဲ ကိုယ့်စွမ်းရည်ကို ပြသပါ။"
+      }
+    ]
+  },
+  {
+    "word": "笨拙",
+    "pinyin": "bènzhuō",
+    "english": "clumsy; awkward",
+    "burmese": "လက်မသွက်သော; မကျွမ်းကျင်သော",
+    "level": 6,
+    "example": "他第一次做饭，动作有些笨拙。",
+    "examplePinyin": "Tā dì yī cì zuòfàn, dòngzuò yǒuxiē bènzhuō.",
+    "exampleEnglish": "It was his first time cooking, and his movements were a little clumsy.",
+    "exampleBurmese": "သူသည် ပထမဆုံးအကြိမ် ဟင်းချက်ရာတွင် လှုပ်ရှားပုံ အနည်းငယ် မကျွမ်းကျင်ခဲ့ပါ။",
+    "examples": [
+      {
+        "chinese": "他第一次做饭，动作有些笨拙。",
+        "pinyin": "Tā dì yī cì zuòfàn, dòngzuò yǒuxiē bènzhuō.",
+        "english": "It was his first time cooking, and his movements were a little clumsy.",
+        "burmese": "သူသည် ပထမဆုံးအကြိမ် ဟင်းချက်ရာတွင် လှုပ်ရှားပုံ အနည်းငယ် မကျွမ်းကျင်ခဲ့ပါ။"
+      },
+      {
+        "chinese": "她用笨拙的方式表达了关心。",
+        "pinyin": "Tā yòng bènzhuō de fāngshì biǎodá le guānxīn.",
+        "english": "She expressed her concern in an awkward way.",
+        "burmese": "သူမသည် ဂရုစိုက်မှုကို အနည်းငယ် မကျွမ်းကျင်သော ပုံစံဖြင့် ဖော်ပြခဲ့သည်။"
+      },
+      {
+        "chinese": "虽然动作笨拙，他还是坚持练习。",
+        "pinyin": "Suīrán dòngzuò bènzhuō, tā háishi jiānchí liànxí.",
+        "english": "Although his movements were clumsy, he kept practicing.",
+        "burmese": "လှုပ်ရှားမှုများ မကျွမ်းကျင်သော်လည်း သူသည် ဆက်လက်လေ့ကျင့်ခဲ့သည်။"
+      }
+    ]
+  },
+  {
+    "word": "崩溃",
+    "pinyin": "bēngkuì",
+    "english": "collapse; crumble; fall apart",
+    "burmese": "ပြိုလဲပျက်စီးသည်; စိတ်ပိုင်းဆိုင်ရာ ပြိုလဲသည်",
+    "level": 6,
+    "example": "连续工作几天后，他的身体快要崩溃了。",
+    "examplePinyin": "Liánxù gōngzuò jǐ tiān hòu, tā de shēntǐ kuàiyào bēngkuì le.",
+    "exampleEnglish": "After working for several days straight, his body was close to breaking down.",
+    "exampleBurmese": "ရက်အတော်ကြာ ဆက်တိုက်အလုပ်လုပ်ပြီးနောက် သူ၏ခန္ဓာကိုယ်သည် ပြိုလဲလုနီးပါး ဖြစ်လာသည်။",
+    "examples": [
+      {
+        "chinese": "连续工作几天后，他的身体快要崩溃了。",
+        "pinyin": "Liánxù gōngzuò jǐ tiān hòu, tā de shēntǐ kuàiyào bēngkuì le.",
+        "english": "After working for several days straight, his body was close to breaking down.",
+        "burmese": "ရက်အတော်ကြာ ဆက်တိုက်အလုပ်လုပ်ပြီးနောက် သူ၏ခန္ဓာကိုယ်သည် ပြိုလဲလုနီးပါး ဖြစ်လာသည်။"
+      },
+      {
+        "chinese": "如果系统崩溃，数据可能会丢失。",
+        "pinyin": "Rúguǒ xìtǒng bēngkuì, shùjù kěnéng huì diūshī.",
+        "english": "If the system crashes, data may be lost.",
+        "burmese": "စနစ်ပျက်သွားပါက ဒေတာများ ပျောက်ဆုံးနိုင်သည်။"
+      },
+      {
+        "chinese": "听到这个消息，她的情绪几乎崩溃。",
+        "pinyin": "Tīngdào zhège xiāoxi, tā de qíngxù jīhū bēngkuì.",
+        "english": "After hearing the news, she was almost emotionally devastated.",
+        "burmese": "ဤသတင်းကို ကြားပြီးနောက် သူမ၏ စိတ်ခံစားချက်သည် ပြိုလဲလုနီးပါး ဖြစ်ခဲ့သည်။"
+      }
+    ]
+  },
+  {
+    "word": "甭",
+    "pinyin": "béng",
+    "english": "need not; don't have to",
+    "burmese": "မလိုပါ; လုပ်ရန်မလို",
+    "level": 6,
+    "example": "甭担心，我已经安排好了。",
+    "examplePinyin": "Béng dānxīn, wǒ yǐjīng ānpái hǎo le.",
+    "exampleEnglish": "Don't worry; I've already arranged everything.",
+    "exampleBurmese": "စိတ်မပူပါနဲ့၊ အားလုံး စီစဉ်ပြီးပါပြီ။",
+    "examples": [
+      {
+        "chinese": "甭担心，我已经安排好了。",
+        "pinyin": "Béng dānxīn, wǒ yǐjīng ānpái hǎo le.",
+        "english": "Don't worry; I've already arranged everything.",
+        "burmese": "စိတ်မပူပါနဲ့၊ အားလုံး စီစဉ်ပြီးပါပြီ။"
+      },
+      {
+        "chinese": "这件事甭提了，我们已经解决了。",
+        "pinyin": "Zhè jiàn shì béng tí le, wǒmen yǐjīng jiějué le.",
+        "english": "No need to mention it; we've already solved it.",
+        "burmese": "ဒီကိစ္စကို ထပ်မပြောပါနဲ့၊ ကျွန်ုပ်တို့ ဖြေရှင်းပြီးပါပြီ။"
+      },
+      {
+        "chinese": "你甭着急，慢慢来就行。",
+        "pinyin": "Nǐ béng zháojí, mànmàn lái jiù xíng.",
+        "english": "You don't need to hurry; just take your time.",
+        "burmese": "အလျင်မလိုပါနဲ့၊ ဖြည်းဖြည်းလုပ်ရုံပါပဲ။"
+      }
+    ]
+  },
+  {
+    "word": "迸发",
+    "pinyin": "bèngfā",
+    "english": "burst forth; burst out",
+    "burmese": "ရုတ်တရက် ပေါက်ထွက်လာသည်; ပြင်းထန်စွာ ထွက်ပေါ်လာသည်",
+    "level": 6,
+    "example": "听到获奖的消息，她迸发出喜悦的笑声。",
+    "examplePinyin": "Tīngdào huòjiǎng de xiāoxi, tā bèngfā chū xǐyuè de xiàoshēng.",
+    "exampleEnglish": "Hearing that she had won an award, she burst into joyful laughter.",
+    "exampleBurmese": "ဆုရကြောင်း သတင်းကြားသောအခါ သူမသည် ဝမ်းသာရယ်မောသံများ ရုတ်တရက် ထွက်ပေါ်လာခဲ့သည်။",
+    "examples": [
+      {
+        "chinese": "听到获奖的消息，她迸发出喜悦的笑声。",
+        "pinyin": "Tīngdào huòjiǎng de xiāoxi, tā bèngfā chū xǐyuè de xiàoshēng.",
+        "english": "Hearing that she had won an award, she burst into joyful laughter.",
+        "burmese": "ဆုရကြောင်း သတင်းကြားသောအခါ သူမသည် ဝမ်းသာရယ်မောသံများ ရုတ်တရက် ထွက်ပေါ်လာခဲ့သည်။"
+      },
+      {
+        "chinese": "讨论中迸发出了许多新想法。",
+        "pinyin": "Tǎolùn zhōng bèngfā chū le xǔduō xīn xiǎngfǎ.",
+        "english": "Many new ideas burst forth during the discussion.",
+        "burmese": "ဆွေးနွေးမှုအတွင်း အတွေးအခေါ်အသစ်များစွာ ပေါ်ထွက်လာခဲ့သည်။"
+      },
+      {
+        "chinese": "舞台上迸发出耀眼的光芒。",
+        "pinyin": "Wǔtái shàng bèngfā chū yàoyǎn de guāngmáng.",
+        "english": "Brilliant light burst forth on the stage.",
+        "burmese": "စင်မြင့်ပေါ်တွင် တောက်ပသော အလင်းရောင်များ ရုတ်တရက် ထွက်ပေါ်လာခဲ့သည်။"
+      }
+    ]
+  },
+  {
+    "word": "蹦",
+    "pinyin": "bèng",
+    "english": "jump; bounce; hop",
+    "burmese": "ခုန်သည်; ပေါက်ခုန်သည်",
+    "level": 6,
+    "example": "小兔子在草地上蹦来蹦去。",
+    "examplePinyin": "Xiǎo tùzi zài cǎodì shàng bèng lái bèng qù.",
+    "exampleEnglish": "The little rabbit hopped around on the grass.",
+    "exampleBurmese": "ယုန်ကလေးသည် မြက်ခင်းပေါ်တွင် ဟိုခုန်ဒီခုန် လုပ်နေသည်။",
+    "examples": [
+      {
+        "chinese": "小兔子在草地上蹦来蹦去。",
+        "pinyin": "Xiǎo tùzi zài cǎodì shàng bèng lái bèng qù.",
+        "english": "The little rabbit hopped around on the grass.",
+        "burmese": "ယုန်ကလေးသည် မြက်ခင်းပေါ်တွင် ဟိုခုန်ဒီခုန် လုပ်နေသည်။"
+      },
+      {
+        "chinese": "孩子高兴得蹦了起来。",
+        "pinyin": "Háizi gāoxìng de bèng le qǐlái.",
+        "english": "The child jumped up with happiness.",
+        "burmese": "ကလေးသည် ဝမ်းသာလွန်း၍ ခုန်ပေါက်လိုက်သည်။"
+      },
+      {
+        "chinese": "球从台阶上蹦了下来。",
+        "pinyin": "Qiú cóng táijiē shàng bèng le xiàlái.",
+        "english": "The ball bounced down the steps.",
+        "burmese": "ဘောလုံးသည် လှေကားထစ်များပေါ်မှ ခုန်ဆင်းလာသည်။"
+      }
+    ]
+  },
+  {
+    "word": "逼迫",
+    "pinyin": "bīpò",
+    "english": "force; compel; coerce",
+    "burmese": "အတင်းအကျပ် ဖိအားပေးသည်; အတင်းအကြပ်လုပ်စေသည်",
+    "level": 6,
+    "example": "没有人应该逼迫别人做不愿意做的事。",
+    "examplePinyin": "Méiyǒu rén yīnggāi bīpò biérén zuò bú yuànyì zuò de shì.",
+    "exampleEnglish": "No one should force others to do things they don't want to do.",
+    "exampleBurmese": "မည်သူမျှ အခြားသူများကို မလုပ်ချင်သောအရာများ လုပ်ရန် အတင်းအကျပ် မပြုသင့်ပါ။",
+    "examples": [
+      {
+        "chinese": "没有人应该逼迫别人做不愿意做的事。",
+        "pinyin": "Méiyǒu rén yīnggāi bīpò biérén zuò bú yuànyì zuò de shì.",
+        "english": "No one should force others to do things they don't want to do.",
+        "burmese": "မည်သူမျှ အခြားသူများကို မလုပ်ချင်သောအရာများ လုပ်ရန် အတင်းအကျပ် မပြုသင့်ပါ။"
+      },
+      {
+        "chinese": "家庭压力逼迫他重新考虑计划。",
+        "pinyin": "Jiātíng yālì bīpò tā chóngxīn kǎolǜ jìhuà.",
+        "english": "Family pressure forced him to reconsider his plans.",
+        "burmese": "မိသားစုဖိအားကြောင့် သူသည် အစီအစဉ်ကို ပြန်လည်စဉ်းစားခဲ့ရသည်။"
+      },
+      {
+        "chinese": "我们不能逼迫学生接受自己的观点。",
+        "pinyin": "Wǒmen bù néng bīpò xuésheng jiēshòu zìjǐ de guāndiǎn.",
+        "english": "We cannot force students to accept our views.",
+        "burmese": "ကျောင်းသားများကို မိမိတို့၏ အမြင်ကို လက်ခံရန် အတင်းအကျပ် မပြုနိုင်ပါ။"
+      }
+    ]
+  },
+  {
+    "word": "鼻涕",
+    "pinyin": "bítì",
+    "english": "nasal mucus; snot; runny nose",
+    "burmese": "နှာရည်; နှာချေး",
+    "level": 6,
+    "example": "感冒的时候，他一直流鼻涕。",
+    "examplePinyin": "Gǎnmào de shíhou, tā yìzhí liú bítì.",
+    "exampleEnglish": "He has a runny nose whenever he has a cold.",
+    "exampleBurmese": "အအေးမိသောအခါ သူသည် နှာရည်အမြဲယိုနေသည်။",
+    "examples": [
+      {
+        "chinese": "感冒的时候，他一直流鼻涕。",
+        "pinyin": "Gǎnmào de shíhou, tā yìzhí liú bítì.",
+        "english": "He has a runny nose whenever he has a cold.",
+        "burmese": "အအေးမိသောအခါ သူသည် နှာရည်အမြဲယိုနေသည်။"
+      },
+      {
+        "chinese": "孩子哭得满脸都是鼻涕。",
+        "pinyin": "Háizi kū de mǎn liǎn dōu shì bítì.",
+        "english": "The child cried with mucus all over their face.",
+        "burmese": "ကလေးသည် ငိုလွန်း၍ မျက်နှာတစ်ပြင်လုံး နှာရည်များ ပေကျံနေသည်။"
+      },
+      {
+        "chinese": "请用纸巾擦擦鼻涕。",
+        "pinyin": "Qǐng yòng zhǐjīn cā cā bítì.",
+        "english": "Please wipe your nose with a tissue.",
+        "burmese": "တစ်ရှူးဖြင့် နှာရည်ကို သုတ်ပါ။"
+      }
+    ]
+  },
+  {
+    "word": "比方",
+    "pinyin": "bǐfang",
+    "english": "instance; analogy; example",
+    "burmese": "ဥပမာ; ဥပမာပေးခြင်း",
+    "level": 6,
+    "example": "我打个比方，你就容易明白了。",
+    "examplePinyin": "Wǒ dǎ ge bǐfang, nǐ jiù róngyì míngbai le.",
+    "exampleEnglish": "Let me give an example, and you'll understand more easily.",
+    "exampleBurmese": "ဥပမာတစ်ခုပေးမယ်၊ ဒါဆို ပိုနားလည်လွယ်မယ်။",
+    "examples": [
+      {
+        "chinese": "我打个比方，你就容易明白了。",
+        "pinyin": "Wǒ dǎ ge bǐfang, nǐ jiù róngyì míngbai le.",
+        "english": "Let me give an example, and you'll understand more easily.",
+        "burmese": "ဥပမာတစ်ခုပေးမယ်၊ ဒါဆို ပိုနားလည်လွယ်မယ်။"
+      },
+      {
+        "chinese": "他常用生活中的比方解释复杂的概念。",
+        "pinyin": "Tā cháng yòng shēnghuó zhōng de bǐfang jiěshì fùzá de gàiniàn.",
+        "english": "He often uses everyday analogies to explain complex concepts.",
+        "burmese": "သူသည် ရှုပ်ထွေးသော အယူအဆများကို ရှင်းပြရန် နေ့စဉ်ဘဝမှ ဥပမာများကို မကြာခဏ အသုံးပြုသည်။"
+      },
+      {
+        "chinese": "这个比方虽然简单，却很贴切。",
+        "pinyin": "Zhège bǐfang suīrán jiǎndān, què hěn tiēqiè.",
+        "english": "Although this analogy is simple, it is very apt.",
+        "burmese": "ဤဥပမာသည် ရိုးရှင်းသော်လည်း အလွန်သင့်လျော်သည်။"
+      }
+    ]
+  },
+  {
+    "word": "比喻",
+    "pinyin": "bǐyù",
+    "english": "metaphor; analogy; figure of speech",
+    "burmese": "ဥပမာပုံဆောင်ချက်; အလင်္ကာ",
+    "level": 6,
+    "example": "老师用比喻帮助学生理解抽象的意思。",
+    "examplePinyin": "Lǎoshī yòng bǐyù bāngzhù xuésheng lǐjiě chōuxiàng de yìsi.",
+    "exampleEnglish": "The teacher uses metaphors to help students understand abstract meanings.",
+    "exampleBurmese": "ဆရာသည် စိတ္တဇအဓိပ္ပာယ်များကို နားလည်စေရန် ဥပမာပုံဆောင်ချက်များကို အသုံးပြုသည်။",
+    "examples": [
+      {
+        "chinese": "老师用比喻帮助学生理解抽象的意思。",
+        "pinyin": "Lǎoshī yòng bǐyù bāngzhù xuésheng lǐjiě chōuxiàng de yìsi.",
+        "english": "The teacher uses metaphors to help students understand abstract meanings.",
+        "burmese": "ဆရာသည် စိတ္တဇအဓိပ္ပာယ်များကို နားလည်စေရန် ဥပမာပုံဆောင်ချက်များကို အသုံးပြုသည်။"
+      },
+      {
+        "chinese": "“时间就是金钱”是一种常见的比喻。",
+        "pinyin": "“Shíjiān jiù shì jīnqián” shì yì zhǒng chángjiàn de bǐyù.",
+        "english": "“Time is money” is a common metaphor.",
+        "burmese": "“အချိန်သည် ငွေဖြစ်သည်” ဟူသည်မှာ အသုံးများသော ဥပမာပုံဆောင်ချက်တစ်ခုဖြစ်သည်။"
+      },
+      {
+        "chinese": "这个比喻让文章更加生动。",
+        "pinyin": "Zhège bǐyù ràng wénzhāng gèngjiā shēngdòng.",
+        "english": "This metaphor makes the article more vivid.",
+        "burmese": "ဤဥပမာပုံဆောင်ချက်သည် ဆောင်းပါးကို ပိုမိုအသက်ဝင်စေသည်။"
+      }
+    ]
+  },
+  {
+    "word": "比重",
+    "pinyin": "bǐzhòng",
+    "english": "proportion; specific gravity",
+    "burmese": "အချိုးအစား; သီးခြားသိပ်သည်းဆ",
+    "level": 6,
+    "example": "教育在国家发展中占有重要比重。",
+    "examplePinyin": "Jiàoyù zài guójiā fāzhǎn zhōng zhànyǒu zhòngyào bǐzhòng.",
+    "exampleEnglish": "Education accounts for an important share of national development.",
+    "exampleBurmese": "ပညာရေးသည် နိုင်ငံဖွံ့ဖြိုးတိုးတက်မှုတွင် အရေးကြီးသော အချိုးအစားတစ်ခု ရှိသည်။",
+    "examples": [
+      {
+        "chinese": "教育在国家发展中占有重要比重。",
+        "pinyin": "Jiàoyù zài guójiā fāzhǎn zhōng zhànyǒu zhòngyào bǐzhòng.",
+        "english": "Education accounts for an important share of national development.",
+        "burmese": "ပညာရေးသည် နိုင်ငံဖွံ့ဖြိုးတိုးတက်မှုတွင် အရေးကြီးသော အချိုးအစားတစ်ခု ရှိသည်။"
+      },
+      {
+        "chinese": "这门课程中实践部分的比重很大。",
+        "pinyin": "Zhè mén k课程 zhōng shíjiàn bùfen de bǐzhòng hěn dà.",
+        "english": "The practical component makes up a large proportion of this course.",
+        "burmese": "ဤသင်တန်းတွင် လက်တွေ့ပိုင်း၏ အချိုးအစားသည် များပြားသည်။"
+      },
+      {
+        "chinese": "水的比重通常作为比较的标准。",
+        "pinyin": "Shuǐ de bǐzhòng tōngcháng zuòwéi bǐjiào de biāozhǔn.",
+        "english": "The specific gravity of water is often used as a reference standard.",
+        "burmese": "ရေ၏ သီးခြားသိပ်သည်းဆကို နှိုင်းယှဉ်ရန် စံအဖြစ် မကြာခဏ အသုံးပြုသည်။"
+      }
+    ]
+  },
+  {
+    "word": "鄙视",
+    "pinyin": "bǐshì",
+    "english": "despise; disdain; look down upon",
+    "burmese": "အထင်သေးသည်; မထီမဲ့မြင်ပြုသည်",
+    "level": 6,
+    "example": "我们不应该鄙视任何职业。",
+    "examplePinyin": "Wǒmen bù yīnggāi bǐshì rènhé zhíyè.",
+    "exampleEnglish": "We should not look down on any profession.",
+    "exampleBurmese": "မည်သည့်အလုပ်အကိုင်ကိုမျှ အထင်မသေးသင့်ပါ။",
+    "examples": [
+      {
+        "chinese": "我们不应该鄙视任何职业。",
+        "pinyin": "Wǒmen bù yīnggāi bǐshì rènhé zhíyè.",
+        "english": "We should not look down on any profession.",
+        "burmese": "မည်သည့်အလုပ်အကိုင်ကိုမျှ အထင်မသေးသင့်ပါ။"
+      },
+      {
+        "chinese": "他鄙视那些不诚实的行为。",
+        "pinyin": "Tā bǐshì nàxiē bù chéngshí de xíngwéi.",
+        "english": "He despises dishonest behavior.",
+        "burmese": "သူသည် မရိုးသားသော အပြုအမူများကို အထင်သေးသည်။"
+      },
+      {
+        "chinese": "用外表评价别人是一种值得鄙视的态度。",
+        "pinyin": "Yòng wàibiǎo píngjià biérén shì yì zhǒng zhídé bǐshì de tàidu.",
+        "english": "Judging others by appearance is an attitude worthy of disdain.",
+        "burmese": "အပြင်ပန်းအသွင်အပြင်ဖြင့် အခြားသူများကို အကဲဖြတ်ခြင်းသည် မထီမဲ့မြင်ပြုထိုက်သော သဘောထားဖြစ်သည်။"
+      }
+    ]
+  },
+  {
+    "word": "闭塞",
+    "pinyin": "bìsè",
+    "english": "blocked; isolated; inaccessible; unenlightened",
+    "burmese": "ပိတ်ဆို့နေသော; အဆက်အသွယ်ပြတ်တောက်သော; ဗဟုသုတနည်းသော",
+    "level": 6,
+    "example": "大雪使山里的道路暂时闭塞。",
+    "examplePinyin": "Dàxuě shǐ shān lǐ de dàolù zànshí bìsè.",
+    "exampleEnglish": "Heavy snow temporarily blocked the mountain roads.",
+    "exampleBurmese": "နှင်းထူထပ်မှုကြောင့် တောင်ပေါ်လမ်းများ ခေတ္တပိတ်ဆို့သွားသည်။",
+    "examples": [
+      {
+        "chinese": "大雪使山里的道路暂时闭塞。",
+        "pinyin": "Dàxuě shǐ shān lǐ de dàolù zànshí bìsè.",
+        "english": "Heavy snow temporarily blocked the mountain roads.",
+        "burmese": "နှင်းထူထပ်မှုကြောင့် တောင်ပေါ်လမ်းများ ခေတ္တပိတ်ဆို့သွားသည်။"
+      },
+      {
+        "chinese": "这个村庄交通闭塞，出行不太方便。",
+        "pinyin": "Zhège cūnzhuāng jiāotōng bìsè, chūxíng bú tài fāngbiàn.",
+        "english": "This village is poorly connected, making travel inconvenient.",
+        "burmese": "ဤရွာသည် သယ်ယူပို့ဆောင်ရေး အဆက်အသွယ်နည်းပါးသဖြင့် သွားလာရန် အဆင်မပြေပါ။"
+      },
+      {
+        "chinese": "信息闭塞容易造成误解。",
+        "pinyin": "Xìnxī bìsè róngyì zàochéng wùjiě.",
+        "english": "Limited access to information can easily cause misunderstandings.",
+        "burmese": "သတင်းအချက်အလက် အဆက်အသွယ်ပြတ်တောက်မှုသည် နားလည်မှုလွဲမှားခြင်းကို ဖြစ်စေနိုင်သည်။"
+      }
+    ]
+  },
+  {
+    "word": "弊病",
+    "pinyin": "bìbìng",
+    "english": "malady; evil; malpractice; drawback",
+    "burmese": "ချို့ယွင်းချက်; မကောင်းသောအကျင့်; အားနည်းချက်",
+    "level": 6,
+    "example": "这种管理制度存在一些弊病。",
+    "examplePinyin": "Zhè zhǒng guǎnlǐ zhìdù cúnzài yìxiē bìbìng.",
+    "exampleEnglish": "There are some drawbacks in this management system.",
+    "exampleBurmese": "ဤစီမံခန့်ခွဲမှုစနစ်တွင် ချို့ယွင်းချက်အချို့ ရှိနေသည်။",
+    "examples": [
+      {
+        "chinese": "这种管理制度存在一些弊病。",
+        "pinyin": "Zhè zhǒng guǎnlǐ zhìdù cúnzài yìxiē bìbìng.",
+        "english": "There are some drawbacks in this management system.",
+        "burmese": "ဤစီမံခန့်ခွဲမှုစနစ်တွင် ချို့ယွင်းချက်အချို့ ရှိနေသည်။"
+      },
+      {
+        "chinese": "我们应该认真分析传统做法中的弊病。",
+        "pinyin": "Wǒmen yīnggāi rènzhēn fēnxī chuántǒng zuòfǎ zhōng de bìbìng.",
+        "english": "We should carefully analyze the flaws in traditional practices.",
+        "burmese": "ရိုးရာလုပ်နည်းများအတွင်းရှိ အားနည်းချက်များကို သေချာစွာ ဆန်းစစ်သင့်သည်။"
+      },
+      {
+        "chinese": "发现弊病以后，要及时改进。",
+        "pinyin": "Fāxiàn bìbìng yǐhòu, yào jíshí gǎijìn.",
+        "english": "Once shortcomings are found, they should be improved promptly.",
+        "burmese": "ချို့ယွင်းချက်များကို တွေ့ရှိပြီးနောက် အချိန်မီ ပြုပြင်သင့်သည်။"
+      }
+    ]
+  },
+  {
+    "word": "弊端",
+    "pinyin": "bìduān",
+    "english": "malpractice; abuse; corrupt practice; drawback",
+    "burmese": "ဆိုးကျိုး; အလွဲသုံးစားမှု; ချို့ယွင်းချက်",
+    "level": 6,
+    "example": "这项政策实施后，逐渐显现出一些弊端。",
+    "examplePinyin": "Zhè xiàng zhèngcè shíshī hòu, zhújiàn xiǎnxiàn chū yìxiē bìduān.",
+    "exampleEnglish": "After this policy was implemented, some drawbacks gradually emerged.",
+    "exampleBurmese": "ဤမူဝါဒကို အကောင်အထည်ဖော်ပြီးနောက် ဆိုးကျိုးအချို့ တဖြည်းဖြည်း ပေါ်လာသည်။",
+    "examples": [
+      {
+        "chinese": "这项政策实施后，逐渐显现出一些弊端。",
+        "pinyin": "Zhè xiàng zhèngcè shíshī hòu, zhújiàn xiǎnxiàn chū yìxiē bìduān.",
+        "english": "After this policy was implemented, some drawbacks gradually emerged.",
+        "burmese": "ဤမူဝါဒကို အကောင်အထည်ဖော်ပြီးနောက် ဆိုးကျိုးအချို့ တဖြည်းဖြည်း ပေါ်လာသည်။"
+      },
+      {
+        "chinese": "我们需要改革制度，减少其中的弊端。",
+        "pinyin": "Wǒmen xūyào gǎigé zhìdù, jiǎnshǎo qízhōng de bìduān.",
+        "english": "We need to reform the system and reduce its abuses.",
+        "burmese": "စနစ်ကို ပြုပြင်ပြောင်းလဲပြီး ၎င်းအတွင်းရှိ ဆိုးကျိုးများကို လျှော့ချရန် လိုအပ်သည်။"
+      },
+      {
+        "chinese": "任何管理方式都有优点，也可能存在弊端。",
+        "pinyin": "Rènhé guǎnlǐ fāngshì dōu yǒu yōudiǎn, yě kěnéng cúnzài bìduān.",
+        "english": "Every management method has advantages and may also have drawbacks.",
+        "burmese": "စီမံခန့်ခွဲမှုပုံစံတိုင်းတွင် အားသာချက်များရှိသကဲ့သို့ ဆိုးကျိုးများလည်း ရှိနိုင်သည်။"
+      }
+    ]
   }
 ];;;;;;;; 
 
