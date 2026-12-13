@@ -53772,6 +53772,356 @@ const vocabulary=[
         "burmese": "“作文” ကို အသုံးပြုပြီး ဝါကျတစ်ကြောင်း ဖွဲ့ပါ။"
       }
     ]
+  },
+  {
+    "word": "挨",
+    "pinyin": "āi",
+    "english": "get close to; in sequence",
+    "burmese": "ကပ်လျက်နေသည်; အစဉ်လိုက်",
+    "level": 6
+  },
+  {
+    "word": "癌症",
+    "pinyin": "áizhèng",
+    "english": "cancer",
+    "burmese": "ကင်ဆာရောဂါ",
+    "level": 6
+  },
+  {
+    "word": "爱不释手",
+    "pinyin": "àibúshìshǒu",
+    "english": "love something too much to part with it",
+    "burmese": "အလွန်နှစ်သက်၍ လက်မလွှတ်နိုင်ဖြစ်သည်",
+    "level": 6
+  },
+  {
+    "word": "爱戴",
+    "pinyin": "àidài",
+    "english": "love and respect",
+    "burmese": "ချစ်ခင်လေးစားသည်",
+    "level": 6
+  },
+  {
+    "word": "暧昧",
+    "pinyin": "àimèi",
+    "english": "ambiguous; shady",
+    "burmese": "မရှင်းလင်းသော; မရိုးသားသည့်သဘောရှိသော",
+    "level": 6
+  },
+  {
+    "word": "安宁",
+    "pinyin": "ānnìng",
+    "english": "peaceful; calm; tranquil; composed",
+    "burmese": "ငြိမ်းချမ်းသော; အေးချမ်းသော",
+    "level": 6
+  },
+  {
+    "word": "安详",
+    "pinyin": "ānxiáng",
+    "english": "serene; composed",
+    "burmese": "တည်ငြိမ်အေးဆေးသော",
+    "level": 6
+  },
+  {
+    "word": "安置",
+    "pinyin": "ānzhì",
+    "english": "find a place for; help settle down; arrange for",
+    "burmese": "နေရာချထားပေးသည်; စီစဉ်ပေးသည်",
+    "level": 6
+  },
+  {
+    "word": "按摩",
+    "pinyin": "ànmó",
+    "english": "massage",
+    "burmese": "နှိပ်နယ်ခြင်း; နှိပ်နယ်သည်",
+    "level": 6
+  },
+  {
+    "word": "案件",
+    "pinyin": "ànjiàn",
+    "english": "legal case; judicial case",
+    "burmese": "တရားရေးအမှု; အမှုတွဲ",
+    "level": 6
+  },
+  {
+    "word": "案例",
+    "pinyin": "ànlì",
+    "english": "(Law) case",
+    "burmese": "(ဥပဒေ) အမှုဖြစ်ရပ်; ဥပမာဖြစ်ရပ်",
+    "level": 6
+  },
+  {
+    "word": "暗示",
+    "pinyin": "ànshì",
+    "english": "drop a hint; suggest",
+    "burmese": "အရိပ်အမြွက်ပြသည်; သွယ်ဝိုက်ညွှန်ပြသည်",
+    "level": 6
+  },
+  {
+    "word": "昂贵",
+    "pinyin": "ángguì",
+    "english": "expensive; costly",
+    "burmese": "ဈေးကြီးသော; ကုန်ကျစရိတ်များသော",
+    "level": 6
+  },
+  {
+    "word": "凹凸",
+    "pinyin": "āotū",
+    "english": "(of a surface) uneven; bumpy",
+    "burmese": "(မျက်နှာပြင်) မညီညာသော; ချိုင့်ခွက်ထူထပ်သော",
+    "level": 6
+  },
+  {
+    "word": "熬",
+    "pinyin": "áo",
+    "english": "endure; to boil",
+    "burmese": "သည်းခံကြံ့ကြံ့ခံသည်; ပြုတ်သည်",
+    "level": 6
+  },
+  {
+    "word": "奥秘",
+    "pinyin": "àomì",
+    "english": "mystery; enigma; profound; deep",
+    "burmese": "လျှို့ဝှက်ချက်; နက်နဲသောအရာ",
+    "level": 6
+  },
+  {
+    "word": "巴不得",
+    "pinyin": "bābùdé",
+    "english": "eagerly look forward to; earnestly wish; be only too anxious to",
+    "burmese": "အလွန်တောင့်တသည်; အလွန်မျှော်လင့်သည်",
+    "level": 6
+  },
+  {
+    "word": "巴结",
+    "pinyin": "bājie",
+    "english": "to fawn on; curry favor with",
+    "burmese": "ဖားယားသည်; မျက်နှာလိုမျက်နှာရလုပ်သည်",
+    "level": 6
+  },
+  {
+    "word": "扒",
+    "pinyin": "bā",
+    "english": "dig up; pull down; take off",
+    "burmese": "တူးဖော်သည်; ဆွဲချသည်; ချွတ်သည်",
+    "level": 6
+  },
+  {
+    "word": "疤",
+    "pinyin": "bā",
+    "english": "scar",
+    "burmese": "အမာရွတ်",
+    "level": 6
+  },
+  {
+    "word": "拔苗助长",
+    "pinyin": "bámiáozhùzhǎng",
+    "english": "(literally) help shoots grow by pulling them out; spoil things by excessive enthusiasm",
+    "burmese": "အပင်ပေါက်ကို ဆွဲတင်၍ ကြီးထွားစေသည်ဟု ထင်ခြင်း; အလွန်အကျွံ အလျင်လို၍ အလုပ်ပျက်စီးစေသည်",
+    "level": 6
+  },
+  {
+    "word": "把关",
+    "pinyin": "bǎguān",
+    "english": "guard a pass; check on",
+    "burmese": "ဂိတ်စောင့်သည်; စစ်ဆေးကြီးကြပ်သည်",
+    "level": 6
+  },
+  {
+    "word": "把手",
+    "pinyin": "bǎshou",
+    "english": "knob; handle; grip",
+    "burmese": "လက်ကိုင်; တံခါးလက်ကိုင်",
+    "level": 6
+  },
+  {
+    "word": "罢工",
+    "pinyin": "bàgōng",
+    "english": "to strike; go on strike",
+    "burmese": "သပိတ်မှောက်သည်",
+    "level": 6
+  },
+  {
+    "word": "霸道",
+    "pinyin": "bàdào",
+    "english": "overbearing; despotic hegemony; rule by force; (of liquor, medicine, etc.) strong",
+    "burmese": "အနိုင်ကျင့်သော; အာဏာရှင်ဆန်သော; (အရက်၊ ဆေး စသည်) ပြင်းသော",
+    "level": 6
+  },
+  {
+    "word": "掰",
+    "pinyin": "bāi",
+    "english": "break with both hands",
+    "burmese": "လက်နှစ်ဖက်ဖြင့် ချိုးဖဲ့သည်",
+    "level": 6
+  },
+  {
+    "word": "摆脱",
+    "pinyin": "bǎituō",
+    "english": "break away; free oneself from; cast off",
+    "burmese": "လွတ်မြောက်သည်; ရုန်းထွက်သည်; ဖယ်ရှားသည်",
+    "level": 6
+  },
+  {
+    "word": "败坏",
+    "pinyin": "bàihuài",
+    "english": "ruin; corrupt; undermine",
+    "burmese": "ဖျက်ဆီးသည်; ပျက်စီးစေသည်; အကျင့်ပျက်စေသည်",
+    "level": 6
+  },
+  {
+    "word": "拜访",
+    "pinyin": "bàifǎng",
+    "english": "pay a visit; call on",
+    "burmese": "သွားရောက်လည်ပတ်သည်; အလည်အပတ်သွားသည်",
+    "level": 6
+  },
+  {
+    "word": "拜年",
+    "pinyin": "bàinián",
+    "english": "congratulate the New Year; wish sb. a Happy New Year",
+    "burmese": "နှစ်သစ်ကူးနှုတ်ခွန်းဆက်သည်",
+    "level": 6
+  },
+  {
+    "word": "拜托",
+    "pinyin": "bàituō",
+    "english": "ask a favor; request; please!",
+    "burmese": "အကူအညီတောင်းသည်; မေတ္တာရပ်ခံသည်",
+    "level": 6
+  },
+  {
+    "word": "颁布",
+    "pinyin": "bānbù",
+    "english": "promulgate; to issue; publish (e.g. a decree)",
+    "burmese": "(အမိန့်၊ ဥပဒေ) ထုတ်ပြန်ကြေညာသည်",
+    "level": 6
+  },
+  {
+    "word": "颁发",
+    "pinyin": "bānfā",
+    "english": "issue; promulgate; award",
+    "burmese": "ထုတ်ပေးသည်; ချီးမြှင့်ပေးအပ်သည်",
+    "level": 6
+  },
+  {
+    "word": "斑",
+    "pinyin": "bān",
+    "english": "variety; speckled; spot; colored patch; stripe",
+    "burmese": "အစက်အပြောက်; အရောင်ကွက်; အစင်း",
+    "level": 6
+  },
+  {
+    "word": "版本",
+    "pinyin": "bǎnběn",
+    "english": "edition",
+    "burmese": "ထုတ်ဝေမူ; စာစောင်မူ",
+    "level": 6
+  },
+  {
+    "word": "半途而废",
+    "pinyin": "bàntúérfèi",
+    "english": "give up halfway; leave sth. unfinished",
+    "burmese": "လမ်းတစ်ဝက်တွင် လက်လျှော့သည်; အလုပ်မပြီးဘဲ ရပ်လိုက်သည်",
+    "level": 6
+  },
+  {
+    "word": "扮演",
+    "pinyin": "bànyǎn",
+    "english": "play the part of; act",
+    "burmese": "သရုပ်ဆောင်သည်; အခန်းကဏ္ဍမှ ပါဝင်သည်",
+    "level": 6
+  },
+  {
+    "word": "伴侣",
+    "pinyin": "bànlǚ",
+    "english": "companion; partner; mate",
+    "burmese": "အဖော်; ဘဝလက်တွဲဖော်",
+    "level": 6
+  },
+  {
+    "word": "伴随",
+    "pinyin": "bànsuí",
+    "english": "accompany; go with; follow",
+    "burmese": "အတူလိုက်ပါသည်; တွဲဖက်ဖြစ်ပေါ်သည်",
+    "level": 6
+  },
+  {
+    "word": "绑架",
+    "pinyin": "bǎngjià",
+    "english": "kidnap; staking",
+    "burmese": "ပြန်ပေးဆွဲသည်",
+    "level": 6
+  },
+  {
+    "word": "榜样",
+    "pinyin": "bǎngyàng",
+    "english": "example; model",
+    "burmese": "စံနမူနာ; အတုယူစရာ",
+    "level": 6
+  },
+  {
+    "word": "磅",
+    "pinyin": "bàng",
+    "english": "pound; weigh; scale",
+    "burmese": "ပေါင် (အလေးချိန်ယူနစ်); ချိန်ခွင်",
+    "level": 6
+  },
+  {
+    "word": "包庇",
+    "pinyin": "bāobì",
+    "english": "to shield; to harbor; cover up",
+    "burmese": "ကာကွယ်ဖုံးကွယ်ပေးသည်; အပြစ်ကို ဖုံးကွယ်ပေးသည်",
+    "level": 6
+  },
+  {
+    "word": "包袱",
+    "pinyin": "bāofu",
+    "english": "bundle wrapped in cloth; cloth-wrapper",
+    "burmese": "အဝတ်ဖြင့်ထုပ်ထားသော အထုပ်; ဝန်ထုပ်ဝန်ပိုး",
+    "level": 6
+  },
+  {
+    "word": "包围",
+    "pinyin": "bāowéi",
+    "english": "surround; encircle; hem in",
+    "burmese": "ဝိုင်းရံသည်; ပတ်လည်ဝိုင်းထားသည်",
+    "level": 6
+  },
+  {
+    "word": "包装",
+    "pinyin": "bāozhuāng",
+    "english": "to pack; package; make up",
+    "burmese": "ထုပ်ပိုးသည်; ထုပ်ပိုးမှု",
+    "level": 6
+  },
+  {
+    "word": "饱和",
+    "pinyin": "bǎohé",
+    "english": "saturation",
+    "burmese": "ပြည့်ဝမှု; အပြည့်အဝပြည့်နှက်မှု",
+    "level": 6
+  },
+  {
+    "word": "饱经沧桑",
+    "pinyin": "bǎojīngcāngsāng",
+    "english": "experienced many changes",
+    "burmese": "အပြောင်းအလဲနှင့် အခက်အခဲများစွာကို ကြုံတွေ့ဖြတ်သန်းခဲ့သည်",
+    "level": 6
+  },
+  {
+    "word": "保管",
+    "pinyin": "bǎoguǎn",
+    "english": "assure; take care of; surely",
+    "burmese": "ထိန်းသိမ်းစောင့်ရှောက်သည်; သိမ်းဆည်းထားသည်",
+    "level": 6
+  },
+  {
+    "word": "保密",
+    "pinyin": "bǎomì",
+    "english": "keep secret/confidential",
+    "burmese": "လျှို့ဝှက်ထားသည်; လျှို့ဝှက်ချက်ကို ထိန်းသိမ်းသည်",
+    "level": 6
   }
 ];;;;;;;; 
 
