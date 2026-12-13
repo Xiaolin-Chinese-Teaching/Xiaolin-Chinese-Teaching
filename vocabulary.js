@@ -1,4 +1,4 @@
-const vocabularyconst vocabulary=[
+const vocabularyconst vocabularyconst vocabulary=[
   {
     "word": "爱",
     "pinyin": "ài",
@@ -57097,25 +57097,25 @@ const vocabularyconst vocabulary=[
     "burmese": "နှိမ်ချပြောဆိုသည်; တန်ဖိုးလျှော့ချသည်",
     "level": 6,
     "example": "他总是贬低别人的能力。",
-    "examplePinyin": "",
+    "examplePinyin": "Tā zǒngshì biǎndī biérén de nénglì.",
     "exampleEnglish": "He is always belittling other people's abilities.",
     "exampleBurmese": "သူက အခြားသူတွေရဲ့ အရည်အချင်းကို အမြဲနှိမ်ချပြောဆိုတယ်။",
     "examples": [
       {
         "chinese": "他总是贬低别人的能力。",
-        "pinyin": "",
+        "pinyin": "Tā zǒngshì biǎndī biérén de nénglì.",
         "english": "He is always belittling other people's abilities.",
         "burmese": "သူက အခြားသူတွေရဲ့ အရည်အချင်းကို အမြဲနှိမ်ချပြောဆိုတယ်။"
       },
       {
         "chinese": "不要用别人的缺点来贬低他们。",
-        "pinyin": "",
+        "pinyin": "Bùyào yòng biérén de quēdiǎn lái biǎndī tāmen.",
         "english": "Do not use other people's shortcomings to belittle them.",
         "burmese": "အခြားသူတွေကို နှိမ်ချဖို့ သူတို့ရဲ့ အားနည်းချက်တွေကို မသုံးပါနဲ့။"
       },
       {
         "chinese": "他拒绝贬低竞争对手来抬高自己。",
-        "pinyin": "",
+        "pinyin": "Tā jùjué biǎndī jìngzhēng duìshǒu lái táigāo zìjǐ.",
         "english": "He refuses to put down his competitors to make himself look better.",
         "burmese": "သူ့ကိုယ်သူ မြှင့်တင်ပြဖို့ ပြိုင်ဘက်တွေကို နှိမ်ချပြောဆိုဖို့ သူငြင်းဆန်တယ်။"
       }
@@ -57376,25 +57376,25 @@ const vocabularyconst vocabulary=[
     "burmese": "နေရာအနှံ့ ပျံ့နှံ့တည်ရှိသည်",
     "level": 6,
     "example": "这种植物遍布整个山区。",
-    "examplePinyin": "",
+    "examplePinyin": "Zhè zhǒng zhíwù biànbù zhěnggè shānqū.",
     "exampleEnglish": "This kind of plant is found throughout the mountainous area.",
     "exampleBurmese": "ဒီအပင်မျိုးကို တောင်တန်းဒေသတစ်ခုလုံးမှာ တွေ့ရတယ်။",
     "examples": [
       {
         "chinese": "这种植物遍布整个山区。",
-        "pinyin": "",
+        "pinyin": "Zhè zhǒng zhíwù biànbù zhěnggè shānqū.",
         "english": "This kind of plant is found throughout the mountainous area.",
         "burmese": "ဒီအပင်မျိုးကို တောင်တန်းဒေသတစ်ခုလုံးမှာ တွေ့ရတယ်။"
       },
       {
         "chinese": "这种鸟遍布整个沿海地区。",
-        "pinyin": "",
+        "pinyin": "Zhè zhǒng niǎo biànbù zhěnggè yánhǎi dìqū.",
         "english": "This kind of bird is widespread throughout the coastal region.",
         "burmese": "ဒီငှက်မျိုးဟာ ကမ်းရိုးတန်းဒေသတစ်ခုလုံးမှာ ပျံ့နှံ့နေတယ်။"
       },
       {
         "chinese": "大街小巷遍布着节日装饰。",
-        "pinyin": "",
+        "pinyin": "Dàjiē xiǎoxiàng biànbù zhe jiérì zhuāngshì.",
         "english": "Festival decorations can be seen throughout the streets and alleys.",
         "burmese": "လမ်းမကြီးတွေနဲ့ လမ်းကြားတွေတစ်လျှောက် ပွဲတော်အလှဆင်ပစ္စည်းတွေ အနှံ့အပြားရှိနေတယ်。"
       }
