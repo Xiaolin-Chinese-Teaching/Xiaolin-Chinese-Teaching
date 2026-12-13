@@ -1,4 +1,4 @@
-const vocabularyconst vocabularyconst vocabulary=[
+const vocabularyconst vocabularyconst vocabularyconst vocabulary=[
   {
     "word": "爱",
     "pinyin": "ài",
@@ -57128,25 +57128,25 @@ const vocabularyconst vocabularyconst vocabulary=[
     "burmese": "အနှုတ်သဘောဆောင်သော အဓိပ္ပာယ်",
     "level": 6,
     "example": "这个词带有明显的贬义。",
-    "examplePinyin": "",
+    "examplePinyin": "Zhège cí dàiyǒu míngxiǎn de biǎnyì.",
     "exampleEnglish": "This word has a clearly negative connotation.",
     "exampleBurmese": "ဒီစကားလုံးမှာ အနှုတ်သဘောဆောင်တဲ့ အဓိပ္ပာယ် ထင်ရှားစွာ ပါဝင်တယ်။",
     "examples": [
       {
         "chinese": "这个词带有明显的贬义。",
-        "pinyin": "",
+        "pinyin": "Zhège cí dàiyǒu míngxiǎn de biǎnyì.",
         "english": "This word has a clearly negative connotation.",
         "burmese": "ဒီစကားလုံးမှာ အနှုတ်သဘောဆောင်တဲ့ အဓိပ္ပာယ် ထင်ရှားစွာ ပါဝင်တယ်။"
       },
       {
         "chinese": "这个词有贬义，不适合用来称赞别人。",
-        "pinyin": "",
+        "pinyin": "Zhège cí yǒu biǎnyì, bù shìhé yònglái chēngzàn biérén.",
         "english": "This word has a negative meaning and is not suitable for praising others.",
         "burmese": "ဒီစကားလုံးမှာ အနှုတ်သဘောရှိလို့ အခြားသူတွေကို ချီးကျူးရာမှာ မသင့်တော်ဘူး။"
       },
       {
         "chinese": "在正式写作中，要避免使用带有贬义的表达。",
-        "pinyin": "",
+        "pinyin": "Zài zhèngshì xiězuò zhōng, yào bìmiǎn shǐyòng dàiyǒu biǎnyì de biǎodá.",
         "english": "In formal writing, avoid expressions with negative connotations.",
         "burmese": "တရားဝင်စာရေးသားရာမှာ အနှုတ်သဘောဆောင်တဲ့ အသုံးအနှုန်းတွေကို ရှောင်သင့်တယ်။"
       }
@@ -57159,25 +57159,25 @@ const vocabularyconst vocabularyconst vocabulary=[
     "burmese": "ပြားသော",
     "level": 6,
     "example": "这块木板的一头有点儿扁。",
-    "examplePinyin": "",
+    "examplePinyin": "Zhè kuài mùbǎn de yītóu yǒudiǎnr biǎn.",
     "exampleEnglish": "One end of this wooden board is a little flat.",
     "exampleBurmese": "ဒီသစ်သားပြားရဲ့ တစ်ဖက်စွန်းက နည်းနည်းပြားနေတယ်။",
     "examples": [
       {
         "chinese": "这块木板的一头有点儿扁。",
-        "pinyin": "",
+        "pinyin": "Zhè kuài mùbǎn de yītóu yǒudiǎnr biǎn.",
         "english": "One end of this wooden board is a little flat.",
         "burmese": "ဒီသစ်သားပြားရဲ့ တစ်ဖက်စွန်းက နည်းနည်းပြားနေတယ်။"
       },
       {
         "chinese": "这个枕头洗过以后变得又薄又扁。",
-        "pinyin": "",
+        "pinyin": "Zhège zhěntou xǐguò yǐhòu biàn de yòu báo yòu biǎn.",
         "english": "This pillow became thin and flat after being washed.",
         "burmese": "ဒီခေါင်းအုံးက လျှော်ပြီးနောက် ပါးပြီး ပြားသွားတယ်။"
       },
       {
         "chinese": "把纸箱压扁后再放进回收箱。",
-        "pinyin": "",
+        "pinyin": "Bǎ zhǐxiāng yābiǎn hòu zài fàngjìn huíshōuxiāng.",
         "english": "Flatten the cardboard box before putting it in the recycling bin.",
         "burmese": "ကတ်ထူပုံးကို ပြားအောင်ဖိပြီးမှ ပြန်လည်အသုံးပြုရေးပုံးထဲ ထည့်ပါ။"
       }
@@ -57190,25 +57190,25 @@ const vocabularyconst vocabularyconst vocabulary=[
     "burmese": "မမျှော်လင့်ထားသော အဖြစ်အပျက်",
     "level": 6,
     "example": "家里突然发生变故，他只好提前回去。",
-    "examplePinyin": "",
+    "examplePinyin": "Jiālǐ tūrán fāshēng biàngù, tā zhǐhǎo tíqián huíqù.",
     "exampleEnglish": "Something unexpected happened at home, so he had to return early.",
     "exampleBurmese": "အိမ်မှာ မမျှော်လင့်ထားတဲ့ အဖြစ်အပျက်တစ်ခု ရုတ်တရက် ဖြစ်ခဲ့လို့ သူ စောစောပြန်ခဲ့ရတယ်။",
     "examples": [
       {
         "chinese": "家里突然发生变故，他只好提前回去。",
-        "pinyin": "",
+        "pinyin": "Jiālǐ tūrán fāshēng biàngù, tā zhǐhǎo tíqián huíqù.",
         "english": "Something unexpected happened at home, so he had to return early.",
         "burmese": "အိမ်မှာ မမျှော်လင့်ထားတဲ့ အဖြစ်အပျက်တစ်ခု ရုတ်တရက် ဖြစ်ခဲ့လို့ သူ စောစောပြန်ခဲ့ရတယ်။"
       },
       {
         "chinese": "这次家庭变故让他不得不暂停学业。",
-        "pinyin": "",
+        "pinyin": "Zhè cì jiātíng biàngù ràng tā bùdébù zàntíng xuéyè.",
         "english": "This family crisis forced him to suspend his studies.",
         "burmese": "ဒီမိသားစုအရေးအခင်းကြောင့် သူ့ပညာရေးကို မဖြစ်မနေ ခေတ္တရပ်နားခဲ့ရတယ်။"
       },
       {
         "chinese": "面对生活中的变故，我们要保持冷静。",
-        "pinyin": "",
+        "pinyin": "Miànduì shēnghuó zhōng de biàngù, wǒmen yào bǎochí lěngjìng.",
         "english": "When facing unexpected changes in life, we should remain calm.",
         "burmese": "ဘဝမှာ မမျှော်လင့်ထားတဲ့ အပြောင်းအလဲတွေ ကြုံရတဲ့အခါ တည်ငြိမ်အေးဆေးနေသင့်တယ်။"
       }
@@ -57221,25 +57221,25 @@ const vocabularyconst vocabularyconst vocabulary=[
     "burmese": "အချိန်နှင့်အမျှ ပြောင်းလဲမှု",
     "level": 6,
     "example": "这座城市记录了时代的变迁。",
-    "examplePinyin": "",
+    "examplePinyin": "Zhè zuò chéngshì jìlù le shídài de biànqiān.",
     "exampleEnglish": "This city bears witness to the changes of the times.",
     "exampleBurmese": "ဒီမြို့က ခေတ်ကာလအပြောင်းအလဲတွေကို သက်သေခံနေတယ်။",
     "examples": [
       {
         "chinese": "这座城市记录了时代的变迁。",
-        "pinyin": "",
+        "pinyin": "Zhè zuò chéngshì jìlù le shídài de biànqiān.",
         "english": "This city bears witness to the changes of the times.",
         "burmese": "ဒီမြို့က ခေတ်ကာလအပြောင်းအလဲတွေကို သက်သေခံနေတယ်။"
       },
       {
         "chinese": "这本书介绍了中国社会的历史变迁。",
-        "pinyin": "",
+        "pinyin": "Zhè běn shū jièshào le Zhōngguó shèhuì de lìshǐ biànqiān.",
         "english": "This book introduces the historical changes in Chinese society.",
         "burmese": "ဒီစာအုပ်မှာ တရုတ်လူ့အဖွဲ့အစည်းရဲ့ သမိုင်းဝင်ပြောင်းလဲမှုတွေကို မိတ်ဆက်ထားတယ်။"
       },
       {
         "chinese": "从老街的建筑可以看出城市的变迁。",
-        "pinyin": "",
+        "pinyin": "Cóng lǎojiē de jiànzhù kěyǐ kànchū chéngshì de biànqiān.",
         "english": "The buildings on the old street reveal how the city has changed.",
         "burmese": "လမ်းဟောင်းပေါ်က အဆောက်အအုံတွေကနေ မြို့ရဲ့ ပြောင်းလဲမှုကို မြင်နိုင်တယ်။"
       }
@@ -57252,25 +57252,25 @@ const vocabularyconst vocabularyconst vocabulary=[
     "burmese": "ပုပ်သိုးသည်; အရည်အသွေးပျက်စီးသည်",
     "level": 6,
     "example": "天气太热，牛奶放在外面容易变质。",
-    "examplePinyin": "",
+    "examplePinyin": "Tiānqì tài rè, niúnǎi fàng zài wàimiàn róngyì biànzhì.",
     "exampleEnglish": "In very hot weather, milk can spoil easily if left outside.",
     "exampleBurmese": "ရာသီဥတု အရမ်းပူရင် နို့ကို အပြင်မှာထားတာနဲ့ ပုပ်သိုးလွယ်တယ်။",
     "examples": [
       {
         "chinese": "天气太热，牛奶放在外面容易变质。",
-        "pinyin": "",
+        "pinyin": "Tiānqì tài rè, niúnǎi fàng zài wàimiàn róngyì biànzhì.",
         "english": "In very hot weather, milk can spoil easily if left outside.",
         "burmese": "ရာသီဥတု အရမ်းပူရင် နို့ကို အပြင်မှာထားတာနဲ့ ပုပ်သိုးလွယ်တယ်။"
       },
       {
         "chinese": "检查一下冰箱里的食物有没有变质。",
-        "pinyin": "",
+        "pinyin": "Jiǎnchá yíxià bīngxiāng lǐ de shíwù yǒu méiyǒu biànzhì.",
         "english": "Check whether the food in the refrigerator has spoiled.",
         "burmese": "ရေခဲသေတ္တာထဲက အစားအစာတွေ ပုပ်သိုးနေသလား စစ်ကြည့်ပါ။"
       },
       {
         "chinese": "长时间暴露在阳光下，药品可能会变质。",
-        "pinyin": "",
+        "pinyin": "Cháng shíjiān bàolù zài yángguāng xià, yàopǐn kěnéng huì biànzhì.",
         "english": "Medicines may deteriorate after being exposed to sunlight for a long time.",
         "burmese": "ဆေးဝါးတွေကို နေရောင်ထဲမှာ အချိန်ကြာကြာထားရင် အရည်အသွေး ပျက်စီးသွားနိုင်တယ်။"
       }
@@ -57283,25 +57283,25 @@ const vocabularyconst vocabularyconst vocabulary=[
     "burmese": "အဆင်ပြေသော; လွယ်ကူစေသည်",
     "level": 6,
     "example": "网络购物给人们的生活带来了便利。",
-    "examplePinyin": "",
+    "examplePinyin": "Wǎngluò gòuwù gěi rénmen de shēnghuó dàilái le biànlì.",
     "exampleEnglish": "Online shopping has brought convenience to people's lives.",
     "exampleBurmese": "အွန်လိုင်းဈေးဝယ်ခြင်းက လူတွေရဲ့ဘဝကို ပိုမိုအဆင်ပြေစေတယ်။",
     "examples": [
       {
         "chinese": "网络购物给人们的生活带来了便利。",
-        "pinyin": "",
+        "pinyin": "Wǎngluò gòuwù gěi rénmen de shēnghuó dàilái le biànlì.",
         "english": "Online shopping has brought convenience to people's lives.",
         "burmese": "အွန်လိုင်းဈေးဝယ်ခြင်းက လူတွေရဲ့ဘဝကို ပိုမိုအဆင်ပြေစေတယ်။"
       },
       {
         "chinese": "手机支付给购物带来了很大便利。",
-        "pinyin": "",
+        "pinyin": "Shǒujī zhīfù gěi gòuwù dàilái le hěn dà biànlì.",
         "english": "Mobile payments have made shopping much more convenient.",
         "burmese": "ဖုန်းနဲ့ငွေပေးချေခြင်းက ဈေးဝယ်ရာမှာ အများကြီး ပိုအဆင်ပြေစေတယ်။"
       },
       {
         "chinese": "附近有超市和车站，生活十分便利。",
-        "pinyin": "",
+        "pinyin": "Fùjìn yǒu chāoshì hé chēzhàn, shēnghuó shífēn biànlì.",
         "english": "There is a supermarket and a station nearby, so life is very convenient.",
         "burmese": "အနီးအနားမှာ စူပါမားကတ်နဲ့ ဘူတာရှိလို့ နေထိုင်ရတာ အရမ်းအဆင်ပြေတယ်။"
       }
@@ -57314,25 +57314,25 @@ const vocabularyconst vocabularyconst vocabulary=[
     "burmese": "စာတို; မှတ်စုတို",
     "level": 6,
     "example": "她在桌上留了一张便条。",
-    "examplePinyin": "",
+    "examplePinyin": "Tā zài zhuō shàng liú le yì zhāng biàntiáo.",
     "exampleEnglish": "She left a note on the table.",
     "exampleBurmese": "သူမက စားပွဲပေါ်မှာ စာတိုတစ်စောင် ထားခဲ့တယ်။",
     "examples": [
       {
         "chinese": "她在桌上留了一张便条。",
-        "pinyin": "",
+        "pinyin": "Tā zài zhuō shàng liú le yì zhāng biàntiáo.",
         "english": "She left a note on the table.",
         "burmese": "သူမက စားပွဲပေါ်မှာ စာတိုတစ်စောင် ထားခဲ့တယ်။"
       },
       {
         "chinese": "他留下一张便条，说明自己去了哪里。",
-        "pinyin": "",
+        "pinyin": "Tā liúxià yì zhāng biàntiáo, shuōmíng zìjǐ qù le nǎlǐ.",
         "english": "He left a note explaining where he had gone.",
         "burmese": "သူ ဘယ်ကိုသွားတယ်ဆိုတာ ရှင်းပြတဲ့ စာတိုတစ်စောင် ထားခဲ့တယ်။"
       },
       {
         "chinese": "我在门上贴了便条，提醒大家锁门。",
-        "pinyin": "",
+        "pinyin": "Wǒ zài mén shàng tiē le biàntiáo, tíxǐng dàjiā suǒ mén.",
         "english": "I put a note on the door to remind everyone to lock it.",
         "burmese": "လူတိုင်း တံခါးသော့ခတ်ဖို့ သတိပေးတဲ့ စာတိုကို တံခါးမှာ ကပ်ထားတယ်။"
       }
@@ -57345,25 +57345,25 @@ const vocabularyconst vocabularyconst vocabulary=[
     "burmese": "အတွက် အဆင်ပြေစေသည်",
     "level": 6,
     "example": "请把文件按日期排列，便于以后查找。",
-    "examplePinyin": "",
+    "examplePinyin": "Qǐng bǎ wénjiàn àn rìqī páiliè, biànyú yǐhòu cházhǎo.",
     "exampleEnglish": "Please arrange the documents by date so they will be easier to find later.",
     "exampleBurmese": "နောက်ပိုင်း ရှာရလွယ်ကူစေဖို့ စာရွက်စာတမ်းတွေကို ရက်စွဲအလိုက် စီစဉ်ပါ။",
     "examples": [
       {
         "chinese": "请把文件按日期排列，便于以后查找。",
-        "pinyin": "",
+        "pinyin": "Qǐng bǎ wénjiàn àn rìqī páiliè, biànyú yǐhòu cházhǎo.",
         "english": "Please arrange the documents by date so they will be easier to find later.",
         "burmese": "နောက်ပိုင်း ရှာရလွယ်ကူစေဖို့ စာရွက်စာတမ်းတွေကို ရက်စွဲအလိုက် စီစဉ်ပါ။"
       },
       {
         "chinese": "请把资料分类保存，便于日后使用。",
-        "pinyin": "",
+        "pinyin": "Qǐng bǎ zīliào fēnlèi bǎocún, biànyú rìhòu shǐyòng.",
         "english": "Please save the materials by category for convenient future use.",
         "burmese": "နောင်အသုံးပြုရလွယ်ကူစေဖို့ အချက်အလက်တွေကို အမျိုးအစားခွဲပြီး သိမ်းဆည်းပါ။"
       },
       {
         "chinese": "表格设计得很清楚，便于填写。",
-        "pinyin": "",
+        "pinyin": "Biǎogé shèjì de hěn qīngchu, biànyú tiánxiě.",
         "english": "The form is clearly designed and easy to fill in.",
         "burmese": "ဖောင်ကို ရှင်းလင်းစွာ ဒီဇိုင်းလုပ်ထားလို့ ဖြည့်ရလွယ်တယ်။"
       }
