@@ -111,11 +111,11 @@
         "title": "课文 — Text",
         "type": "text",
         "content": [
-          "小华：你好！  小红：你好！\n小强、小红：老师好！\n老师：同学们好！\n小红：谢谢！  老师：不客气！\n小华、小红：老师，再见！  老师：再见！\nXiǎohuá: Nǐ hǎo!  Xiǎohóng: Nǐ hǎo!\nXiǎoqiáng, Xiǎohóng: Lǎoshī hǎo!\nLǎoshī: Tóngxuémen hǎo!\nXiǎohóng: Xièxie!  Lǎoshī: Bú kèqi!\nXiǎohuá, Xiǎohóng: Lǎoshī, zàijiàn!  Lǎoshī: Zàijiàn!",
+          "小华：你好！\n小红：你好！\n\n小强、小红：老师好！\n老师：同学们好！\n\n小红：谢谢！\n老师：不客气！\n\n小华、小红：老师，再见！\n老师：再见！\n\nXiǎohuá: Nǐ hǎo!\nXiǎohóng: Nǐ hǎo!\n\nXiǎoqiáng, Xiǎohóng: Lǎoshī hǎo!\nLǎoshī: Tóngxuémen hǎo!\n\nXiǎohóng: Xièxie!\nLǎoshī: Bú kèqi!\n\nXiǎohuá, Xiǎohóng: Lǎoshī, zàijiàn!\nLǎoshī: Zàijiàn!",
           "ENGLISH",
-          "Xiaohua: Hello! Xiaohong: Hello!\nXiaoqiang & Xiaohong: Hello, Teacher! Teacher: Hello, classmates!\nXiaohong: Thank you! Teacher: You're welcome!\nXiaohua & Xiaohong: Goodbye, Teacher! Teacher: Goodbye!",
+          "Xiaohua: Hello!\nXiaohong: Hello!\n\nXiaoqiang & Xiaohong: Hello, Teacher!\nTeacher: Hello, classmates!\n\nXiaohong: Thank you!\nTeacher: You're welcome!\n\nXiaohua & Xiaohong: Goodbye, Teacher!\nTeacher: Goodbye!",
           "မြန်မာဘာသာ (BURMESE)",
-          "ရှောင်ဟွာ - မင်္ဂလာပါ! ရှောင်ဟုန် - မင်္ဂလာပါ!\nရှောင်ချန်၊ ရှောင်ဟုန် - ဆရာမ မင်္ဂလာပါ! ဆရာမ - ကျောင်းသားများ မင်္ဂလာပါ!\nရှောင်ဟုန် - ကျေးဇူးတင်ပါတယ်! ဆရာမ - ရပါတယ်!\nရှောင်ဟွာ၊ ရှောင်ဟုန် - ဆရာမ နှုတ်ဆက်ပါတယ်! ဆရာမ - နှုတ်ဆက်ပါတယ်!",
+          "ရှောင်ဟွာ - မင်္ဂလာပါ!\nရှောင်ဟုန် - မင်္ဂလာပါ!\n\nရှောင်ချန်၊ ရှောင်ဟုန် - ဆရာမ မင်္ဂလာပါ!\nဆရာမ - ကျောင်းသားများ မင်္ဂလာပါ!\n\nရှောင်ဟုန် - ကျေးဇူးတင်ပါတယ်!\nဆရာမ - ရပါတယ်!\n\nရှောင်ဟွာ၊ ရှောင်ဟုန် - ဆရာမ နှုတ်ဆက်ပါတယ်!\nဆရာမ - နှုတ်ဆက်ပါတယ်!",
           "5 / 99"
         ]
       },
