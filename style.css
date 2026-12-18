@@ -341,7 +341,7 @@ footer{max-width:1440px;margin:auto;padding:30px max(8%,calc((100% - 1180px)/2))
 
 /* PSLE level dropdown in the main navigation */
 .nav-psle-menu{position:relative;display:flex;align-items:center}
-.nav-psle-menu .nav-course-trigger{font-size:12px;color:#514c47;display:flex;align-items:center;gap:5px}
+.nav-psle-menu .nav-course-trigger{color:#514c47;display:flex;align-items:center;gap:5px}
 .nav-psle-menu .nav-course-dropdown{display:none;position:absolute;top:100%;left:-16px;min-width:150px;padding:9px;background:#fff;border:1px solid var(--line);border-radius:5px;box-shadow:0 14px 35px rgba(35,25,15,.12);z-index:30}
 .nav-psle-menu:hover .nav-course-dropdown,.nav-psle-menu:focus-within .nav-course-dropdown,.nav-psle-menu.is-open .nav-course-dropdown{display:grid}
 .nav-psle-menu .nav-course-dropdown a{padding:11px 12px;font-size:12px;color:#514c47;border-radius:3px;white-space:nowrap}
