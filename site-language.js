@@ -85,14 +85,19 @@ Object.assign(burmeseTranslations,{
 });
 const svgFlag=svg=>'data:image/svg+xml;charset=UTF-8,'+encodeURIComponent(svg);
 const flags={
- en:['https://flagcdn.com/w40/gb.png','United Kingdom flag'],
- my:['https://flagcdn.com/w40/mm.png','Myanmar flag'],
- zh:['https://flagcdn.com/w40/cn.png','China flag']
+ en:[svgFlag('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 60 40"><rect width="60" height="40" fill="#012169"/><path d="M0 0 60 40M60 0 0 40" stroke="#fff" stroke-width="10"/><path d="M0 0 60 40M60 0 0 40" stroke="#C8102E" stroke-width="4"/><path d="M30 0v40M0 20h60" stroke="#fff" stroke-width="16"/><path d="M30 0v40M0 20h60" stroke="#C8102E" stroke-width="8"/></svg>'),'United Kingdom flag'],
+ my:[svgFlag('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 60 40"><path fill="#FECB00" d="M0 0h60v13.33H0z"/><path fill="#34B233" d="M0 13.33h60v13.34H0z"/><path fill="#EA2839" d="M0 26.67h60V40H0z"/><path fill="#fff" d="m30 7 3.2 9.2 9.8.2-7.8 5.7 2.9 9.3-8.1-5.5-8.1 5.5 2.9-9.3-7.8-5.7 9.8-.2z"/></svg>'),'Myanmar flag'],
+ zh:[svgFlag('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 60 40"><rect width="60" height="40" fill="#DE2910"/><path fill="#FFDE00" d="m12 5 2.2 6.2 6.6.1-5.2 3.8 2 6.2-5.6-3.7-5.6 3.7 2-6.2-5.2-3.8 6.6-.1z"/></svg>'),'China flag']
 };
 function updateLanguageFlag(lang){
  const flag=document.getElementById('languageFlag');
  const entry=flags[lang]||flags.en;
- if(flag){flag.src=entry[0];flag.alt=entry[1];flag.dataset.language=lang;}
+ if(!flag)return;
+ flag.setAttribute('src',entry[0]);
+ flag.setAttribute('alt',entry[1]);
+ flag.dataset.language=lang;
+ flag.style.visibility='visible';
+ flag.style.opacity='1';
 }
 let current='en',observer=null;
 function translateText(text,lang){const value=translations[text];if(value&&typeof value==='object')return value[lang]||value.en||text;if(value&&lang==='zh')return value;if(lang==='my')return burmeseTranslations[text]||text;return text;}
@@ -106,6 +111,15 @@ function applyAttributes(lang){
   ['placeholder','aria-label','title','alt'].forEach(attr=>{if(!el.hasAttribute(attr))return;const original=el.dataset['original'+attr]||el.getAttribute(attr);el.dataset['original'+attr]=original;const translated=translateText(original,lang);el.setAttribute(attr,translated);});
  });
 }
+function syncSelectedLanguage(event){
+ const select=event.target;
+ if(!select||select.id!=='pageLanguage')return;
+ const lang=labels[select.value]?select.value:'en';
+ updateLanguageFlag(lang);
+ apply(lang);
+}
+document.addEventListener('input',syncSelectedLanguage,true);
+document.addEventListener('change',syncSelectedLanguage,true);
 function apply(lang){
  if(!labels[lang])lang='en';current=lang;
  try{localStorage.setItem('xiaolinSiteLanguage',lang);}catch(e){}
@@ -134,7 +148,7 @@ const init=()=>{
   const select=document.getElementById('pageLanguage');
   const saved=(()=>{try{return localStorage.getItem('xiaolinSiteLanguage')||'en';}catch(e){return 'en';}})();
   apply(saved);
-  if(select&&!select.dataset.languageReady){select.dataset.languageReady='1';const syncLanguage=()=>{const lang=labels[select.value]?select.value:'en';updateLanguageFlag(lang);apply(lang);};select.addEventListener('input',syncLanguage);select.addEventListener('change',syncLanguage);}
+  if(select)select.dataset.languageReady='1';
   const menuButton=document.getElementById('menuToggle'),mainNav=document.getElementById('mainNav');
   if(menuButton&&mainNav&&!menuButton.dataset.menuReady){
    menuButton.dataset.menuReady='1';
