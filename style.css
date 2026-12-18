@@ -1196,3 +1196,137 @@ table { max-width: 100%; }
 @media (min-width: 2560px) {
   footer { grid-template-columns: minmax(240px, 1fr) minmax(260px, 1fr) minmax(480px, 2fr); }
 }
+
+
+/* Site-wide ultra-wide container system: keep every panel readable and inside its grid */
+:root {
+  --site-wide-rail: 1800px;
+  --site-wide-gutter: clamp(28px, 4.8vw, 112px);
+}
+*, *::before, *::after { box-sizing: border-box; }
+html, body { width: 100%; max-width: 100%; }
+body { overflow-x: clip; }
+main, #app, .app, .page, .page-shell, .page-container,
+.container, .content-container, .content-wrap, .content-inner,
+.section-inner, .inner-wrap, .main-content {
+  min-width: 0;
+  max-width: 100%;
+}
+img, video, iframe, svg, canvas { max-width: 100%; }
+button, input, select, textarea { max-width: 100%; }
+:is(.course-grid,.membership-grid,.learning-card-grid,.learning-path-grid,
+    .site-guide-grid,.social-grid,.quiz-types,.answers,.vocab-level-counts,
+    .classroom-layout,.hanyu-grid,.story-grid,.idiom-grid) {
+  min-width: 0;
+}
+:is(.course-grid,.membership-grid,.learning-card-grid,.learning-path-grid,
+    .site-guide-grid,.social-grid,.quiz-types,.answers,.vocab-level-counts,
+    .classroom-layout,.hanyu-grid,.story-grid,.idiom-grid) > * {
+  min-width: 0;
+  max-width: 100%;
+}
+:is(.course-card,.membership-card,.learning-path-card,.idiom-card,
+    .social-card,.quiz-box,.progress-summary,.lesson-workspace,
+    .curriculum-panel,.classroom-main,.discussion-panel) {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+:is(.course-card,.membership-card,.learning-path-card,.idiom-card) img,
+:is(.course-card,.membership-card,.learning-path-card,.idiom-card) iframe {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+table { max-width: 100%; }
+pre, code { max-width: 100%; overflow-wrap: anywhere; }
+@media (min-width: 1440px) {
+  /* Standardize full-width section bands and use a centered inner reading rail. */
+  main > section,
+  body > section {
+    min-width: 0;
+  }
+  .section, .vocab-section, .quiz-section, .learning-content,
+  .membership-section, .learning-hero, .navigation-guide,
+  .learning-guide, .social-section, .closing-cta,
+  .account-section, .mandarin-corner-section {
+    width: 100%;
+    max-width: none;
+    margin-left: 0;
+    margin-right: 0;
+    padding-left: var(--site-wide-gutter);
+    padding-right: var(--site-wide-gutter);
+  }
+  .section > *, .vocab-section > *, .quiz-section > *,
+  .learning-content > *, .membership-section > *,
+  .learning-hero > *, .navigation-guide > *,
+  .learning-guide > *, .social-section > *,
+  .closing-cta > *, .account-section > *,
+  .mandarin-corner-section > * {
+    min-width: 0;
+    max-width: var(--site-wide-rail);
+    margin-left: auto;
+    margin-right: auto;
+  }
+  /* Two-column sections retain a single grid rail rather than shrinking their boxes. */
+  .channel-intro.section {
+    display: grid;
+    grid-template-columns: minmax(0, 1.05fr) minmax(0, .95fr);
+    gap: clamp(36px, 3.5vw, 76px);
+  }
+  .channel-intro.section > * { width: 100%; }
+  .hero {
+    width: 100%;
+    max-width: var(--site-wide-rail);
+    margin-left: auto;
+    margin-right: auto;
+    padding-left: clamp(48px, 5vw, 100px);
+    padding-right: clamp(48px, 5vw, 100px);
+    grid-template-columns: minmax(0, 1.05fr) minmax(0, .95fr);
+  }
+  .hero > *, .video-section > *, .mandarin-corner-inner > * { min-width: 0; }
+  .course-grid, .membership-grid, .learning-card-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  .learning-path-grid, .site-guide-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .quiz-section {
+    display: grid;
+    grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr);
+    gap: clamp(40px, 4vw, 88px);
+  }
+  .quiz-section > * { width: 100%; }
+  .vocab-section > * { width: 100%; }
+  .social-inner { width: 100%; }
+  .mandarin-corner-inner {
+    width: 100%;
+    max-width: var(--site-wide-rail);
+    margin-inline: auto;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: clamp(36px, 4vw, 84px);
+    align-items: center;
+  }
+  .mandarin-corner-inner > * { width: 100%; }
+  .site-header {
+    width: 100%;
+    padding-left: max(32px, calc((100% - 1880px) / 2));
+    padding-right: max(32px, calc((100% - 1880px) / 2));
+  }
+  .footer-links { min-width: 0; }
+}
+@media (min-width: 1920px) {
+  :root { --site-wide-rail: 1880px; }
+  .course-grid, .membership-grid, .learning-card-grid { gap: clamp(20px, 1.4vw, 30px); }
+  .course-card, .membership-card, .learning-path-card { min-height: 0; }
+  .section-heading { gap: 36px; }
+  .section-heading > *, .quiz-intro, .quiz-box { min-width: 0; }
+  .vocab-table-wrap { width: 100%; }
+}
+@media (min-width: 2560px) {
+  :root { --site-wide-rail: 1960px; --site-wide-gutter: max(5vw, calc((100% - 1960px) / 2)); }
+  .hero { max-width: 1960px; }
+}
+@media (min-width: 1440px) and (max-width: 1919px) {
+  .learning-path-grid, .site-guide-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
