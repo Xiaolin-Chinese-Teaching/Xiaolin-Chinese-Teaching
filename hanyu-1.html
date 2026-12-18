@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Hanyu 1, Book 1: study all 15 lessons with vocabulary, text, grammar, writing, culture and exercises."><meta name="theme-color" content="#982b2d"><title>Hanyu 1 · Book 1 Lessons | Xiaolin Chinese Teaching">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Noto+Sans+SC:wght@400;500;600;700;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="style.css?v=hanyu-book1-visible-lessons-20261218">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Noto+Sans+SC:wght@400;500;600;700;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="style.css?v=hanyu-book1-visible-lessons-failsafe-20261218">
 <style>
 .hanyu-lesson-hero{padding:50px 6% 28px;background:linear-gradient(135deg,#fbf5ee,#fff)}
 .hanyu-lesson-inner,.hanyu-lesson-list{max-width:1180px;margin:auto}
@@ -25,6 +25,15 @@
 .hanyu-speak:hover{background:#fbf5ee}
 @media(max-width:760px){.hanyu-sections{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:500px){.hanyu-sections{grid-template-columns:1fr}.hanyu-lesson-toggle{padding:16px}.lesson-name{font-size:16px}}
+
+/* Keep the Hanyu lesson directory visible even if shared site styles fail. */
+#hanyuLessons{display:block!important;visibility:visible!important;opacity:1!important;min-height:200px!important}
+#hanyuLessons .hanyu-lesson-card{display:block!important;visibility:visible!important;opacity:1!important;margin:0 0 14px!important;background:#fff!important;border:1px solid #eadfd4!important;border-radius:12px!important;overflow:visible!important}
+#hanyuLessons .hanyu-lesson-toggle{display:flex!important;visibility:visible!important;width:100%!important;min-height:68px!important;color:#302825!important;background:#fff!important}
+#hanyuLessons .hanyu-lesson-content[hidden]{display:none!important}
+#hanyuLessons .hanyu-lesson-card.open .hanyu-lesson-content{display:block!important;visibility:visible!important}
+#hanyuLessons .lesson-index,#hanyuLessons .lesson-name{display:block!important;visibility:visible!important;color:#302825!important}
+#hanyuLessons .lesson-index{color:#a9322c!important}
 </style></head><body>
 <div class="announcement"><span>欢迎来到 Xiaolin Chinese Teaching</span><span>Learn Chinese step by step · 一步一步，学好中文</span></div>
 <header class="site-header"><a class="brand" href="index.html"><span class="brand-mark">林</span><span><strong>Xiaolin</strong><small>CHINESE TEACHING</small></span></a><button class="menu-toggle" id="menuToggle" aria-label="Open navigation">☰</button><nav id="mainNav"><a href="index.html">Home</a><div class="nav-course-menu"><a class="nav-course-trigger" href="courses.html">Courses <span aria-hidden="true">⌄</span></a><div class="nav-course-dropdown"><a class="course-category-link" href="courses.html?category=hsk">HSK</a><a class="course-category-link" href="hanyu.html">Hanyu</a><a class="course-category-link" href="courses.html?category=developing-chinese">Developing Chinese</a><a class="course-category-link" href="courses.html?category=psle">PSLE</a><a class="course-category-link" href="courses.html?category=all">All courses</a></div></div><a href="vocabulary.html">Vocabulary</a><a href="practice.html">Practice</a><div class="nav-course-menu nav-psle-menu"><a class="nav-course-trigger" href="psle.html" aria-haspopup="true" aria-expanded="false">PSLE <span aria-hidden="true">⌄</span></a><div class="nav-course-dropdown" aria-label="Select primary level"><a href="psle.html?level=p1">P1</a><a href="psle.html?level=p2">P2</a><a href="psle.html?level=p3">P3</a><a href="psle.html?level=p4">P4</a><a href="psle.html?level=p5">P5</a><a href="psle.html?level=p6">P6</a></div></div><a href="story.html">Story</a><a href="idiom.html">Idiom</a><a href="membership.html">Membership</a></nav><div class="header-actions"><a class="login-link" href="index.html#student-account">Student login</a><a class="header-cta" href="hanyu.html">Hanyu courses <span>↗</span></a><div class="language-picker"><img id="languageFlag" class="language-flag" src="https://flagcdn.com/w40/gb.png" alt="United Kingdom flag"><select id="pageLanguage" aria-label="Select language"><option value="en">English</option><option value="my">မြန်မာ</option><option value="zh">中文</option></select></div></div></header>
