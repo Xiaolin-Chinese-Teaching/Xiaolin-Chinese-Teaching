@@ -96,7 +96,7 @@
         ]
       },
       {
-        "title": "语法 — Grammar and examples",
+        "title": "语法 — Grammar",
         "type": "text",
         "content": [
           "我的一天 · My Day (Unit 2 Review)",
@@ -118,7 +118,7 @@
         ]
       },
       {
-        "title": "写汉字 — Character writing",
+        "title": "写汉字 — Character Writing",
         "type": "text",
         "content": [
           "我的一天 · My Day (Unit 2 Review)",
@@ -150,7 +150,7 @@
         ]
       },
       {
-        "title": "文化 — Culture and notes",
+        "title": "文化 — Culture",
         "type": "text",
         "content": [
           "我的一天 · My Day (Unit 2 Review)",
@@ -164,7 +164,7 @@
         ]
       },
       {
-        "title": "综合练习 — Comprehensive exercises",
+        "title": "综合练习 — Comprehensive Exercises",
         "type": "text",
         "content": [
           "我的一天 · My Day (Unit 2 Review)",
@@ -290,10 +290,9 @@
         ]
       },
       {
-        "title": "语法 — Grammar and examples",
+        "title": "语法 — Grammar",
         "type": "text",
         "content": [
-          "这是我的书 · This Is My Book",
           "Key Grammar Points & Example Sentences",
           "1",
           "Possessive Phrase: Owner + 的 + Item",
@@ -312,10 +311,9 @@
         ]
       },
       {
-        "title": "写汉字 — Character writing",
+        "title": "写汉字 — Character Writing",
         "type": "text",
         "content": [
-          "这是我的书 · This Is My Book",
           "Target Strokes (本课笔画): ㇌ 横撇弯钩 — Horizontal-sweep-hook | ㇋ 横折折撇 — Double-turn sweep | ㇉ 竖折折钩 — Vertical-double-turn hook",
           "那",
           "nà",
@@ -347,10 +345,9 @@
         ]
       },
       {
-        "title": "文化 — Culture and notes",
+        "title": "文化 — Culture",
         "type": "text",
         "content": [
-          "这是我的书 · This Is My Book",
           "Possessive Structure 的",
           "Owner + 的 + Item: 我的书 (my book), 小强的笔 (Xiaoqiang's pen). The question 谁的 (whose) sits in the exact same spot as the owner!",
           "这 (near) vs 那 (far)",
@@ -361,11 +358,9 @@
         ]
       },
       {
-        "title": "综合练习 — Comprehensive exercises",
+        "title": "综合练习 — Comprehensive Exercises",
         "type": "text",
         "content": [
-          "这是我的书 · This Is My Book",
-          "Comprehensive Exercises · 综合练习",
           "1. Pinyin Reading (练一练一)",
           "Read aloud: shūbāo, shūbào, běnzi, bēizi, gāngbǐ, qiānbǐ, shuí de, wǒ de.",
           "2. Listen & Choose (测一测一)",
@@ -487,10 +482,9 @@
         ]
       },
       {
-        "title": "语法 — Grammar and examples",
+        "title": "语法 — Grammar",
         "type": "text",
         "content": [
-          "我有两本书 · I Have Two Books",
           "Key Grammar Points & Example Sentences",
           "1",
           "Number + Measure Word + Noun",
@@ -509,10 +503,9 @@
         ]
       },
       {
-        "title": "写汉字 — Character writing",
+        "title": "写汉字 — Character Writing",
         "type": "text",
         "content": [
-          "我有两本书 · I Have Two Books",
           "Target Strokes (本课笔画): ㇄ 竖弯 (shùwān) — Vertical-curve (no hook) | ∟ 竖折 (shùzhé) — Vertical-horizontal turn",
           "四",
           "sì",
@@ -544,10 +537,9 @@
         ]
       },
       {
-        "title": "文化 — Culture and notes",
+        "title": "文化 — Culture",
         "type": "text",
         "content": [
-          "我有两本书 · I Have Two Books",
           "两 vs 二 Before Measure Words",
           "Always use 两 (not 二) directly before a measure word for quantity: 两本书 ✓ (二本书 ×), 两个弟弟 ✓. Use 二 in counting/multi-digit numbers (二十二).",
           "Chinese Measure Words (量词)",
@@ -558,11 +550,9 @@
         ]
       },
       {
-        "title": "综合练习 — Comprehensive exercises",
+        "title": "综合练习 — Comprehensive Exercises",
         "type": "text",
         "content": [
-          "我有两本书 · I Have Two Books",
-          "Comprehensive Exercises · 综合练习",
           "1. Pinyin Reading (练一练一)",
           "Read aloud: yí gè běnzi, yí gè shūbāo, liǎng běn shū, liǎng zhī bǐ, jǐ běn shū, jǐ zhī bǐ.",
           "2. Listen & Choose Pinyin (测一测一)",
