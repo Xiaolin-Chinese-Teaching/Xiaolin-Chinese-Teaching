@@ -1010,3 +1010,92 @@ footer > span {
 .vocab-count-summary{margin:8px 0 14px;color:#6c6060;font-size:13px}
 @media(max-width:760px){.vocab-level-counts{grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}.vocab-count-card{padding:10px 6px}.vocab-count-card b{font-size:20px}}
 @media(max-width:420px){.vocab-level-counts{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+
+/* Ultra-wide curved monitors and large-screen TV refinement */
+:root {
+  --wide-content-width: 1760px;
+  --wide-header-width: 1840px;
+}
+@media (min-width: 1440px) {
+  .site-header {
+    width: 100%;
+    padding-left: max(4vw, calc((100% - var(--wide-header-width)) / 2));
+    padding-right: max(4vw, calc((100% - var(--wide-header-width)) / 2));
+  }
+  .hero, .section, .vocab-section, .quiz-section,
+  .learning-content, .membership-section, .learning-hero,
+  .channel-intro, .mandarin-corner-section, .social-section,
+  .closing-cta, .account-section, .trust-strip {
+    padding-left: max(5vw, calc((100% - var(--wide-content-width)) / 2));
+    padding-right: max(5vw, calc((100% - var(--wide-content-width)) / 2));
+  }
+  .hero { max-width: 100%; }
+  .hero-copy, .channel-intro-copy, .mandarin-corner-copy {
+    max-width: 760px;
+  }
+  .hero-art { max-width: 660px; }
+  .channel-intro, .mandarin-corner-inner {
+    max-width: var(--wide-content-width);
+    margin-left: auto;
+    margin-right: auto;
+  }
+  .section-heading > p { max-width: 440px; }
+  .site-guide-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .learning-path-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .course-grid, .membership-grid, .learning-card-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+@media (min-width: 1920px) {
+  html { font-size: clamp(18px, .72vw, 21px); }
+  body { line-height: 1.55; }
+  .site-header { min-height: 92px; }
+  .brand-mark { width: 48px; height: 48px; }
+  .brand strong { font-size: 1.12rem; }
+  .brand small { font-size: .62rem; }
+  .site-header nav { gap: clamp(20px, 1.55vw, 34px); }
+  .site-header nav a, .nav-course-trigger { font-size: .82rem; }
+  .header-cta, .login-link { font-size: .8rem; }
+  .hero {
+    min-height: min(760px, 72vh);
+    padding-top: clamp(88px, 6vw, 132px);
+    padding-bottom: clamp(88px, 6vw, 132px);
+    gap: clamp(56px, 5vw, 110px);
+  }
+  .hero h1 { font-size: clamp(68px, 4.1vw, 92px); }
+  .hero-lead, .channel-intro-copy p { font-size: 1rem; }
+  .hero-art { height: clamp(420px, 26vw, 560px); }
+  .section, .vocab-section, .quiz-section, .learning-content,
+  .membership-section, .learning-hero {
+    padding-top: clamp(92px, 5vw, 124px);
+    padding-bottom: clamp(92px, 5vw, 124px);
+  }
+  .section-heading h2, .video-copy h2 { font-size: clamp(42px, 2.6vw, 58px); }
+  .course-card, .learning-path-card { padding: clamp(26px, 1.8vw, 38px); }
+  .course-card h3, .learning-path-card h3 { font-size: 1.45rem; }
+  .course-card p, .learning-path-card p, .learning-path-card li {
+    font-size: .88rem;
+    line-height: 1.8;
+  }
+  button, .button, input, select, textarea { font-size: .88rem; }
+  button, .button, input, select { min-height: 48px; }
+  .trust-strip { padding-top: 34px; padding-bottom: 34px; }
+  .trust-strip strong { font-size: .95rem; }
+  .trust-strip span { font-size: .75rem; }
+}
+@media (min-width: 2560px) {
+  :root { --wide-content-width: 1880px; --wide-header-width: 1960px; }
+  html { font-size: 21px; }
+  .site-header { min-height: 100px; }
+  .hero h1 { font-size: 96px; }
+  .hero-art { height: 590px; }
+}
+/* Avoid horizontal overflow on unusual monitor ratios and TV browsers */
+html, body { max-width: 100%; }
+body { overflow-x: clip; }
+main, section, header, footer, nav, article, .section, .hero {
+  min-width: 0;
+}
+img, video, iframe, canvas, svg { max-width: 100%; }
+table { max-width: 100%; }
