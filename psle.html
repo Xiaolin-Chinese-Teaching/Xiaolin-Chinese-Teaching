@@ -4,7 +4,7 @@
 <meta name="theme-color" content="#982b2d"><title>PSLE Chinese Preparation | Xiaolin Chinese Teaching</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Noto+Sans+SC:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=responsive-wide-tv-20261218">
+<link rel="stylesheet" href="style.css?v=psle-ultrawide-containers-20261219">
 <style>
 [hidden]{display:none!important}
 
@@ -35,6 +35,67 @@
 @keyframes pslePandaFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-9px)}}
 @media(max-width:680px){.psle-coming-soon{margin:8px 4% 55px;min-height:330px;padding:38px 20px;flex-direction:column;gap:18px}.psle-coming-panda{font-size:88px}}
 @media(prefers-reduced-motion:reduce){.psle-coming-panda{animation:none}}
+
+/* PSLE page: dedicated wide-screen layout overrides */
+@media (min-width: 1200px) {
+  main { width:100%; max-width:none; min-width:0; }
+  .psle-intro,.psle-level-picker,.psle-grid,.p6-practice,
+  .psle-subpage,.psle-coming-soon {
+    width: min(100% - 80px, 1840px);
+    max-width:1840px;
+    margin-left:auto;
+    margin-right:auto;
+  }
+  .psle-intro { padding: clamp(46px,3vw,72px) clamp(24px,2vw,40px) 28px; }
+  .psle-level-picker { padding:0 clamp(24px,2vw,40px) 28px; }
+  .psle-grid {
+    padding: 12px clamp(24px,2vw,40px) 82px;
+    grid-template-columns:repeat(3,minmax(0,1fr));
+    gap:clamp(18px,1.4vw,28px);
+  }
+  .psle-module { min-height:220px; padding:clamp(22px,1.5vw,32px); }
+  .psle-module h2 { font-size:clamp(20px,1.25vw,26px); }
+  .psle-module p { font-size:clamp(12px,.75vw,15px); }
+  .psle-module .module-status { font-size:clamp(11px,.68vw,13px); }
+  .psle-subpage { padding:42px clamp(24px,2vw,40px) 82px; }
+  .set-grid { grid-template-columns:repeat(3,minmax(0,1fr)); gap:clamp(16px,1.2vw,24px); }
+  .set-card { min-height:180px; padding:clamp(22px,1.4vw,30px); }
+  .p6-practice { margin-top:-38px; padding:clamp(30px,2vw,48px); }
+  .practice-heading { align-items:center; }
+  #practiceContent { min-width:0; max-width:1500px; margin:0 auto; }
+  .activity-card { min-width:0; padding:clamp(22px,1.5vw,34px); }
+  .passage,.writing-area,.picture-prompt { max-width:100%; }
+  .picture-prompt svg { max-height: min(58vh,680px); }
+  .psle-coming-soon { min-height:420px; padding:clamp(48px,4vw,80px); }
+}
+@media (min-width: 1800px) {
+  .psle-grid { grid-template-columns:repeat(3,minmax(0,1fr)); }
+  .set-grid { grid-template-columns:repeat(4,minmax(0,1fr)); }
+  .p6-practice { max-width:1880px; }
+}
+@media (min-width: 2560px) {
+  .psle-intro,.psle-level-picker,.psle-grid,.p6-practice,
+  .psle-subpage,.psle-coming-soon { width:min(100% - 120px,1960px);max-width:1960px; }
+}
+@media (min-width: 701px) and (max-width: 1199px) {
+  .psle-intro,.psle-level-picker,.psle-grid,.p6-practice,
+  .psle-subpage,.psle-coming-soon { width:calc(100% - 48px); }
+  .psle-grid { grid-template-columns:repeat(3,minmax(0,1fr)); }
+  .set-grid { grid-template-columns:repeat(2,minmax(0,1fr)); }
+}
+@media (max-width:700px) {
+  .psle-intro,.psle-level-picker,.psle-grid,.p6-practice,
+  .psle-subpage,.psle-coming-soon { width:100%; max-width:none; }
+  .psle-grid { padding-left:18px; padding-right:18px; }
+  .p6-practice { border-radius:12px; }
+  .practice-heading { flex-direction:column; }
+  .practice-heading > div:last-child { width:100%; }
+  .practice-heading button { flex:1 1 auto; }
+  .activity-card { min-width:0; padding:15px; }
+  .option-list label { min-width:0; overflow-wrap:anywhere; }
+  .writing-area { box-sizing:border-box; }
+}
+
 </style></head><body>
 <div class="announcement"><span>欢迎来到 Xiaolin Chinese Teaching</span><span>Learn Chinese step by step · 一步一步，学好中文</span></div>
 <header class="site-header"><a class="brand" href="index.html"><span class="brand-mark">林</span><span><strong>Xiaolin</strong><small>CHINESE TEACHING</small></span></a>
