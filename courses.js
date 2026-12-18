@@ -18,6 +18,7 @@ let currentCourse=null;
 function isComplete(id){return completed.includes(id);}
 
 const categoryParam=new URLSearchParams(location.search).get('category')||'all';
+if(categoryParam==='hanyu'){location.replace('hanyu.html');}
 const comingSoonCategories={
  hanyu:{title:'Hanyu',subtitle:'A thoughtful Chinese learning journey is on its way.'},
  'developing-chinese':{title:'Developing Chinese',subtitle:'We are preparing a structured programme to support your next step in Chinese.'},
