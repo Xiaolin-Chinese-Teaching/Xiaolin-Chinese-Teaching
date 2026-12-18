@@ -1349,3 +1349,16 @@ footer>span{grid-column:1/-1;width:100%;min-width:0;justify-self:stretch;text-al
 @media(max-width:1100px){footer{grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);padding:34px var(--layout-gutter)!important;gap:18px 28px}footer .footer-links,footer>span{grid-column:1/-1}footer .footer-links{justify-content:flex-start}footer>span{text-align:left}}
 @media(max-width:760px){footer{grid-template-columns:minmax(0,1fr);align-items:start;padding:30px var(--layout-gutter)!important;gap:16px}footer .footer-brand,footer p,footer .footer-links,footer>span{grid-column:1;justify-self:start;width:100%;max-width:100%;text-align:left}footer .footer-links{justify-content:flex-start;gap:10px 18px}footer .footer-links a{display:inline-flex;align-items:center;min-height:40px}footer>span{padding-top:12px}}
 @media(min-width:2560px){:root{--layout-rail:1960px}}
+
+
+/* Keep the PSLE dropdown trigger visually consistent with the other top-level navigation links. */
+.site-header nav .nav-psle-menu > .nav-course-trigger {
+  font-family: inherit;
+  font-weight: 600;
+  color: #504943;
+  line-height: inherit;
+}
+.site-header nav .nav-psle-menu > .nav-course-trigger:hover,
+.site-header nav .nav-psle-menu > .nav-course-trigger:focus-visible {
+  color: var(--red);
+}
