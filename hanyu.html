@@ -9,15 +9,15 @@
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Noto+Sans+SC:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css?v=global-container-footer-20261219">
 <style>
-.hanyu-hero{padding:64px 6% 34px;background:linear-gradient(135deg,#fbf5ee,#fff 60%,#f5e9df)}
-.hanyu-hero-inner,.hanyu-grid-wrap{max-width:1180px;margin:auto}
+.hanyu-hero{padding:64px clamp(28px,4.5vw,96px) 34px;background:linear-gradient(135deg,#fbf5ee,#fff 60%,#f5e9df)}
+.hanyu-hero-inner,.hanyu-grid-wrap{width:100%;max-width:1880px;margin:auto}
 .hanyu-hero h1{font-size:clamp(36px,5vw,58px);margin:12px 0;color:#302825;letter-spacing:-.04em}
 .hanyu-hero p{max-width:690px;color:#74695f;line-height:1.8}
-.hanyu-grid-wrap{padding:42px 6% 76px}
-.hanyu-course-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.hanyu-grid-wrap{padding:42px clamp(28px,4.5vw,96px) 76px}
+.hanyu-course-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,1.6vw,32px)}
 .hanyu-course-card{display:flex;flex-direction:column;min-height:215px;padding:23px;background:#fff;border:1px solid #eadfd4;border-radius:15px;box-shadow:0 8px 24px rgba(52,35,22,.045);text-decoration:none;transition:transform .2s,box-shadow .2s}
 .hanyu-course-card{padding:0;overflow:hidden;min-height:0}
-.hanyu-course-card .course-cover{height:178px;position:relative;display:flex;align-items:center;justify-content:center;overflow:hidden;background:linear-gradient(135deg,#f4e5c9,#fff8e9)}
+.hanyu-course-card .course-cover{height:clamp(220px,15vw,330px);position:relative;display:flex;align-items:center;justify-content:center;overflow:hidden;background:linear-gradient(135deg,#f4e5c9,#fff8e9)}
 .hanyu-course-card .course-cover img{width:100%;height:100%;display:block;object-fit:cover;object-position:center}
 .hanyu-course-card .course-cover-placeholder{width:100%;height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;background:linear-gradient(135deg,#f5e8d8,#fffaf4);color:#982b2d}
 .hanyu-course-card:nth-child(3n+2) .course-cover-placeholder{background:linear-gradient(135deg,#dceeed,#f4fbfa);color:#246a73}
@@ -40,6 +40,8 @@
 .hanyu-course-card.soon{background:#fcfaf8}
 .hanyu-course-card.soon .card-foot b{color:#87796e}
 .hanyu-note{margin:24px 0 0;color:#87796e;font-size:12px;line-height:1.7}
+@media(min-width:1920px){.hanyu-hero-inner,.hanyu-grid-wrap{max-width:2040px}.hanyu-course-card .course-cover{height:clamp(300px,14vw,380px)}}
+@media(min-width:2560px){.hanyu-hero-inner,.hanyu-grid-wrap{max-width:2160px}.hanyu-course-card .course-cover{height:390px}}
 @media(max-width:820px){.hanyu-course-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:560px){.hanyu-course-grid{grid-template-columns:1fr}.hanyu-hero{padding-top:44px}.hanyu-grid-wrap{padding-top:30px}}
 </style>
