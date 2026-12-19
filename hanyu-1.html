@@ -144,7 +144,7 @@ function buildSentenceReadingItems(){
  const raw=String(textSection?.content?.[0]||'');
  const chineseLines=raw.split(/\r?\n/).filter(line=>/[\u3400-\u9fff]/.test(line)&&!/^[A-Za-z\s:,.!?'-]+$/.test(line));
  const chineseText=chineseLines.join(' ').replace(/(?:小华|小红|小强|老师|爸爸|妈妈|学生|叔叔|医生)\s*[：:]\s*/g,'');
- const sentences=(chineseText.match(/[^。！？!?]+[。！？!?]?/g)||[])
+ const sentences=(chineseText.match(/[^，,。！？!?]+[，,。！？!?]?/g)||[])
   .map(x=>x.trim()).filter(x=>/[\u3400-\u9fff]/.test(x));
  return [...new Set(sentences)].slice(0,8).map(hanzi=>({hanzi,pinyin:''}));
 }
