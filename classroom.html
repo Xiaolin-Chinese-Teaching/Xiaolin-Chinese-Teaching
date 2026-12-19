@@ -91,9 +91,42 @@ const courseId=new URLSearchParams(location.search).get('course')||'hsk1';
 let course=courseData.find(x=>x.id===courseId)||courseData[0];
 const notesKey='xiaolinClassroomNotes:'+course.id;
 let selectedVideoIndex=1;
-function renderCourse(){document.title=course.title+' | Xiaolin Classroom';document.getElementById('classroomHeading').textContent=course.title;document.getElementById('lessonTitle').textContent=course.title;document.getElementById('lessonDescription').textContent=course.desc+(course.playlist?' · '+course.count+' videos in this playlist.':' · Search results are provided by YouTube.');const player=document.getElementById('coursePlayer');if(course.playlist){player.src='https://www.youtube-nocookie.com/embed/videoseries?list='+course.playlist+'&index='+selectedVideoIndex;}else{player.src='https://www.youtube-nocookie.com/embed?listType=search&list='+encodeURIComponent('Xiaolin Chinese Teaching '+course.query);}const nextButton=document.getElementById('nextLesson');nextButton.hidden=!course.playlist||selectedVideoIndex>=course.count;document.getElementById('curriculumList').innerHTML=course.playlist?Array.from({length:course.count||1},(_,i)=>'<button class="curriculum-item '+(i+1===selectedVideoIndex?'active':'')+'" data-video="'+(i+1)+'"><strong>Lesson '+(i+1)+'</strong><small>Video '+(i+1)+' in the course playlist</small></button>').join(''):'<p style="padding:12px;font-size:12px;color:#82766d">This course uses YouTube search rather than a fixed lesson playlist.</p>';document.querySelectorAll('[data-video]').forEach(b=>b.addEventListener('click',()=>{selectedVideoIndex=Number(b.dataset.video);renderCourse();}));renderNotes();}
+let youtubePlayer=null;
+let youtubePlayerReady=false;
+function loadSelectedPlaylistVideo(){
+  if(!youtubePlayerReady||!youtubePlayer||!course.playlist)return;
+  // The IFrame Player API uses a zero-based playlist index.
+  youtubePlayer.loadPlaylist({listType:'playlist',list:course.playlist,index:selectedVideoIndex-1});
+}
+function renderCourse(){
+  document.title=course.title+' | Xiaolin Classroom';
+  document.getElementById('classroomHeading').textContent=course.title;
+  document.getElementById('lessonTitle').textContent=course.title+' · Lesson '+selectedVideoIndex;
+  document.getElementById('lessonDescription').textContent=course.desc+(course.playlist?' · Video '+selectedVideoIndex+' of '+course.count+'.':' · Search results are provided by YouTube.');
+  const player=document.getElementById('coursePlayer');
+  if(course.playlist){loadSelectedPlaylistVideo();}
+  else{player.src='https://www.youtube-nocookie.com/embed?listType=search&list='+encodeURIComponent('Xiaolin Chinese Teaching '+course.query);}
+  const nextButton=document.getElementById('nextLesson');
+  nextButton.hidden=!course.playlist||selectedVideoIndex>=course.count;
+  document.getElementById('curriculumList').innerHTML=course.playlist?Array.from({length:course.count||1},(_,i)=>'<button class="curriculum-item '+(i+1===selectedVideoIndex?'active':'')+'" data-video="'+(i+1)+'"><strong>Lesson '+(i+1)+'</strong><small>Video '+(i+1)+' in the course playlist</small></button>').join(''):'<p style="padding:12px;font-size:12px;color:#82766d">This course uses YouTube search rather than a fixed lesson playlist.</p>';
+  document.querySelectorAll('[data-video]').forEach(b=>b.addEventListener('click',()=>{selectedVideoIndex=Number(b.dataset.video);renderCourse();}));
+  renderNotes();
+}
 function renderNotes(){const notes=JSON.parse(localStorage.getItem(notesKey)||'[]');document.getElementById('noteList').innerHTML=notes.map(n=>'<div class="note-item">'+n.text.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]))+'<time>'+new Date(n.time).toLocaleString()+'</time></div>').join('');}
 document.getElementById('nextLesson').addEventListener('click',()=>{if(course.playlist&&selectedVideoIndex<course.count){selectedVideoIndex+=1;renderCourse();}});
 document.getElementById('saveNote').addEventListener('click',()=>{const input=document.getElementById('discussionInput'),value=input.value.trim();if(!value)return;const notes=JSON.parse(localStorage.getItem(notesKey)||'[]');notes.unshift({text:value,time:Date.now()});localStorage.setItem(notesKey,JSON.stringify(notes));input.value='';renderNotes();});
-document.getElementById('menuToggle').addEventListener('click',()=>document.getElementById('mainNav').classList.toggle('open'));document.querySelectorAll('#mainNav a').forEach(a=>a.addEventListener('click',()=>document.getElementById('mainNav').classList.remove('open')));document.getElementById('toggleCurriculum').addEventListener('click',()=>setCurriculumVisible(false));document.getElementById('showCurriculum').addEventListener('click',()=>setCurriculumVisible(true));document.getElementById('year').textContent=new Date().getFullYear();renderCourse();setCurriculumVisible(localStorage.getItem(curriculumPreferenceKey)!=='hide');
+document.getElementById('menuToggle').addEventListener('click',()=>document.getElementById('mainNav').classList.toggle('open'));document.querySelectorAll('#mainNav a').forEach(a=>a.addEventListener('click',()=>document.getElementById('mainNav').classList.remove('open')));document.getElementById('toggleCurriculum').addEventListener('click',()=>setCurriculumVisible(false));document.getElementById('showCurriculum').addEventListener('click',()=>setCurriculumVisible(true));document.getElementById('year').textContent=new Date().getFullYear();
+renderCourse();
+setCurriculumVisible(localStorage.getItem(curriculumPreferenceKey)!=='hide');
+// Use the official YouTube IFrame Player API so selecting a curriculum item
+// loads the exact playlist position instead of relying on an unsupported iframe URL index.
+window.onYouTubeIframeAPIReady=function(){
+  youtubePlayer=new YT.Player('coursePlayer',{
+    events:{onReady:function(){youtubePlayerReady=true;loadSelectedPlaylistVideo();}}
+  });
+};
+const youtubeApiScript=document.createElement('script');
+youtubeApiScript.src='https://www.youtube.com/iframe_api';
+youtubeApiScript.async=true;
+document.head.appendChild(youtubeApiScript);
 </script></body></html>
