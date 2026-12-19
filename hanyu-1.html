@@ -68,15 +68,27 @@ function renderGrammar(section){
  return html+'</div>';
 }
 function renderCharacterWriting(section){
- const content=section.content||[],entries=[];
+ const content=section.content||[],entries=[],byCharacter=new Map();
  for(let i=0;i<content.length-3;i++){
   const ch=String(content[i]||'').trim(),py=String(content[i+1]||'').trim(),count=String(content[i+2]||'').trim(),order=String(content[i+3]||'').trim();
-  if(/^[\u3400-\u9fff]$/.test(ch)&&py&&/^\d+ strokes?$/.test(count)){entries.push({ch,py,count,order,index:entries.length});i+=3;}
+  if(/^[\u3400-\u9fff]$/.test(ch)&&py&&/^\d+ strokes?$/.test(count)){byCharacter.set(ch,{ch,py,count,order,source:'',index:0});i+=3;}
  }
+ const vocabRows=currentLesson?.sections?.find(s=>s.type==='vocab')?.rows||[];
+ for(const row of vocabRows){
+  const word=String(row[1]||'').trim(),pinyin=String(row[2]||'').trim();
+  if(!word||!pinyin)continue;
+  for(const ch of [...word].filter(c=>/[\u3400-\u9fff]/.test(c))){
+   const existing=byCharacter.get(ch);
+   if(existing){if(!existing.source)existing.source=word+' · '+pinyin;}
+   else byCharacter.set(ch,{ch,py:'In '+pinyin,count:'From vocabulary',order:'Vocabulary word: '+word,source:word+' · '+pinyin,index:0});
+  }
+ }
+ const allEntries=[...byCharacter.values()];
+ allEntries.forEach((item,index)=>item.index=index);
  const target=(content.find(x=>String(x).startsWith('Target Strokes'))||'').replace(/^Target Strokes \(本课笔画\):\s*/,'');
- let html='<div class="writing-intro"><strong>Watch the correct stroke order.</strong> Each character below can be animated stroke by stroke. Use Animate to watch, or Practice to test your writing.<div>'+esc(target)+'</div></div><div class="writing-grid">';
- for(const item of entries){const id='hanzi-'+item.index;html+='<article class="writing-card"><div class="writing-card-top"><span class="writing-char">'+esc(item.ch)+'</span><span class="writing-pinyin">'+esc(item.py)+'</span><span class="writing-count">'+esc(item.count)+'</span></div><div class="writing-canvas"><div id="'+id+'"></div></div><div class="writing-actions"><button type="button" class="primary" data-hanzi-animate="'+id+'" data-char="'+esc(item.ch)+'">▶ Animate</button><button type="button" data-hanzi-quiz="'+id+'" data-char="'+esc(item.ch)+'">✎ Practice</button></div><div class="writing-note">'+esc(item.order)+'</div><div class="writing-status" id="'+id+'-status"></div></article>';}
- html+='</div>';if(!entries.length)html+='<div class="empty">No individual character entries were found in this lesson.</div>';return html;
+ let html='<div class="writing-intro"><strong>Write every character from this lesson’s vocabulary.</strong> Every unique Hanzi in the vocabulary list is included below. Use Animate to watch the stroke order, or Practice to write it yourself. Characters already covered in the stroke guide retain their stroke-count notes.<div>'+esc(target)+'</div><div class="writing-total">Vocabulary characters: '+allEntries.length+'</div></div><div class="writing-grid">';
+ for(const item of allEntries){const id='hanzi-'+item.index;html+='<article class="writing-card"><div class="writing-card-top"><span class="writing-char">'+esc(item.ch)+'</span><span class="writing-pinyin">'+esc(item.py)+'</span><span class="writing-count">'+esc(item.count)+'</span></div><div class="writing-canvas"><div id="'+id+'"></div></div><div class="writing-actions"><button type="button" class="primary" data-hanzi-animate="'+id+'" data-char="'+esc(item.ch)+'">▶ Animate</button><button type="button" data-hanzi-quiz="'+id+'" data-char="'+esc(item.ch)+'">✎ Practice</button></div><div class="writing-note">'+esc(item.order)+(item.source?'<br>Vocabulary: '+esc(item.source):'')+'</div><div class="writing-status" id="'+id+'-status"></div></article>';}
+ html+='</div>';if(!allEntries.length)html+='<div class="empty">No vocabulary characters were found in this lesson.</div>';return html;
 }
 function renderCulture(section){const lines=(section.content||[]).filter(x=>!/^\d+ \/ 99$/.test(String(x).trim()));const points=[];for(let i=0;i<lines.length;){const title=String(lines[i]||'').trim();const detail=String(lines[i+1]||'').trim();if(!title){i++;continue;}if(!detail){points.push({title,detail:''});i++;continue;}points.push({title,detail});i+=2;}if(!points.length)return '<div class="empty">No culture points are available in this lesson.</div>';return '<div class="culture-list">'+points.map((p,i)=>'<article class="culture-card"><h4 class="culture-card-title"><span class="culture-card-index">'+(i+1)+'</span>'+esc(p.title)+'</h4><p class="culture-card-text">'+esc(p.detail)+'</p></article>').join('')+'</div>';}
 function renderText(section){return (section.content||[]).filter(x=>!/^\d+ \/ 99$/.test(x)).map((line,i)=>{let label=/^(ENGLISH TRANSLATION|မြန်မာဘာသာပြန်|Comprehensive Exercises|Key Grammar Points|Target Strokes|Writing Tip:|Workbook Practice|Activity Mode:|教师参考答案)/.test(line);let passage=/[\n]/.test(line)||/^[一-鿿].{18,}/.test(line);return '<div class="content-line '+(label?'label ':'')+(passage?'passage':'')+'">'+esc(line)+'</div>';}).join('');}
