@@ -22,7 +22,7 @@
 .exercise-option.wrong{border-color:#bd5c50;background:#fff0ed}
 .exercise-feedback{min-height:24px;font-weight:700;color:#456d50;margin:10px 0}
 .exercise-input{width:100%;max-width:460px;border:1px solid #d9cabe;border-radius:9px;padding:12px;font:inherit;margin:6px 0 12px}
-.match-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:16px 0}
+.greeting-match-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:18px 0}.greeting-match-column{background:#faf7f3;border:1px solid #e9dfd5;border-radius:11px;padding:13px}.greeting-match-column h4{margin:0 0 10px;color:#8e292c;font-size:13px}.greeting-match-words{display:grid;gap:9px}.greeting-match-word{width:100%;min-height:52px;border:1px solid #e5d8cc;border-radius:9px;background:#fff;color:#392f29;font:inherit;font-size:18px;font-weight:800;cursor:pointer;transition:background .15s,border-color .15s}.greeting-match-word:focus-visible{outline:3px solid #c58c71;outline-offset:2px}.greeting-match-word.active{border:2px solid #8e292c;background:#fff0ed}.greeting-match-word.matched{cursor:default;border:2px solid var(--match-color);background:var(--match-bg);color:#302825}.greeting-match-word.wrong{border:2px solid #bd5c50;background:#fff0ed}.greeting-match-check{display:flex;justify-content:center;margin:16px 0 0}.greeting-match-check button{border:0;border-radius:8px;padding:11px 22px;background:#8e292c;color:#fff;font-weight:800;cursor:pointer}.greeting-match-check button:disabled{opacity:.45;cursor:not-allowed}.greeting-match-feedback{text-align:center;min-height:26px;margin-top:12px;font-weight:700;color:#456d50}.greeting-match-next{display:flex;justify-content:flex-end;margin-top:14px}.greeting-match-next button{border:0;border-radius:8px;padding:11px 20px;background:#8e292c;color:#fff;font-weight:700;cursor:pointer}@media(max-width:560px){.greeting-match-grid{grid-template-columns:1fr}}.match-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:16px 0}
 .match-column{background:#faf7f3;border:1px solid #e9dfd5;border-radius:10px;padding:12px}
 .match-column h4{margin:0 0 10px;color:#8e292c;font-size:13px}
 .match-row{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:9px 0;border-bottom:1px solid #eee6df}
@@ -134,11 +134,23 @@ function renderListenPinyinPair(){
  const option=(key,label)=>'<button type="button" class="pinyin-answer '+(chosen===key?(key===p.correct?'correct':'incorrect'):'')+'" data-pinyin-answer="'+key+'">'+label+'</button>';
  return '<div class="pinyin-listen-card"><div class="pinyin-pair-head"><span>PAIR '+(listenPairIndex+1)+' OF 4</span></div><div class="pinyin-instruction">选出你听到的拼音<br><span class="instruction-translation">Choose the Pinyin you hear</span></div><div class="pinyin-audio-row"><button type="button" class="pinyin-audio-button" data-pinyin-play>▶ Play audio</button></div><div class="pinyin-answer-options">'+option('a',p.a)+option('b',p.b)+'</div><div class="pinyin-pair-feedback" id="pinyinPairFeedback">'+(chosen?(chosen===p.correct?'Correct! Well done.':'Try again.'):'')+'</div>'+(chosen===p.correct?'<div class="pinyin-pair-nav"><button type="button" data-pinyin-next>'+(listenPairIndex===3?'Continue':'Next')+' →</button></div>':'')+'</div>';
 }
+const greetingMatchLeft=['你好！','谢谢！','再见！'];
+const greetingMatchRight=['再见！','你好！','不客气！'];
+const greetingMatchCorrect=[1,2,0];
+const greetingMatchColors=[['#a63429','#fff1ef'],['#246a73','#edf8f8'],['#b87d14','#fff8e9']];
+let greetingMatchSelected=null,greetingMatchPairs={},greetingMatchChecked=false;
+function renderGreetingMatch(){
+ const left=greetingMatchLeft.map((word,i)=>'<button type="button" class="greeting-match-word '+(greetingMatchSelected===i?'active ':'')+(greetingMatchPairs[i]!==undefined?'matched':'')+'" data-greeting-left="'+i+'" '+(greetingMatchPairs[i]!==undefined?'disabled':'')+(greetingMatchPairs[i]!==undefined?' style="--match-color:'+greetingMatchColors[i][0]+';--match-bg:'+greetingMatchColors[i][1]+'"':'')+'>'+word+'</button>').join('');
+ const right=greetingMatchRight.map((word,j)=>{const pair=Object.keys(greetingMatchPairs).find(k=>greetingMatchPairs[k]===j);const color=pair===undefined?null:greetingMatchColors[Number(pair)];return '<button type="button" class="greeting-match-word '+(pair!==undefined?'matched':'')+'" data-greeting-right="'+j+'" '+(pair!==undefined?'disabled':'')+(color?' style="--match-color:'+color[0]+';--match-bg:'+color[1]+'"':'')+'>'+word+'</button>';}).join('');
+ const complete=Object.keys(greetingMatchPairs).length===3;
+ return '<div class="exercise-shell"><div class="exercise-top"><span class="exercise-count">TASK 3 OF 4</span><span>'+esc(currentLesson.zh)+'</span></div><div class="exercise-prompt">Match the words or phrases</div><p class="exercise-instruction">Click one word in the left column, then click its matching response in the right column.</p><div class="greeting-match-grid"><section class="greeting-match-column"><h4>GREETINGS</h4><div class="greeting-match-words">'+left+'</div></section><section class="greeting-match-column"><h4>RESPONSES</h4><div class="greeting-match-words">'+right+'</div></section></div><div class="greeting-match-check"><button type="button" data-greeting-check '+(!complete||greetingMatchChecked?'disabled':'')+'>Check answers</button></div><div class="greeting-match-feedback" id="greetingMatchFeedback">'+(greetingMatchChecked?'Check complete. Review the matched pairs, then continue.':'')+'</div>'+(greetingMatchChecked?'<div class="greeting-match-next"><button type="button" data-greeting-next>Next task →</button></div>':'')+'</div>';
+}
 function renderExercise(section){
  const tasks=parseExerciseTasks(section);
  if(tasks.length!==4)return '<div class="empty">The four exercise tasks could not be separated. Please contact the teacher.</div>';
  const task=tasks[exerciseIndex]||tasks[0],body=task.body;
  if(exerciseIndex===1&&currentLesson.number===1){return '<div class="exercise-shell"><div class="exercise-top"><span class="exercise-count">TASK 2 OF 4</span><span>'+esc(currentLesson.zh)+'</span></div>'+renderListenPinyinPair()+'</div>';}
+ if(exerciseIndex===2&&currentLesson.number===1)return renderGreetingMatch();
  if(exerciseIndex===0&&currentLesson.number===1)return renderPinyinReading();
  const listen=/listen|audio|听/i.test(task.title+' '+body);
  let html='<div class="exercise-shell"><div class="exercise-top"><span class="exercise-count">TASK '+(exerciseIndex+1)+' OF 4</span><span>'+esc(currentLesson.zh)+'</span></div><div class="exercise-track">'+tasks.map((t,i)=>'<span class="'+(i<=exerciseIndex?'done':'')+'"></span>').join('')+'</div><div class="exercise-prompt">'+esc(task.title)+'</div><p class="exercise-instruction">'+esc(body)+'</p>';
@@ -197,6 +209,13 @@ $('stepContent').addEventListener('click',async e=>{
  if(e.target.closest('[data-pinyin-play]')){speak(listenPinyinPairs[listenPairIndex].audio);}
  const pairAnswer=e.target.closest('[data-pinyin-answer]');if(pairAnswer){const key=pairAnswer.dataset.pinyinAnswer,p=listenPinyinPairs[listenPairIndex];listenPairAnswers[listenPairIndex]=key;renderStep();}
  if(e.target.closest('[data-pinyin-next]')){if(listenPairIndex<3){listenPairIndex++;renderStep();}else{exerciseIndex=2;listenPairIndex=0;renderStep();}}
+ const matchLeft=e.target.closest('[data-greeting-left]');
+ if(matchLeft&&!greetingMatchChecked&&greetingMatchPairs[matchLeft.dataset.greetingLeft]===undefined){greetingMatchSelected=Number(matchLeft.dataset.greetingLeft);renderStep();}
+ const matchRight=e.target.closest('[data-greeting-right]');
+ if(matchRight&&!greetingMatchChecked&&greetingMatchSelected!==null){const rightIndex=Number(matchRight.dataset.greetingRight);if(!Object.values(greetingMatchPairs).includes(rightIndex)){greetingMatchPairs[greetingMatchSelected]=rightIndex;greetingMatchSelected=null;renderStep();}}
+ if(e.target.closest('[data-greeting-check]')&&Object.keys(greetingMatchPairs).length===3){greetingMatchChecked=true;const correct=Object.entries(greetingMatchPairs).filter(([left,right])=>greetingMatchCorrect[Number(left)]===right).length;renderStep();const feedback=$('greetingMatchFeedback');if(feedback)feedback.textContent=correct===3?'Excellent! All three matches are correct.':'You got '+correct+' out of 3 correct. Review the color-coded pairs and continue.';}
+ if(e.target.closest('[data-greeting-next]')){exerciseIndex=3;renderStep();}
+
  if(e.target.closest('[data-exercise-audio]')){exerciseAudio((currentLesson.sections[5].content||[])[exerciseIndex*2+1]||'');}
  const opt=e.target.closest('[data-exercise-option]');if(opt){opt.parentElement.querySelectorAll('.exercise-option').forEach(b=>b.classList.remove('selected'));opt.classList.add('selected');const f=$('exerciseFeedback');if(f)f.textContent='Answer selected. Think about why it fits the sentence or sound.';}
  if(e.target.closest('[data-check-match]')){const selects=[...$('stepContent').querySelectorAll('[data-match]')];const vals=selects.map(x=>x.value);const f=$('exerciseFeedback');if(vals.some(x=>!x))f.textContent='Please match every item before checking.';else if(new Set(vals).size!==vals.length)f.textContent='Each choice should be used only once. Check your matches.';else f.textContent='All pairs selected! Compare with the lesson answer key after completing the activity.';}
