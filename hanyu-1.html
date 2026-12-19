@@ -183,7 +183,7 @@ function buildLessonMatch(){
  const selected=rows.slice(0,4);
  lessonMatchLeft=selected.map(r=>r[1]);lessonMatchMeanings=selected.map(r=>r[4]);
  const order=selected.map((r,i)=>i).reverse();lessonMatchRight=order.map(i=>lessonMatchMeanings[i]);
- lessonMatchCorrect=order.map((originalIndex)=>selected.findIndex((r)=>r[4]===lessonMatchRight[originalIndex]));
+ lessonMatchCorrect=selected.map(r=>lessonMatchRight.findIndex(meaning=>meaning===r[4]));
  lessonMatchSelected=null;lessonMatchPairs={};lessonMatchChecked=false;
 }
 let lessonMatchLeft=[],lessonMatchRight=[],lessonMatchMeanings=[],lessonMatchCorrect=[];
