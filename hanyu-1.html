@@ -130,14 +130,17 @@ function renderReadingPractice(items,index,scores,label,itemLabel){
 function renderPinyinReading(){readingMode='pinyin';return renderReadingPractice(pinyinReadingItems,readingIndex,readingScores,'PINYIN READING','the item');}
 function buildSentenceReadingItems(){
  const textSection=currentLesson.sections.find(x=>String(x.title||'').startsWith('课文'));
- const passage=String(textSection?.content?.[0]||'').split(/\n\s*\n/)[0].split('\n')[0].trim();
- const sentences=passage.match(/[^。！？!?]+[。！？!?]?/g)||[];
- return sentences.map(x=>x.trim()).filter(x=>/[\u3400-\u9fff]/.test(x)).slice(0,8).map(hanzi=>({hanzi,pinyin:''}));
+ const raw=String(textSection?.content?.[0]||'');
+ const chineseLines=raw.split(/\r?\n/).filter(line=>/[\u3400-\u9fff]/.test(line)&&!/^[A-Za-z\s:,.!?'-]+$/.test(line));
+ const chineseText=chineseLines.join(' ').replace(/(?:小华|小红|小强|老师|爸爸|妈妈|学生|叔叔|医生)\s*[：:]\s*/g,'');
+ const sentences=(chineseText.match(/[^。！？!?]+[。！？!?]?/g)||[])
+  .map(x=>x.trim()).filter(x=>/[\u3400-\u9fff]/.test(x));
+ return [...new Set(sentences)].slice(0,8).map(hanzi=>({hanzi,pinyin:''}));
 }
 function renderSentenceReading(){
  readingMode='sentences';
  if(!sentenceReadingItems.length||sentenceReadingItemsLesson!==currentLesson.number){sentenceReadingItems=buildSentenceReadingItems();sentenceReadingIndex=0;sentenceReadingScores={};sentenceReadingItemsLesson=currentLesson.number;}
- return renderReadingPractice(sentenceReadingItems,sentenceReadingIndex,sentenceReadingScores,'READ ALOUD · SENTENCE','the sentence');
+ return '<div class="exercise-shell"><div class="exercise-top"><span class="exercise-count">TASK 4 OF 4</span><span>'+esc(currentLesson.zh)+'</span></div><div class="exercise-prompt">Read aloud the sentences</div><p class="exercise-instruction">Read each sentence aloud one by one. Record your voice, listen to your recording, and receive an estimated score out of 100.</p>'+renderReadingPractice(sentenceReadingItems,sentenceReadingIndex,sentenceReadingScores,'READ ALOUD THE SENTENCES','the sentence')+'</div>';
 }
 let sentenceReadingItemsLesson=0;
 const listenPinyinPairs=[
@@ -168,8 +171,8 @@ function renderExercise(section){
  if(tasks.length!==4)return '<div class="empty">The four exercise tasks could not be separated. Please contact the teacher.</div>';
  const task=tasks[exerciseIndex]||tasks[0],body=task.body;
  if(exerciseIndex===1&&currentLesson.number===1){return '<div class="exercise-shell"><div class="exercise-top"><span class="exercise-count">TASK 2 OF 4</span><span>'+esc(currentLesson.zh)+'</span></div>'+renderListenPinyinPair()+'</div>';}
- if(exerciseIndex===2&&/look\s*&\s*write hanzi/i.test(task.title))return renderSentenceReading();
  if(exerciseIndex===2&&currentLesson.number===1)return renderGreetingMatch();
+ if(exerciseIndex===3&&/look\s*&\s*write hanzi/i.test(task.title))return renderSentenceReading();
  if(exerciseIndex===0&&currentLesson.number===1)return renderPinyinReading();
  const listen=/listen|audio|听/i.test(task.title+' '+body);
  let html='<div class="exercise-shell"><div class="exercise-top"><span class="exercise-count">TASK '+(exerciseIndex+1)+' OF 4</span><span>'+esc(currentLesson.zh)+'</span></div><div class="exercise-track">'+tasks.map((t,i)=>'<span class="'+(i<=exerciseIndex?'done':'')+'"></span>').join('')+'</div><div class="exercise-prompt">'+esc(task.title)+'</div><p class="exercise-instruction">'+esc(body)+'</p>';
@@ -227,7 +230,7 @@ $('stepContent').addEventListener('click',async e=>{
  if(e.target.closest('[data-reading-next]')){
   const items=activeReadingItems(),index=activeReadingIndex();
   if(index<items.length-1){setActiveReadingIndex(index+1);renderStep();}
-  else if(readingMode==='sentences'){sentenceReadingIndex=0;exerciseIndex=3;renderStep();}
+  else if(readingMode==='sentences'){sentenceReadingIndex=0;exerciseIndex=0;currentStep=4;renderStep();}
   else{readingIndex=0;exerciseIndex=1;renderStep();}
  }
  if(e.target.closest('[data-pinyin-play]')){speak(listenPinyinPairs[listenPairIndex].audio);}
