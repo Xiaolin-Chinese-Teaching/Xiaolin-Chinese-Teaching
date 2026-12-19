@@ -240,21 +240,16 @@ const courseId=new URLSearchParams(location.search).get('course')||'hsk1';
 let course=courseData.find(x=>x.id===courseId)||courseData[0];
 const notesKey='xiaolinClassroomNotes:'+course.id;
 let selectedVideoIndex=1;
-let youtubePlayer=null;
-let youtubePlayerReady=false;
-function loadSelectedPlaylistVideo(){
-  if(!youtubePlayerReady||!youtubePlayer)return;
+function getSelectedVideoUrl(){
   const individualVideos={hsk1:hsk1VideoIds,hsk2:hsk2VideoIds,hsk3:hsk3VideoIds};
   const videoIds=individualVideos[course.id];
   if(videoIds&&videoIds[selectedVideoIndex-1]){
-    youtubePlayer.cueVideoById(videoIds[selectedVideoIndex-1]);
-    return;
+    return 'https://www.youtube-nocookie.com/embed/'+videoIds[selectedVideoIndex-1]+'?rel=0';
   }
   if(course.playlist){
-    // HSK 4–6 use their confirmed course playlists until individual IDs are available.
-    // The IFrame Player API uses a zero-based playlist index.
-    youtubePlayer.loadPlaylist({listType:'playlist',list:course.playlist,index:selectedVideoIndex-1});
+    return 'https://www.youtube-nocookie.com/embed/videoseries?list='+encodeURIComponent(course.playlist)+'&index='+(selectedVideoIndex-1);
   }
+  return 'https://www.youtube-nocookie.com/embed?listType=search&list='+encodeURIComponent('Xiaolin Chinese Teaching '+course.query);
 }
 function renderCourse(){
   document.title=course.title+' | Xiaolin Classroom';
@@ -262,8 +257,7 @@ function renderCourse(){
   document.getElementById('lessonTitle').textContent=course.title+' · Lesson '+selectedVideoIndex;
   document.getElementById('lessonDescription').textContent=course.desc+(course.playlist?' · Video '+selectedVideoIndex+' of '+course.count+'.':' · Search results are provided by YouTube.');
   const player=document.getElementById('coursePlayer');
-  if(course.playlist){loadSelectedPlaylistVideo();}
-  else{player.src='https://www.youtube-nocookie.com/embed?listType=search&list='+encodeURIComponent('Xiaolin Chinese Teaching '+course.query);}
+  player.src=getSelectedVideoUrl();
   const nextButton=document.getElementById('nextLesson');
   nextButton.hidden=!course.playlist||selectedVideoIndex>=course.count;
   document.getElementById('curriculumList').innerHTML=course.playlist?Array.from({length:course.count||1},(_,i)=>'<button class="curriculum-item '+(i+1===selectedVideoIndex?'active':'')+'" data-video="'+(i+1)+'"><strong>Lesson '+(i+1)+'</strong><small>Video '+(i+1)+' in the course playlist</small></button>').join(''):'<p style="padding:12px;font-size:12px;color:#82766d">This course uses YouTube search rather than a fixed lesson playlist.</p>';
@@ -276,15 +270,5 @@ document.getElementById('saveNote').addEventListener('click',()=>{const input=do
 document.getElementById('menuToggle').addEventListener('click',()=>document.getElementById('mainNav').classList.toggle('open'));document.querySelectorAll('#mainNav a').forEach(a=>a.addEventListener('click',()=>document.getElementById('mainNav').classList.remove('open')));document.getElementById('toggleCurriculum').addEventListener('click',()=>setCurriculumVisible(false));document.getElementById('showCurriculum').addEventListener('click',()=>setCurriculumVisible(true));document.getElementById('year').textContent=new Date().getFullYear();
 renderCourse();
 setCurriculumVisible(localStorage.getItem(curriculumPreferenceKey)!=='hide');
-// Use the official YouTube IFrame Player API so selecting a curriculum item
-// loads the exact playlist position instead of relying on an unsupported iframe URL index.
-window.onYouTubeIframeAPIReady=function(){
-  youtubePlayer=new YT.Player('coursePlayer',{
-    events:{onReady:function(){youtubePlayerReady=true;loadSelectedPlaylistVideo();}}
-  });
-};
-const youtubeApiScript=document.createElement('script');
-youtubeApiScript.src='https://www.youtube.com/iframe_api';
-youtubeApiScript.async=true;
-document.head.appendChild(youtubeApiScript);
+// Lessons load directly in the iframe; no asynchronous YouTube API callback is required.
 </script></body></html>
