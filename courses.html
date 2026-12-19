@@ -32,6 +32,13 @@
   #courses .lesson-actions { display:flex;flex-wrap:wrap; }
   #courses .lesson-actions > * { max-width:100%; }
 }
+
+/* HSK course cover photos */
+#courses .course-card{overflow:hidden;padding:0;display:flex;flex-direction:column}
+#courses .course-cover{display:block;width:100%;height:190px;object-fit:cover;background:#eee5da}
+#courses .course-card .course-card-content{padding:20px 22px 18px;display:flex;flex:1;flex-direction:column}
+#courses .course-card .course-card-foot{margin-top:auto}
+@media(max-width:700px){#courses .course-cover{height:210px}}
 </style>
 </head><body>
 <div class="announcement"><span>欢迎来到 Xiaolin Chinese Teaching</span><span>Learn Chinese step by step · 一步一步，学好中文</span></div>
@@ -42,11 +49,6 @@
 <div class="section-heading"><div><div class="eyebrow">COURSE LIBRARY</div><h2>Find your learning path</h2></div><p>Start with a free lesson or explore a course that matches your Chinese level.</p></div>
 <div class="course-intro-banner"><div><strong>From beginner to advanced</strong><span>Explore Xiaolin's HSK, listening and speaking learning resources.</span></div><a href="membership.html">Explore membership ↗</a></div>
 <div class="course-grid" id="courseGrid"></div>
-<div class="lesson-workspace" id="lessonWorkspace"><div class="lesson-heading"><div><div class="eyebrow">COURSE PREVIEW</div><h3 id="lessonTitle">Start with HSK 1</h3><p id="lessonDescription">Choose a course card to explore its playlist.</p></div><span class="lesson-status" id="lessonStatus">Ready to learn</span></div>
-<div class="selected-course-progress" id="selectedCourseProgress" aria-live="polite"></div>
-<div class="video-frame"><iframe id="coursePlayer" src="about:blank" title="Xiaolin Chinese Teaching course video" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div>
-<div class="lesson-actions"><a class="button button-dark" id="openPlaylist" href="https://www.youtube.com/playlist?list=PL-xEf99u1CLAh9yMdNkYlGiL7cSn8XvcJ" target="_blank" rel="noopener">Open playlist on YouTube ↗</a><button class="button button-red" id="completeLesson">✓ Mark this unit complete</button></div>
-</div>
 <p class="table-note">Course cards use the playlist links and video counts supplied for the project. The playlist videos have not yet been individually checked and arranged into chapter-by-chapter lessons.</p>
 </section></main>
 <footer><a class="brand footer-brand" href="index.html"><span class="brand-mark">林</span><span><strong>Xiaolin</strong><small>CHINESE TEACHING</small></span></a><p>Making Chinese learning clear, simple and enjoyable.</p><div class="footer-links"><a href="index.html">Home</a><a href="membership.html">Membership</a><a href="https://www.youtube.com/@XiaolinChineseTeaching" target="_blank" rel="noopener">YouTube</a></div><span>© <span id="year"></span> Xiaolin Chinese Teaching.</span></footer>
