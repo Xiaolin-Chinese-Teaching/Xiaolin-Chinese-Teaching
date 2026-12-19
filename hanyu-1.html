@@ -168,7 +168,7 @@ function renderExercise(section){
  if(tasks.length!==4)return '<div class="empty">The four exercise tasks could not be separated. Please contact the teacher.</div>';
  const task=tasks[exerciseIndex]||tasks[0],body=task.body;
  if(exerciseIndex===1&&currentLesson.number===1){return '<div class="exercise-shell"><div class="exercise-top"><span class="exercise-count">TASK 2 OF 4</span><span>'+esc(currentLesson.zh)+'</span></div>'+renderListenPinyinPair()+'</div>';}
- if(exerciseIndex===2&&/look\\s*&\\s*write hanzi/i.test(task.title))return renderSentenceReading();
+ if(exerciseIndex===2&&/look\s*&\s*write hanzi/i.test(task.title))return renderSentenceReading();
  if(exerciseIndex===2&&currentLesson.number===1)return renderGreetingMatch();
  if(exerciseIndex===0&&currentLesson.number===1)return renderPinyinReading();
  const listen=/listen|audio|听/i.test(task.title+' '+body);
