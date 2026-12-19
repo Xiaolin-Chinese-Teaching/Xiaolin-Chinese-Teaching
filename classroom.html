@@ -240,16 +240,35 @@ const courseId=new URLSearchParams(location.search).get('course')||'hsk1';
 let course=courseData.find(x=>x.id===courseId)||courseData[0];
 const notesKey='xiaolinClassroomNotes:'+course.id;
 let selectedVideoIndex=1;
+let youtubePlayer=null;
+let youtubePlayerReady=false;
+const individualVideos={hsk1:hsk1VideoIds,hsk2:hsk2VideoIds,hsk3:hsk3VideoIds};
 function getSelectedVideoUrl(){
-  const individualVideos={hsk1:hsk1VideoIds,hsk2:hsk2VideoIds,hsk3:hsk3VideoIds};
   const videoIds=individualVideos[course.id];
   if(videoIds&&videoIds[selectedVideoIndex-1]){
     return 'https://www.youtube-nocookie.com/embed/'+videoIds[selectedVideoIndex-1]+'?rel=0';
   }
   if(course.playlist){
-    return 'https://www.youtube-nocookie.com/embed/videoseries?list='+encodeURIComponent(course.playlist)+'&index='+(selectedVideoIndex-1);
+    return 'https://www.youtube-nocookie.com/embed/videoseries?list='+encodeURIComponent(course.playlist);
   }
   return 'https://www.youtube-nocookie.com/embed?listType=search&list='+encodeURIComponent('Xiaolin Chinese Teaching '+course.query);
+}
+function loadCurrentPlaylistVideo(){
+  if(!youtubePlayerReady||!youtubePlayer||!course.playlist||individualVideos[course.id])return;
+  youtubePlayer.loadPlaylist({list:course.playlist,listType:'playlist',index:selectedVideoIndex-1});
+}
+window.onYouTubeIframeAPIReady=function(){
+  const videoIds=individualVideos[course.id];
+  if(!course.playlist||videoIds)return;
+  youtubePlayer=new YT.Player('coursePlayer',{
+    events:{onReady:function(){youtubePlayerReady=true;loadCurrentPlaylistVideo();}}
+  });
+};
+function startPlaylistPlayer(){
+  if(!course.playlist||individualVideos[course.id])return;
+  const tag=document.createElement('script');
+  tag.src='https://www.youtube.com/iframe_api';
+  document.head.appendChild(tag);
 }
 function renderCourse(){
   document.title=course.title+' | Xiaolin Classroom';
@@ -257,7 +276,9 @@ function renderCourse(){
   document.getElementById('lessonTitle').textContent=course.title+' · Lesson '+selectedVideoIndex;
   document.getElementById('lessonDescription').textContent=course.desc+(course.playlist?' · Video '+selectedVideoIndex+' of '+course.count+'.':' · Search results are provided by YouTube.');
   const player=document.getElementById('coursePlayer');
-  player.src=getSelectedVideoUrl();
+  if(individualVideos[course.id])player.src=getSelectedVideoUrl();
+  else if(course.playlist)loadCurrentPlaylistVideo();
+  else player.src=getSelectedVideoUrl();
   const nextButton=document.getElementById('nextLesson');
   nextButton.hidden=!course.playlist||selectedVideoIndex>=course.count;
   document.getElementById('curriculumList').innerHTML=course.playlist?Array.from({length:course.count||1},(_,i)=>'<button class="curriculum-item '+(i+1===selectedVideoIndex?'active':'')+'" data-video="'+(i+1)+'"><strong>Lesson '+(i+1)+'</strong><small>Video '+(i+1)+' in the course playlist</small></button>').join(''):'<p style="padding:12px;font-size:12px;color:#82766d">This course uses YouTube search rather than a fixed lesson playlist.</p>';
@@ -269,6 +290,6 @@ document.getElementById('nextLesson').addEventListener('click',()=>{if(course.pl
 document.getElementById('saveNote').addEventListener('click',()=>{const input=document.getElementById('discussionInput'),value=input.value.trim();if(!value)return;const notes=JSON.parse(localStorage.getItem(notesKey)||'[]');notes.unshift({text:value,time:Date.now()});localStorage.setItem(notesKey,JSON.stringify(notes));input.value='';renderNotes();});
 document.getElementById('menuToggle').addEventListener('click',()=>document.getElementById('mainNav').classList.toggle('open'));document.querySelectorAll('#mainNav a').forEach(a=>a.addEventListener('click',()=>document.getElementById('mainNav').classList.remove('open')));document.getElementById('toggleCurriculum').addEventListener('click',()=>setCurriculumVisible(false));document.getElementById('showCurriculum').addEventListener('click',()=>setCurriculumVisible(true));document.getElementById('year').textContent=new Date().getFullYear();
 renderCourse();
+startPlaylistPlayer();
 setCurriculumVisible(localStorage.getItem(curriculumPreferenceKey)!=='hide');
-// Lessons load directly in the iframe; no asynchronous YouTube API callback is required.
 </script></body></html>
