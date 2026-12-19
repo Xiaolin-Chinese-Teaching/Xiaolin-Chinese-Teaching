@@ -119,7 +119,7 @@ function readingSimilarity(expected,actual){
  return Math.max(0,Math.round((1-dp[a.length][b.length]/Math.max(a.length,b.length))*100));
 }
 let readingMode='pinyin',sentenceReadingItems=[],sentenceReadingIndex=0,sentenceReadingScores={};
-function activeReadingItems(){return readingMode==='sentences'?sentenceReadingItems:pinyinReadingItems;}
+function activeReadingItems(){return readingMode==='sentences'?sentenceReadingItems:(currentLesson&&currentLesson.number>1?lessonPinyinItems:pinyinReadingItems);}
 function activeReadingIndex(){return readingMode==='sentences'?sentenceReadingIndex:readingIndex;}
 function activeReadingScores(){return readingMode==='sentences'?sentenceReadingScores:readingScores;}
 function setActiveReadingIndex(n){if(readingMode==='sentences')sentenceReadingIndex=n;else readingIndex=n;}
