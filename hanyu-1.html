@@ -118,10 +118,28 @@ function readingSimilarity(expected,actual){
  for(let i=1;i<=a.length;i++)for(let j=1;j<=b.length;j++)dp[i][j]=Math.min(dp[i-1][j]+1,dp[i][j-1]+1,dp[i-1][j-1]+(a[i-1]===b[j-1]?0:1));
  return Math.max(0,Math.round((1-dp[a.length][b.length]/Math.max(a.length,b.length))*100));
 }
-function renderPinyinReading(){
- const item=pinyinReadingItems[readingIndex],saved=readingScores[readingIndex];
- return '<div class="reading-practice"><div class="exercise-count">PINYIN READING · ITEM '+(readingIndex+1)+' OF '+pinyinReadingItems.length+'</div><div class="reading-progress"><span style="width:'+((readingIndex+1)/pinyinReadingItems.length*100)+'%"></span></div><div class="reading-word"><div class="pinyin">'+esc(item.pinyin)+'</div><div class="hanzi">'+esc(item.hanzi)+'</div></div><div class="reading-mic"><button type="button" class="record" data-reading-record>🎙️ Record my reading</button><button type="button" class="stop" data-reading-stop disabled>■ Stop recording</button></div><div class="reading-status" id="readingStatus">Tap the microphone and read the item aloud.</div>'+(saved?'<div class="reading-result"><div class="reading-score">'+saved.score+'/100</div><div class="reading-transcript">Recognized: '+esc(saved.transcript||'No speech detected')+'</div>'+(saved.audio?'<audio class="reading-audio" controls src="'+saved.audio+'"></audio>':'')+'</div>':'')+'<div class="reading-nav"><button type="button" data-reading-prev '+(readingIndex===0?'disabled':'')+'>← Previous</button><button type="button" data-reading-next>'+(readingIndex===pinyinReadingItems.length-1?'Finish reading':'Next word →')+'</button></div>'+(Object.keys(readingScores).length===pinyinReadingItems.length?'<div class="reading-summary"><strong>Practice complete · Average score: '+Math.round(Object.values(readingScores).reduce((n,x)=>n+x.score,0)/pinyinReadingItems.length)+'/100</strong><br>Scores are estimated from browser speech recognition matching your spoken Chinese to the target. They are not a professional tone or pronunciation evaluation.</div>':'')+'</div>';
+let readingMode='pinyin',sentenceReadingItems=[],sentenceReadingIndex=0,sentenceReadingScores={};
+function activeReadingItems(){return readingMode==='sentences'?sentenceReadingItems:pinyinReadingItems;}
+function activeReadingIndex(){return readingMode==='sentences'?sentenceReadingIndex:readingIndex;}
+function activeReadingScores(){return readingMode==='sentences'?sentenceReadingScores:readingScores;}
+function setActiveReadingIndex(n){if(readingMode==='sentences')sentenceReadingIndex=n;else readingIndex=n;}
+function renderReadingPractice(items,index,scores,label,itemLabel){
+ const item=items[index],saved=scores[index];
+ return '<div class="reading-practice"><div class="exercise-count">'+label+' · ITEM '+(index+1)+' OF '+items.length+'</div><div class="reading-progress"><span style="width:'+((index+1)/items.length*100)+'%"></span></div><div class="reading-word">'+(item.pinyin?'<div class="pinyin">'+esc(item.pinyin)+'</div>':'')+'<div class="hanzi">'+esc(item.hanzi)+'</div></div><div class="reading-mic"><button type="button" class="record" data-reading-record>🎙️ Record my reading</button><button type="button" class="stop" data-reading-stop disabled>■ Stop recording</button></div><div class="reading-status" id="readingStatus">Tap the microphone and read '+itemLabel+' aloud.</div>'+(saved?'<div class="reading-result"><div class="reading-score">'+saved.score+'/100</div><div class="reading-transcript">Recognized: '+esc(saved.transcript||'No speech detected')+'</div>'+(saved.audio?'<audio class="reading-audio" controls src="'+saved.audio+'"></audio>':'')+'</div>':'')+'<div class="reading-nav"><button type="button" data-reading-prev '+(index===0?'disabled':'')+'>← Previous</button><button type="button" data-reading-next>'+(index===items.length-1?'Finish reading':'Next '+itemLabel+' →')+'</button></div>'+(Object.keys(scores).length===items.length?'<div class="reading-summary"><strong>Practice complete · Average score: '+Math.round(Object.values(scores).reduce((n,x)=>n+x.score,0)/items.length)+'/100</strong><br>Scores are estimated from browser speech recognition matching your spoken Chinese to the target. They are not a professional tone or pronunciation evaluation.</div>':'')+'</div>';
 }
+function renderPinyinReading(){readingMode='pinyin';return renderReadingPractice(pinyinReadingItems,readingIndex,readingScores,'PINYIN READING','the item');}
+function buildSentenceReadingItems(){
+ const textSection=currentLesson.sections.find(x=>String(x.title||'').startsWith('课文'));
+ const passage=String(textSection?.content?.[0]||'').split(/\n\s*\n/)[0].split('\n')[0].trim();
+ const sentences=passage.match(/[^。！？!?]+[。！？!?]?/g)||[];
+ return sentences.map(x=>x.trim()).filter(x=>/[\u3400-\u9fff]/.test(x)).slice(0,8).map(hanzi=>({hanzi,pinyin:''}));
+}
+function renderSentenceReading(){
+ readingMode='sentences';
+ if(!sentenceReadingItems.length||sentenceReadingItemsLesson!==currentLesson.number){sentenceReadingItems=buildSentenceReadingItems();sentenceReadingIndex=0;sentenceReadingScores={};sentenceReadingItemsLesson=currentLesson.number;}
+ return renderReadingPractice(sentenceReadingItems,sentenceReadingIndex,sentenceReadingScores,'READ ALOUD · SENTENCE','the sentence');
+}
+let sentenceReadingItemsLesson=0;
 const listenPinyinPairs=[
  {a:'nǐ hǎo',b:'nín hǎo',audio:'您好！',correct:'b'},
  {a:'lǎoshī',b:'lǎoshi',audio:'老师',correct:'a'},
@@ -150,6 +168,7 @@ function renderExercise(section){
  if(tasks.length!==4)return '<div class="empty">The four exercise tasks could not be separated. Please contact the teacher.</div>';
  const task=tasks[exerciseIndex]||tasks[0],body=task.body;
  if(exerciseIndex===1&&currentLesson.number===1){return '<div class="exercise-shell"><div class="exercise-top"><span class="exercise-count">TASK 2 OF 4</span><span>'+esc(currentLesson.zh)+'</span></div>'+renderListenPinyinPair()+'</div>';}
+ if(exerciseIndex===2&&/look\\s*&\\s*write hanzi/i.test(task.title))return renderSentenceReading();
  if(exerciseIndex===2&&currentLesson.number===1)return renderGreetingMatch();
  if(exerciseIndex===0&&currentLesson.number===1)return renderPinyinReading();
  const listen=/listen|audio|听/i.test(task.title+' '+body);
@@ -190,22 +209,27 @@ $('stepContent').addEventListener('click',e=>{
 $('stepContent').addEventListener('click',async e=>{
  const recordBtn=e.target.closest('[data-reading-record]'),stopBtn=e.target.closest('[data-reading-stop]');
  if(recordBtn){
-  const status=$('readingStatus'),item=pinyinReadingItems[readingIndex];
+  const status=$('readingStatus'),item=activeReadingItems()[activeReadingIndex()],scores=activeReadingScores(),index=activeReadingIndex();
   if(!navigator.mediaDevices?.getUserMedia||!window.MediaRecorder){status.textContent='Audio recording is not supported by this browser. Please use the latest Chrome or Edge.';return;}
   try{
    readingStream=await navigator.mediaDevices.getUserMedia({audio:true});readingChunks=[];
    readingRecord=new MediaRecorder(readingStream);
    readingRecord.ondataavailable=ev=>{if(ev.data.size)readingChunks.push(ev.data);};
-   readingRecord.onstop=()=>{const blob=new Blob(readingChunks,{type:readingRecord.mimeType||'audio/webm'});const audioUrl=URL.createObjectURL(blob);const previous=readingScores[readingIndex]?.audio;if(previous)URL.revokeObjectURL(previous);readingScores[readingIndex]={...(readingScores[readingIndex]||{}),audio:audioUrl};readingStream?.getTracks().forEach(t=>t.stop());readingStream=null;renderStep();};
+   readingRecord.onstop=()=>{const blob=new Blob(readingChunks,{type:readingRecord.mimeType||'audio/webm'});const audioUrl=URL.createObjectURL(blob);const previous=scores[index]?.audio;if(previous)URL.revokeObjectURL(previous);scores[index]={...(scores[index]||{}),audio:audioUrl};readingStream?.getTracks().forEach(t=>t.stop());readingStream=null;renderStep();};
    readingRecord.start();recordBtn.disabled=true;$('stepContent').querySelector('[data-reading-stop]').disabled=false;status.textContent='Recording… Read the word or sentence clearly.';
    const SR=window.SpeechRecognition||window.webkitSpeechRecognition;
-   if(SR){readingRecognition=new SR();readingRecognition.lang='zh-CN';readingRecognition.continuous=false;readingRecognition.interimResults=false;readingRecognition.onresult=ev=>{const transcript=Array.from(ev.results).map(r=>r[0].transcript).join('');const score=readingSimilarity(item.hanzi,transcript);readingScores[readingIndex]={...(readingScores[readingIndex]||{}),transcript,score};};readingRecognition.onerror=()=>{};try{readingRecognition.start();}catch(err){console.warn('Speech recognition could not start',err);}}
+   if(SR){readingRecognition=new SR();readingRecognition.lang='zh-CN';readingRecognition.continuous=false;readingRecognition.interimResults=false;readingRecognition.onresult=ev=>{const transcript=Array.from(ev.results).map(r=>r[0].transcript).join('');const score=readingSimilarity(item.hanzi,transcript);scores[index]={...(scores[index]||{}),transcript,score};};readingRecognition.onerror=()=>{};try{readingRecognition.start();}catch(err){console.warn('Speech recognition could not start',err);}}
    else status.textContent='Recording… Speech scoring is unavailable in this browser; your audio will still be saved for playback.';
   }catch(err){status.textContent=err.name==='NotAllowedError'?'Microphone permission was denied. Please allow microphone access and try again.':'Could not access the microphone. Check your device settings and try again.';}
  }
  if(stopBtn&&readingRecord&&readingRecord.state==='recording'){try{readingRecord.stop();}catch(err){}if(readingRecognition){try{readingRecognition.stop();}catch(err){}}stopBtn.disabled=true;const status=$('readingStatus');if(status)status.textContent='Saving your recording and checking the spoken words…';}
- if(e.target.closest('[data-reading-prev]')&&readingIndex>0){readingIndex--;renderStep();}
- if(e.target.closest('[data-reading-next]')){if(readingIndex<pinyinReadingItems.length-1){readingIndex++;renderStep();}else{readingIndex=0;exerciseIndex=1;renderStep();}}
+ if(e.target.closest('[data-reading-prev]')&&activeReadingIndex()>0){setActiveReadingIndex(activeReadingIndex()-1);renderStep();}
+ if(e.target.closest('[data-reading-next]')){
+  const items=activeReadingItems(),index=activeReadingIndex();
+  if(index<items.length-1){setActiveReadingIndex(index+1);renderStep();}
+  else if(readingMode==='sentences'){sentenceReadingIndex=0;exerciseIndex=3;renderStep();}
+  else{readingIndex=0;exerciseIndex=1;renderStep();}
+ }
  if(e.target.closest('[data-pinyin-play]')){speak(listenPinyinPairs[listenPairIndex].audio);}
  const pairAnswer=e.target.closest('[data-pinyin-answer]');if(pairAnswer){const key=pairAnswer.dataset.pinyinAnswer,p=listenPinyinPairs[listenPairIndex];listenPairAnswers[listenPairIndex]=key;renderStep();}
  if(e.target.closest('[data-pinyin-next]')){if(listenPairIndex<3){listenPairIndex++;renderStep();}else{exerciseIndex=2;listenPairIndex=0;renderStep();}}
