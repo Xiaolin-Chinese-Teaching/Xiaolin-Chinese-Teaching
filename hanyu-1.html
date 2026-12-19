@@ -128,7 +128,17 @@ function renderReadingPractice(items,index,scores,label,itemLabel){
  const scoreBlock=saved?(Number.isFinite(saved.score)?'<div class="reading-score">'+saved.score+'/100</div><div class="reading-transcript">Recognized: '+esc(saved.transcript||'No speech detected')+'</div>':'<div class="reading-score reading-score-pending">Automatic score unavailable</div><div class="reading-transcript">'+esc(saved.transcript?'Recognized: '+saved.transcript:(saved.scoreError||'Your recording is saved. This browser does not provide speech recognition for automatic scoring.'))+'</div>'):'';
  return '<div class="reading-practice"><div class="exercise-count">'+label+' · ITEM '+(index+1)+' OF '+items.length+'</div><div class="reading-progress"><span style="width:'+((index+1)/items.length*100)+'%"></span></div><div class="reading-word">'+(item.pinyin?'<div class="pinyin">'+esc(item.pinyin)+'</div>':'')+'<div class="hanzi">'+esc(item.hanzi)+'</div></div><div class="reading-mic"><button type="button" class="record" data-reading-record>🎙️ Record my reading</button><button type="button" class="stop" data-reading-stop disabled>■ Stop recording</button></div><div class="reading-status" id="readingStatus">Tap Record and read '+itemLabel+' aloud. Allow microphone access when asked.</div>'+(saved?'<div class="reading-result">'+scoreBlock+(saved.audio?'<audio class="reading-audio" controls playsinline preload="metadata" src="'+saved.audio+'"></audio>':'')+'</div>':'')+'<div class="reading-nav"><button type="button" data-reading-prev '+(index===0?'disabled':'')+'>← Previous</button><button type="button" data-reading-next>'+(index===items.length-1?'Finish reading':'Next '+itemLabel+' →')+'</button></div>'+(Object.keys(scores).length===items.length?'<div class="reading-summary"><strong>Practice complete'+(average!==null?' · Average automatic score: '+average+'/100':'')+'</strong><br>'+scored.length+' of '+items.length+' items received an automatic score. Automatic scoring depends on browser speech-recognition support and is not a professional tone or pronunciation evaluation.</div>':'')+'</div>';
 }
-function renderPinyinReading(){readingMode='pinyin';return renderReadingPractice(pinyinReadingItems,readingIndex,readingScores,'PINYIN READING','the item');}
+function buildLessonPinyinItems(){
+ if(currentLesson.number===1)return pinyinReadingItems;
+ const vocab=currentLesson.sections.find(x=>x.type==='vocab')?.rows||[];
+ return vocab.slice(1).filter(r=>r[1]&&r[2]&&/[\u3400-\u9fff]/.test(r[1])).slice(0,9).map(r=>({pinyin:r[2],hanzi:r[1]}));
+}
+function renderPinyinReading(){
+ readingMode='pinyin';
+ const items=currentLesson.number===1?pinyinReadingItems:(lessonPinyinItemsLesson===currentLesson.number?lessonPinyinItems:(lessonPinyinItems=buildLessonPinyinItems(),lessonPinyinItemsLesson=currentLesson.number,lessonPinyinItems));
+ return renderReadingPractice(items,readingIndex,readingScores,'PINYIN READING','the word');
+}
+let lessonPinyinItems=[],lessonPinyinItemsLesson=0;
 function buildSentenceReadingItems(){
  const textSection=currentLesson.sections.find(x=>String(x.title||'').startsWith('课文'));
  const raw=String(textSection?.content?.[0]||'');
@@ -144,6 +154,45 @@ function renderSentenceReading(){
  return '<div class="exercise-shell"><div class="exercise-top"><span class="exercise-count">TASK 4 OF 4</span><span>'+esc(currentLesson.zh)+'</span></div><div class="exercise-prompt">Read aloud the sentences</div><p class="exercise-instruction">Read each sentence aloud one by one. Record your voice, listen to your recording, and receive an estimated score out of 100.</p>'+renderReadingPractice(sentenceReadingItems,sentenceReadingIndex,sentenceReadingScores,'READ ALOUD THE SENTENCES','the sentence')+'</div>';
 }
 let sentenceReadingItemsLesson=0;
+function buildLessonListenPairs(){
+ const rows=(currentLesson.sections.find(x=>x.type==='vocab')?.rows||[]).slice(1).filter(r=>r[1]&&r[2]&&/[\u3400-\u9fff]/.test(r[1]));
+ const chosen=rows.slice(0,Math.min(4,rows.length));
+ return chosen.map((r,i)=>{
+  const distractor=rows.find((x,j)=>j!==i&&x[2]!==r[2])||rows[(i+1)%rows.length];
+  const correctSide=i%2===0?'a':'b';
+  return {a:correctSide==='a'?r[2]:distractor[2],b:correctSide==='b'?r[2]:distractor[2],audio:r[1],correct:correctSide};
+ });
+}
+let lessonListenPairs=[],lessonListenPairIndex=0,lessonListenPairAnswers={};
+function activeListenPairs(){return currentLesson.number===1?listenPinyinPairs:lessonListenPairs;}
+function activeListenIndex(){return currentLesson.number===1?listenPairIndex:lessonListenPairIndex;}
+function activeListenAnswers(){return currentLesson.number===1?listenPairAnswers:lessonListenPairAnswers;}
+function renderLessonListenPair(){
+ const pairs=activeListenPairs(),index=activeListenIndex(),answers=activeListenAnswers(),p=pairs[index],chosen=answers[index];
+ const option=(key,label)=>'<button type="button" class="pinyin-answer '+(chosen===key?(key===p.correct?'correct':'incorrect'):'')+'" data-lesson-pinyin-answer="'+key+'">'+esc(label)+'</button>';
+ return '<div class="exercise-shell"><div class="exercise-top"><span class="exercise-count">TASK 2 OF 4 · PAIR '+(index+1)+' OF '+pairs.length+'</span><span>'+esc(currentLesson.zh)+'</span></div><div class="pinyin-listen-card"><div class="pinyin-instruction">选出你听到的拼音<br><span>Choose the Pinyin you hear</span></div><div class="pinyin-audio-row"><button type="button" class="pinyin-audio-button" data-lesson-pinyin-play>▶ Play audio</button></div><div class="pinyin-answer-options">'+option('a',p.a)+option('b',p.b)+'</div><div class="pinyin-pair-feedback">'+(chosen?(chosen===p.correct?'Correct! Well done.':'Try again.'):'')+'</div>'+(chosen===p.correct?'<div class="pinyin-pair-nav"><button type="button" data-lesson-pinyin-next>'+(index===pairs.length-1?'Continue':'Next')+' →</button></div>':'')+'</div></div>';
+}
+function renderLessonMatch(){
+ const left=lessonMatchLeft.map((word,i)=>'<button type="button" class="greeting-match-word '+(lessonMatchSelected===i?'active ':'')+(lessonMatchPairs[i]!==undefined?'matched':'')+'" data-lesson-match-left="'+i+'" '+(lessonMatchPairs[i]!==undefined?'disabled':'')+(lessonMatchPairs[i]!==undefined?' style="--match-color:'+greetingMatchColors[i%3][0]+';--match-bg:'+greetingMatchColors[i%3][1]+'"':'')+'>'+esc(word)+'</button>').join('');
+ const right=lessonMatchRight.map((word,j)=>{const pair=Object.keys(lessonMatchPairs).find(k=>lessonMatchPairs[k]===j);const color=pair===undefined?null:greetingMatchColors[Number(pair)%3];return '<button type="button" class="greeting-match-word '+(pair!==undefined?'matched':'')+'" data-lesson-match-right="'+j+'" '+(pair!==undefined?'disabled':'')+(color?' style="--match-color:'+color[0]+';--match-bg:'+color[1]+'"':'')+'>'+esc(word)+'</button>';}).join('');
+ const complete=Object.keys(lessonMatchPairs).length===lessonMatchLeft.length;
+ return '<div class="exercise-shell"><div class="exercise-top"><span class="exercise-count">TASK 3 OF 4</span><span>'+esc(currentLesson.zh)+'</span></div><div class="exercise-prompt">Match the words or phrases</div><p class="exercise-instruction">Click one item in the left column, then click its matching meaning in the right column.</p><div class="greeting-match-grid"><section class="greeting-match-column"><h4>WORDS / PHRASES</h4><div class="greeting-match-words">'+left+'</div></section><section class="greeting-match-column"><h4>MEANINGS</h4><div class="greeting-match-words">'+right+'</div></section></div><div class="greeting-match-check"><button type="button" data-lesson-match-check '+(!complete||lessonMatchChecked?'disabled':'')+'>Check answers</button></div><div class="greeting-match-feedback" id="lessonMatchFeedback">'+(lessonMatchChecked?'Check complete. Review the color-coded pairs, then continue.':'')+'</div>'+(lessonMatchChecked?'<div class="greeting-match-next"><button type="button" data-lesson-match-next>Next task →</button></div>':'')+'</div>';
+}
+function buildLessonMatch(){
+ const rows=(currentLesson.sections.find(x=>x.type==='vocab')?.rows||[]).slice(1).filter(r=>r[1]&&r[4]&&/[\u3400-\u9fff]/.test(r[1]));
+ const selected=rows.slice(0,4);
+ lessonMatchLeft=selected.map(r=>r[1]);lessonMatchMeanings=selected.map(r=>r[4]);
+ const order=selected.map((r,i)=>i).reverse();lessonMatchRight=order.map(i=>lessonMatchMeanings[i]);
+ lessonMatchCorrect=order.map((originalIndex)=>selected.findIndex((r)=>r[4]===lessonMatchRight[originalIndex]));
+ lessonMatchSelected=null;lessonMatchPairs={};lessonMatchChecked=false;
+}
+let lessonMatchLeft=[],lessonMatchRight=[],lessonMatchMeanings=[],lessonMatchCorrect=[];
+function resetLessonPractice(){
+ lessonPinyinItems=[];lessonPinyinItemsLesson=0;readingIndex=0;readingScores={};
+ lessonListenPairs=buildLessonListenPairs();lessonListenPairIndex=0;lessonListenPairAnswers={};
+ buildLessonMatch();
+ sentenceReadingItems=[];sentenceReadingItemsLesson=0;sentenceReadingIndex=0;sentenceReadingScores={};
+}
 const listenPinyinPairs=[
  {a:'nǐ hǎo',b:'nín hǎo',audio:'您好！',correct:'b'},
  {a:'lǎoshī',b:'lǎoshi',audio:'老师',correct:'a'},
@@ -172,7 +221,11 @@ function renderExercise(section){
  if(tasks.length!==4)return '<div class="empty">The four exercise tasks could not be separated. Please contact the teacher.</div>';
  const task=tasks[exerciseIndex]||tasks[0],body=task.body;
  if(exerciseIndex===1&&currentLesson.number===1){return '<div class="exercise-shell"><div class="exercise-top"><span class="exercise-count">TASK 2 OF 4</span><span>'+esc(currentLesson.zh)+'</span></div>'+renderListenPinyinPair()+'</div>';}
+ if(exerciseIndex===0&&currentLesson.number>1)return '<div class="exercise-shell"><div class="exercise-top"><span class="exercise-count">TASK 1 OF 4</span><span>'+esc(currentLesson.zh)+'</span></div><div class="exercise-prompt">Pinyin Reading</div><p class="exercise-instruction">Read each lesson vocabulary word aloud one by one. Record your voice, replay it, and view an estimated score when browser speech recognition is available.</p>'+renderPinyinReading()+'</div>';
+ if(exerciseIndex===1&&currentLesson.number>1)return renderLessonListenPair();
+ if(exerciseIndex===2&&currentLesson.number>1)return renderLessonMatch();
  if(exerciseIndex===2&&currentLesson.number===1)return renderGreetingMatch();
+ if(exerciseIndex===3&&currentLesson.number>1)return renderSentenceReading();
  if(exerciseIndex===3&&/look\s*&\s*write hanzi/i.test(task.title))return renderSentenceReading();
  if(exerciseIndex===0&&currentLesson.number===1)return renderPinyinReading();
  const listen=/listen|audio|听/i.test(task.title+' '+body);
@@ -194,8 +247,8 @@ function renderExercise(section){
 let exerciseIndex=0;
 function renderStep(){const l=currentLesson,s=l.sections[currentStep];if(currentStep!==5)exerciseIndex=0;syncStudyUrl();$('lessonNumber').textContent='LESSON '+String(l.number).padStart(2,'0')+' · HAN YU 1';$('lessonTitle').textContent=l.zh;$('lessonSubtitle').textContent=[l.en,l.my].filter(Boolean).join(' · ');$('stepCount').textContent='STEP '+(currentStep+1)+' OF 6';$('stepTitle').textContent=s.title;$('progress').innerHTML=stepNames.map((x,i)=>'<span class="'+(i<=currentStep?'done':'')+'"></span>').join('');$('sectionNav').innerHTML=stepNames.map((name,i)=>'<button type="button" class="section-tab '+(i===currentStep?'active ':'')+(i<currentStep?'completed':'')+'" data-step="'+i+'" aria-current="'+(i===currentStep?'step':'false')+'"><span class="tab-no">'+(i+1)+'</span><span>'+name+'</span></button>').join('');if(s.title.startsWith('综合练习')){$('stepContent').innerHTML=renderExercise(s);}else{$('stepContent').innerHTML=s.type==='vocab'?renderVocabulary(s):(s.title.startsWith('语法')?renderGrammar(s):(s.title.startsWith('写汉字')?renderCharacterWriting(s):(s.title.startsWith('文化')?renderCulture(s):renderText(s))));}$('prev').disabled=currentStep===0;$('next').textContent=currentStep===5?'Finish lesson ✓':'Next: '+stepNames[currentStep+1].split(' — ')[0]+' →';}
 function syncStudyUrl(){const url=new URL(window.location.href);if(currentLesson){url.searchParams.set('lesson',String(currentLesson.number));url.searchParams.set('step',String(currentStep+1));}else{url.searchParams.delete('lesson');url.searchParams.delete('step');}history.replaceState(null,'',url.pathname+url.search+url.hash);}
-function restoreStudyState(){const url=new URL(window.location.href),lessonNo=Number(url.searchParams.get('lesson')),stepNo=Number(url.searchParams.get('step')||1);if(!Number.isInteger(lessonNo)||lessonNo<1||lessonNo>15)return;const lesson=lessons.find(l=>l.number===lessonNo);if(!lesson||!Array.isArray(lesson.sections)||lesson.sections.length!==6)return;currentLesson=lesson;currentStep=Math.max(0,Math.min(5,(Number.isFinite(stepNo)?stepNo:1)-1));$('directory').style.display='none';$('study').style.display='block';$('study').classList.add('active');renderStep();}
-function startLesson(n){currentLesson=lessons.find(l=>l.number===n);if(!currentLesson||!Array.isArray(currentLesson.sections)||currentLesson.sections.length!==6){console.warn("Hanyu 1 lesson data is not ready:",n);return;}currentStep=0;$('directory').style.display='none';$('study').style.display='block';$('study').classList.add('active');renderStep();window.scrollTo({top:0,behavior:'smooth'});}
+function restoreStudyState(){const url=new URL(window.location.href),lessonNo=Number(url.searchParams.get('lesson')),stepNo=Number(url.searchParams.get('step')||1);if(!Number.isInteger(lessonNo)||lessonNo<1||lessonNo>15)return;const lesson=lessons.find(l=>l.number===lessonNo);if(!lesson||!Array.isArray(lesson.sections)||lesson.sections.length!==6)return;currentLesson=lesson;if(lessonNo>1)resetLessonPractice();currentStep=Math.max(0,Math.min(5,(Number.isFinite(stepNo)?stepNo:1)-1));$('directory').style.display='none';$('study').style.display='block';$('study').classList.add('active');renderStep();}
+function startLesson(n){currentLesson=lessons.find(l=>l.number===n);if(!currentLesson||!Array.isArray(currentLesson.sections)||currentLesson.sections.length!==6){console.warn("Hanyu 1 lesson data is not ready:",n);return;}if(n>1){resetLessonPractice();}currentStep=0;$('directory').style.display='none';$('study').style.display='block';$('study').classList.add('active');renderStep();window.scrollTo({top:0,behavior:'smooth'});}
 $('lessonGrid').addEventListener('click',e=>{const b=e.target.closest('[data-lesson]');if(b)startLesson(Number(b.dataset.lesson));});
 $('stepContent').addEventListener('click',e=>{const b=e.target.closest('[data-speak]');if(b)speak(b.dataset.speak);});
 $('stepContent').addEventListener('click',e=>{
@@ -242,6 +295,16 @@ $('stepContent').addEventListener('click',async e=>{
   else{readingIndex=0;exerciseIndex=1;renderStep();}
  }
  if(e.target.closest('[data-pinyin-play]')){speak(listenPinyinPairs[listenPairIndex].audio);}
+ if(e.target.closest('[data-lesson-pinyin-play]')){const p=activeListenPairs()[activeListenIndex()];speak(p.audio);}
+ const lessonPinyinAnswer=e.target.closest('[data-lesson-pinyin-answer]');
+ if(lessonPinyinAnswer){const key=lessonPinyinAnswer.dataset.lessonPinyinAnswer,p=activeListenPairs()[activeListenIndex()];activeListenAnswers()[activeListenIndex()]=key;renderStep();}
+ if(e.target.closest('[data-lesson-pinyin-next]')){if(activeListenIndex()<activeListenPairs().length-1){lessonListenPairIndex++;renderStep();}else{exerciseIndex=2;renderStep();}}
+ const lessonLeft=e.target.closest('[data-lesson-match-left]');
+ if(lessonLeft&&!lessonMatchChecked&&lessonMatchPairs[lessonLeft.dataset.lessonMatchLeft]===undefined){lessonMatchSelected=Number(lessonLeft.dataset.lessonMatchLeft);renderStep();}
+ const lessonRight=e.target.closest('[data-lesson-match-right]');
+ if(lessonRight&&!lessonMatchChecked&&lessonMatchSelected!==null){const ri=Number(lessonRight.dataset.lessonMatchRight);if(!Object.values(lessonMatchPairs).includes(ri)){lessonMatchPairs[lessonMatchSelected]=ri;lessonMatchSelected=null;renderStep();}}
+ if(e.target.closest('[data-lesson-match-check]')&&Object.keys(lessonMatchPairs).length===lessonMatchLeft.length){lessonMatchChecked=true;const correct=Object.entries(lessonMatchPairs).filter(([left,right])=>lessonMatchCorrect[Number(left)]===right).length;renderStep();const feedback=$('lessonMatchFeedback');if(feedback)feedback.textContent=correct===lessonMatchLeft.length?'Excellent! All matches are correct.':'You got '+correct+' out of '+lessonMatchLeft.length+' correct. Review the color-coded pairs and continue.';}
+ if(e.target.closest('[data-lesson-match-next]')){exerciseIndex=3;renderStep();}
  const pairAnswer=e.target.closest('[data-pinyin-answer]');if(pairAnswer){const key=pairAnswer.dataset.pinyinAnswer,p=listenPinyinPairs[listenPairIndex];listenPairAnswers[listenPairIndex]=key;renderStep();}
  if(e.target.closest('[data-pinyin-next]')){if(listenPairIndex<3){listenPairIndex++;renderStep();}else{exerciseIndex=2;listenPairIndex=0;renderStep();}}
  const matchLeft=e.target.closest('[data-greeting-left]');
