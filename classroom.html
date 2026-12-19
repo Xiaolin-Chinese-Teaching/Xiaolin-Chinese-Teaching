@@ -77,6 +77,155 @@ const courseData=[
 {id:'hskk',title:'HSKK · Speaking tests',desc:'Practise spoken Chinese with elementary, intermediate and advanced mock tests.',query:'HSKK mock test'},
 {id:'listening',title:'HSK Listening & Mock Tests',desc:'Find listening practice and mock tests across HSK levels 1–6.',query:'HSK listening mock test'},
 {id:'grammar',title:'Grammar, vocabulary & podcasts',desc:'Explore grammar explanations, vocabulary lessons, podcasts and other channel topics.',query:'Chinese grammar vocabulary podcast'}];
+const hsk1VideoIds = [
+  "D0Uq-X3ayQY",
+  "fJtIXsISjNg",
+  "3qWTee40aUY",
+  "5-eMVhsD1ng",
+  "WBrFEtcWX7Q",
+  "tzc5ImgYG2E",
+  "BgVJ9AdicY8",
+  "bJhPGNmEhZw",
+  "10E7Lki2YK0",
+  "fDN9jrEp92I",
+  "NGvdGC0nUDk",
+  "9C-VFaycWbU",
+  "mRQPifv_V20",
+  "b9slENO7Pgs",
+  "MikYIvGVQ2Q",
+  "yqxP_ZWoWsY",
+  "bNkAzOuqSbg",
+  "dgtdwuKOxj8",
+  "4bitpz00dew",
+  "SpuM1Pr0QxM",
+  "4uhlUmSxE6s",
+  "dFpTAuyBOvQ",
+  "_qYNfR9V-bM",
+  "NqEAKsVjXHc",
+  "EEErxVWzsc4",
+  "wM4Sz7Z3SyY",
+  "m_K50KkI6gc",
+  "Wy-uquyqO5Y",
+  "4SgwiLcxbmg",
+  "pF0hXtbjYOo",
+  "HANMRGck698",
+  "epcADKFlXCs",
+  "ro_OOOKkLOw",
+  "RykaPzUfCXU",
+  "dIy9PtKkQ-0",
+  "Di4yuEvS3CU",
+  "gJOf1Ff6MLM",
+  "ROA7v689SO4",
+  "sjZiOtf51Q4",
+  "pf6jYN9HIvM",
+  "c9LCq5hmFTM",
+  "oZEu--A_gqU",
+  "4oXb1qyGvDA",
+  "Lum1uyo_DbU"
+];
+const hsk2VideoIds = [
+  "FosW5biIOL8",
+  "gLAHXyTlV7E",
+  "COvuCVNRnfg",
+  "8AHLR7pVCLA",
+  "ASOgKKYhCDQ",
+  "ynmnAXLxfII",
+  "pAgDUC0WovE",
+  "uMs85Rfyp28",
+  "hFhiMbrpw1I",
+  "zqu52ifkNbY",
+  "rUNL9gfDfSs",
+  "zfeQ-Q3wGLA",
+  "pCQBS2M0rew",
+  "qJ-garSjbHs",
+  "sgPHa29E09M",
+  "C1v9STovUCQ",
+  "63YzIvnttl4",
+  "2HBzvB_gnFg",
+  "rxFOHjUuBIw",
+  "pOlONG9CgH4",
+  "_KGNGNJaFmI",
+  "80bG2xRUkmQ",
+  "Q9b0nPZjRYM",
+  "qaDriCvRaiY",
+  "h3TGsPIRQmg",
+  "cREtddeMtNM",
+  "1SsQl5dYJr4",
+  "RLqsvPJ4QgA",
+  "zSA-r1MLT7U",
+  "wX14xrL8ln8",
+  "-stL8h1MkDw",
+  "Hmt-vd07wNY",
+  "w-88AUTyQ3I",
+  "GVGx4lqCNlg",
+  "-DTctprSfVU",
+  "87C1XBXXDiU",
+  "tU-t2PorWlM",
+  "FXLBij0WJJs"
+];
+const hsk3VideoIds = [
+  "CvG6EvAiaTo",
+  "5ouxk4HDj20",
+  "orHgvdHncAE",
+  "itSDR7EVjdE",
+  "BtP13SEe6hg",
+  "YqmxtckvHs8",
+  "dVMRq2pul2s",
+  "sQwBARfomWk",
+  "wbwACSnzclY",
+  "Y2_LDJviXI0",
+  "QQ4FQx7qvF0",
+  "OtVEoyBQnnk",
+  "n8T8W8daOkg",
+  "AQZJspl_-Yo",
+  "QHibUQEHT58",
+  "DgAiah2J4sk",
+  "U7Bwz2JrP28",
+  "AUbjr0Sa3Cw",
+  "mDodbyzNITM",
+  "GUjLsCmvaeU",
+  "16oPD1Usu7c",
+  "laiE-jS1dKQ",
+  "EsvSbaNJapY",
+  "RcQRFUizoxY",
+  "EAGXr7IXWFk",
+  "q2VwQQZnJgs",
+  "d6ls0oBwwQ8",
+  "XZd3HQBCtrk",
+  "xDj1zGI006s",
+  "sjunFHNyIpg",
+  "nxJNBg0xJL4",
+  "I8vRqm1NoxU",
+  "_c9d9sk65mc",
+  "JlgOmGAOrtU",
+  "Frqj9sPkvPo",
+  "cBA1SQljZfQ",
+  "pVozG2deC6Y",
+  "pvkSOL1slpw",
+  "EuCShYCJWXU",
+  "5qSF3aiFmkE",
+  "JsHYBHtiulw",
+  "z2kHpaJa0ZU",
+  "_BBRryWCCqQ",
+  "a4zzj6wTHdU",
+  "30KwBhHKBTU",
+  "g6qqSU9sj8s",
+  "As9Evz0vpE4",
+  "TQ7bI3a_W5U",
+  "XN5GxPqBmsI",
+  "WDP9AhpdefM",
+  "JfnWijyiQf0",
+  "CkkqTthF6fs",
+  "ewtRBvD3LwM",
+  "71n97A__qDU",
+  "wFrTdjW3Yo0",
+  "Pn6bk1G2Qbw",
+  "oNkrWgmHkzY",
+  "XWvbFzooe-Q",
+  "XwE1BTPAnl4",
+  "-surJiJcmfw",
+  "3HeE09-N0Vo"
+];
 const curriculumPreferenceKey='xiaolinClassroomShowCurriculum';
 function setCurriculumVisible(visible){
   const layout=document.getElementById('classroomLayout');
@@ -94,9 +243,18 @@ let selectedVideoIndex=1;
 let youtubePlayer=null;
 let youtubePlayerReady=false;
 function loadSelectedPlaylistVideo(){
-  if(!youtubePlayerReady||!youtubePlayer||!course.playlist)return;
-  // The IFrame Player API uses a zero-based playlist index.
-  youtubePlayer.loadPlaylist({listType:'playlist',list:course.playlist,index:selectedVideoIndex-1});
+  if(!youtubePlayerReady||!youtubePlayer)return;
+  const individualVideos={hsk1:hsk1VideoIds,hsk2:hsk2VideoIds,hsk3:hsk3VideoIds};
+  const videoIds=individualVideos[course.id];
+  if(videoIds&&videoIds[selectedVideoIndex-1]){
+    youtubePlayer.cueVideoById(videoIds[selectedVideoIndex-1]);
+    return;
+  }
+  if(course.playlist){
+    // HSK 4–6 use their confirmed course playlists until individual IDs are available.
+    // The IFrame Player API uses a zero-based playlist index.
+    youtubePlayer.loadPlaylist({listType:'playlist',list:course.playlist,index:selectedVideoIndex-1});
+  }
 }
 function renderCourse(){
   document.title=course.title+' | Xiaolin Classroom';
