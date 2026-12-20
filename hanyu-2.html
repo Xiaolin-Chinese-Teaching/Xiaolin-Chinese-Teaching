@@ -97,7 +97,7 @@ function renderText(section){
   const lessonTitle=String(currentLesson?.zh||'').trim();
   lines=lines.filter((line,index)=>{
    const value=String(line||'').trim();
-   if(index===0&&/^第\\s*\\d+\\s*课$/.test(value))return false;
+   if(/^第\\s*\\d+\\s*课$/.test(value))return false;
    if(lessonTitle&&index<=2&&value.startsWith(lessonTitle+'  ·'))return false;
    if(lessonTitle&&index<=3&&value.startsWith('《'+lessonTitle+'》'))return false;
    return true;
