@@ -103,10 +103,10 @@ function renderText(section){
     out+='<div class="sentence-topic">'+esc(line)+'</div>';
     continue;
    }
-   if(topic&&/^[一-鿿]/.test(line)&&i+2<lines.length){
+   if(topic&&/^[一-鿿]/.test(line)&&i+3<lines.length){
     const pinyin=lines[i+1]||'',translation=lines[i+2]||'';
     const burmese=lines[i+3]||'';out+='<article class="sentence-example"><div class="sentence-hanzi">'+esc(line)+'</div><div class="sentence-pinyin">'+esc(pinyin)+'</div><div class="sentence-translation">'+esc(translation)+'</div><div class="sentence-burmese">'+esc(burmese)+'</div></article>';
-    i+=2;continue;
+    i+=3;continue;
    }
    out+='<div class="content-line">'+esc(line)+'</div>';
   }
