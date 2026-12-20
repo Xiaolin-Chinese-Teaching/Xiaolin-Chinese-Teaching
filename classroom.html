@@ -200,6 +200,39 @@ const hsk4aVideoIds = [
   "fTtEMZ_8pAA",
   "VNG2Pv24uA0"
 ];
+const hsk4bVideoIds = [
+  "DMm_w7ubZWE",
+  "uYv0WnaFW1I",
+  "Pp64ymGywts",
+  "v0PZKFEZESE",
+  "cSJn0HGGUyE",
+  "NgztFbR8tKs",
+  "yS_4vW92gR8",
+  "Zz-tMfxgzzA",
+  "B548BEL37FY",
+  "ga12rtNUmA0",
+  "yJ9T-0KGrr8",
+  "aJCRDJ_nOE8",
+  "mffcQtG7JrY",
+  "pLmfpBrqt94",
+  "yqOoMxCZnAA",
+  "um7iQ7XbNXs",
+  "55i4rMwCYuc",
+  "2FiAs127cJg",
+  "yN7aiTdxhmM",
+  "epg3lum8nb0",
+  "TPfcwiOV93k",
+  "yoVPzu_nia0",
+  "e5rVYWbLFjA",
+  "3e2UslwcwK8",
+  "M_D-w2BsV_w",
+  "DrfN9YphcpQ",
+  "EDI4sOzOhwg",
+  "lIGKznkb3tI",
+  "-tgmsogA0io",
+  "gXth2QJ_Kd8",
+  "KY-L-I-eATY"
+];
 const hsk3VideoIds = [
   "CvG6EvAiaTo",
   "5ouxk4HDj20",
@@ -279,7 +312,7 @@ const notesKey='xiaolinClassroomNotes:'+course.id;
 let selectedVideoIndex=1;
 let youtubePlayer=null;
 let youtubePlayerReady=false;
-const individualVideos={hsk1:hsk1VideoIds,hsk2:hsk2VideoIds,hsk3:hsk3VideoIds,hsk4a:hsk4aVideoIds};
+const individualVideos={hsk1:hsk1VideoIds,hsk2:hsk2VideoIds,hsk3:hsk3VideoIds,hsk4a:hsk4aVideoIds,hsk4b:hsk4bVideoIds};
 function getSelectedVideoUrl(){
   const videoIds=individualVideos[course.id];
   if(videoIds&&videoIds[selectedVideoIndex-1]){
