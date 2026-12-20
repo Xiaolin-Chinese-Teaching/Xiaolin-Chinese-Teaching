@@ -95,7 +95,12 @@ function renderText(section){
  let lines=(section.content||[]).filter(x=>!/^\\d+ \/ 99$/.test(x));
  if(section.title&&section.title.startsWith('课文')){
   if(currentStep===2&&currentLesson?.number===1){
-   lines=lines.filter(line=>!/^第\\s*1\\s*课$/.test(String(line||'').trim()));
+   const removeReadingHeadings=new Set([
+    '第 1 课',
+    '西瓜大 苹果小 · The Watermelon Is Big, the Apple Is Small',
+    '《西瓜大 苹果小》 — The Watermelon Is Big, the Apple Is Small · ဖရဲသီးက ကြီးတယ်၊ ပန်းသီးက သေးတယ်'
+   ]);
+   lines=lines.filter(line=>!removeReadingHeadings.has(String(line||'').trim()));
   }
   return '<div class="text-reading">'+lines.map(line=>{
    const label=/^(ENGLISH TRANSLATION|မြန်မာဘာသာပြန်)/.test(line);
