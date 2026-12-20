@@ -95,17 +95,16 @@ function renderText(section){
  const lines=(section.content||[]).filter(x=>!/^\\d+ \/ 99$/.test(x));
  if(section.title&&section.title.startsWith('句子')&&lines.includes('Size Contrast · 大小对比')){
   let out='',topic='';
-  for(let i=0;i<lines.length;i++){
+  for(let i=2;i<lines.length;i++){
    const line=String(lines[i]||'');
-   if(i<2){out+='<div class="content-line">'+esc(line)+'</div>';continue;}
    if(/^(Size Contrast|Quantity & Gender|Comparing Possessions) · /.test(line)){
     topic=line;
     out+='<div class="sentence-topic">'+esc(line)+'</div>';
     continue;
    }
    if(topic&&/^[一-鿿]/.test(line)&&i+3<lines.length){
-    const pinyin=lines[i+1]||'',translation=lines[i+2]||'';
-    const burmese=lines[i+3]||'';out+='<article class="sentence-example"><div class="sentence-hanzi">'+esc(line)+'</div><div class="sentence-pinyin">'+esc(pinyin)+'</div><div class="sentence-translation">'+esc(translation)+'</div><div class="sentence-burmese">'+esc(burmese)+'</div></article>';
+    const burmese=lines[i+1]||'',pinyin=lines[i+2]||'',translation=lines[i+3]||'';
+    out+='<article class="sentence-example"><div class="sentence-hanzi">'+esc(line)+'</div><div class="sentence-pinyin">'+esc(pinyin)+'</div><div class="sentence-translation">'+esc(translation)+'</div><div class="sentence-burmese">'+esc(burmese)+'</div></article>';
     i+=3;continue;
    }
    out+='<div class="content-line">'+esc(line)+'</div>';
