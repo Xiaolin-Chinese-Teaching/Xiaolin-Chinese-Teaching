@@ -123,10 +123,10 @@
         ]
       },
       {
-        "title": "句子与课文 — Sentences & Text",
+        "title": "句子 — Sentences (学句子)",
         "type": "text",
         "content": [
-          "第 1 课",
+          "句子 · 学句子",
           "西瓜大 苹果小  ·  The Watermelon Is Big, the Apple Is Small",
           "★ 重点词 Focus:",
           "大 / 小",
@@ -156,7 +156,13 @@
           "Your room is big; my room is small.",
           "你的头发长，我的头发短。",
           "Nǐ de tóufa cháng, wǒ de tóufa duǎn.",
-          "Your hair is long; my hair is short.",
+          "Your hair is long; my hair is short."
+        ]
+      },
+      {
+        "title": "课文 — Text (读课文)",
+        "type": "text",
+        "content": [
           "第 1 课",
           "西瓜大 苹果小  ·  The Watermelon Is Big, the Apple Is Small",
           "《西瓜大 苹果小》  —  The Watermelon Is Big, the Apple Is Small  ·  ဖရဲသီးက ကြီးတယ်၊ ပန်းသီးက သေးတယ်",
@@ -384,10 +390,10 @@
         ]
       },
       {
-        "title": "句子与课文 — Sentences & Text",
+        "title": "句子 — Sentences (学句子)",
         "type": "text",
         "content": [
-          "第 2 课",
+          "句子 · 学句子",
           "今天的天气很好  ·  Today's Weather Is Very Good",
           "★ 重点词 Focus:",
           "很",
@@ -413,7 +419,13 @@
           "Dad's feet are very big.",
           "我的字典很新，他的字典很旧。",
           "Wǒ de zìdiǎn hěn xīn, tā de zìdiǎn hěn jiù.",
-          "My dictionary is very new; his is very old.",
+          "My dictionary is very new; his is very old."
+        ]
+      },
+      {
+        "title": "课文 — Text (读课文)",
+        "type": "text",
+        "content": [
           "第 2 课",
           "今天的天气很好  ·  Today's Weather Is Very Good",
           "《今天的天气很好》  —  Today's Weather Is Very Good  ·  ဒီနေ့ ရာသီဥတု အရမ်းကောင်းတယ်",
@@ -649,10 +661,10 @@
         ]
       },
       {
-        "title": "句子与课文 — Sentences & Text",
+        "title": "句子 — Sentences (学句子)",
         "type": "text",
         "content": [
-          "第 3 课",
+          "句子 · 学句子",
           "我们真高兴啊  ·  We Are Really Happy!",
           "★ 重点词 Focus:",
           "真…啊！",
@@ -680,7 +692,13 @@
           "This game is so fun!",
           "这首歌真好听啊！",
           "Zhè shǒu gē zhēn hǎotīng a!",
-          "This song sounds so good!",
+          "This song sounds so good!"
+        ]
+      },
+      {
+        "title": "课文 — Text (读课文)",
+        "type": "text",
+        "content": [
           "第 3 课",
           "我们真高兴啊  ·  We Are Really Happy!",
           "《我们真高兴啊》  —  We Are Really Happy!  ·  ကျွန်တော်တို့ တကယ်ပျော်တာပဲ!",

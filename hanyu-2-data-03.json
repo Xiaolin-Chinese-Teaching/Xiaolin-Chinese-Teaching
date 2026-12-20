@@ -115,10 +115,10 @@
         ]
       },
       {
-        "title": "句子与课文 — Sentences & Text",
+        "title": "句子 — Sentences (学句子)",
         "type": "text",
         "content": [
-          "第 7 课",
+          "句子 · 学句子",
           "小华的衣服是红的  ·  Xiaohua's Clothes Are Red",
           "★ 重点词 Focus:",
           "是……的",
@@ -145,7 +145,13 @@
           "爸爸的皮鞋是什么颜色的？  (Bàba de píxié shì shénme yánsè de?)",
           "What color are Dad's shoes?",
           "小强的帽子是什么颜色的？  (Xiǎoqiáng de màozi shì shénme yánsè de?)",
-          "What color is Xiaoqiang's hat?",
+          "What color is Xiaoqiang's hat?"
+        ]
+      },
+      {
+        "title": "课文 — Text (读课文)",
+        "type": "text",
+        "content": [
           "第 7 课",
           "小华的衣服是红的  ·  Xiaohua's Clothes Are Red",
           "《小华的衣服是红的》  —  Xiaohua's Clothes Are Red  ·  ရှောင်ဟွာရဲ့ အဝတ်အစားက အနီရောင်ပါ",
@@ -357,10 +363,10 @@
         ]
       },
       {
-        "title": "句子与课文 — Sentences & Text",
+        "title": "句子 — Sentences (学句子)",
         "type": "text",
         "content": [
-          "第 8 课",
+          "句子 · 学句子",
           "书包里有什么  ·  What Is in the Schoolbag?",
           "★ 重点词 Focus:",
           "里有",
@@ -385,7 +391,13 @@
           "There are many drinks in the fridge.",
           "盒子里有很多饼干。",
           "Hézi li yǒu hěn duō bǐnggān.",
-          "There are many cookies in the box.",
+          "There are many cookies in the box."
+        ]
+      },
+      {
+        "title": "课文 — Text (读课文)",
+        "type": "text",
+        "content": [
           "第 8 课",
           "书包里有什么  ·  What Is in the Schoolbag?",
           "《书包里有什么》  —  What Is in the Schoolbag?  ·  ကျောင်းလွယ်အိတ်ထဲမှာ ဘာတွေရှိလဲ",
@@ -597,10 +609,10 @@
         ]
       },
       {
-        "title": "句子与课文 — Sentences & Text",
+        "title": "句子 — Sentences (学句子)",
         "type": "text",
         "content": [
-          "第 9 课",
+          "句子 · 学句子",
           "学校前面是马路  ·  In Front of the School Is a Road",
           "★ 重点词 Focus:",
           "左边 / 右边",
@@ -627,7 +639,13 @@
           "The road is in front of Xiaohua's home.",
           "动物园在小华家后面。",
           "Dòngwùyuán zài Xiǎohuá jiā hòumiàn.",
-          "The zoo is behind Xiaohua's home.",
+          "The zoo is behind Xiaohua's home."
+        ]
+      },
+      {
+        "title": "课文 — Text (读课文)",
+        "type": "text",
+        "content": [
           "第 9 课",
           "学校前面是马路  ·  In Front of the School Is a Road",
           "《学校前面是马路》  —  In Front of the School Is a Road  ·  ကျောင်းရှေ့မှာ ကားလမ်းရှိတယ်",

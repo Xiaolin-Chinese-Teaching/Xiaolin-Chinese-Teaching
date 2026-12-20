@@ -75,10 +75,10 @@
         ]
       },
       {
-        "title": "句子与课文 — Sentences & Text",
+        "title": "句子 — Sentences (学句子)",
         "type": "text",
         "content": [
-          "第 10 课",
+          "句子 · 学句子",
           "我们的教室  ·  Our Classroom (Review)",
           "2A. 读一读 · Reading",
           "《我们的教室》  —  读一读 · Short Reading / Rhyme",
@@ -96,7 +96,13 @@
           "ကျွန်တော် ပထမတန်း အခန်း (၂) က ကျောင်းသားပါ။ ဒါ စာသင်ခန်းပါ။",
           "အခန်းထဲမှာ စားပွဲ (၁၆) လုံး၊ ကုလားထိုင် (၁၆) လုံးနဲ့ စာအုပ်စင်တစ်ခုရှိတယ်။",
           "အရှေ့မှာ ကျောက်သင်ပုန်း၊ အနောက်နံရံမှာ တရုတ်မြေပုံရှိတယ်။",
-          "ကျွန်တော်တို့ စာသင်ခန်းက အရမ်းသန့်ရှင်းတယ်။",
+          "ကျွန်တော်တို့ စာသင်ခန်းက အရမ်းသန့်ရှင်းတယ်။"
+        ]
+      },
+      {
+        "title": "课文 — Text (读课文)",
+        "type": "text",
+        "content": [
           "第 10 课",
           "我们的教室  ·  Our Classroom (Review)",
           "2B. 说一说 · Dialogue",
@@ -335,10 +341,10 @@
         ]
       },
       {
-        "title": "句子与课文 — Sentences & Text",
+        "title": "句子 — Sentences (学句子)",
         "type": "text",
         "content": [
-          "第 11 课",
+          "句子 · 学句子",
           "小华常去图书馆  ·  Xiaohua Often Goes to the Library",
           "★ 重点词 Focus:",
           "常",
@@ -364,7 +370,13 @@
           "Dad doesn't often drink alcohol.",
           "妈妈不常坐地铁。",
           "Māma bù cháng zuò dìtiě.",
-          "Mom doesn't often take the subway.",
+          "Mom doesn't often take the subway."
+        ]
+      },
+      {
+        "title": "课文 — Text (读课文)",
+        "type": "text",
+        "content": [
           "第 11 课",
           "小华常去图书馆  ·  Xiaohua Often Goes to the Library",
           "《小华常去图书馆》  —  Xiaohua Often Goes to the Library  ·  ရှောင်ဟွာ စာကြည့်တိုက်ကို မကြာခဏ သွားတယ်",
@@ -584,10 +596,10 @@
         ]
       },
       {
-        "title": "句子与课文 — Sentences & Text",
+        "title": "句子 — Sentences (学句子)",
         "type": "text",
         "content": [
-          "第 12 课",
+          "句子 · 学句子",
           "小红也学中文  ·  Xiaohong Also Studies Chinese",
           "★ 重点词 Focus:",
           "也",
@@ -612,7 +624,13 @@
           "I love Dad, and I also love Mom.",
           "哥哥常打篮球，也常打网球。",
           "Gēge cháng dǎ lánqiú, yě cháng dǎ wǎngqiú.",
-          "Older brother often plays basketball and tennis too.",
+          "Older brother often plays basketball and tennis too."
+        ]
+      },
+      {
+        "title": "课文 — Text (读课文)",
+        "type": "text",
+        "content": [
           "第 12 课",
           "小红也学中文  ·  Xiaohong Also Studies Chinese",
           "《小红也学中文》  —  Xiaohong Also Studies Chinese  ·  ရှောင်ဟုန်လည်း တရုတ်စာ လေ့လာတယ်",

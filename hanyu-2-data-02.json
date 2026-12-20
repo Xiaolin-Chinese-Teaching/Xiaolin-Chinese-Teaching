@@ -115,10 +115,10 @@
         ]
       },
       {
-        "title": "句子与课文 — Sentences & Text",
+        "title": "句子 — Sentences (学句子)",
         "type": "text",
         "content": [
-          "第 4 课",
+          "句子 · 学句子",
           "小狗非常可爱  ·  The Puppy Is Very Cute",
           "★ 重点词 Focus:",
           "非常",
@@ -143,7 +143,13 @@
           "My younger brother is very smart.",
           "我的妈妈非常漂亮。",
           "Wǒ de māma fēicháng piàoliang.",
-          "My mom is very pretty.",
+          "My mom is very pretty."
+        ]
+      },
+      {
+        "title": "课文 — Text (读课文)",
+        "type": "text",
+        "content": [
           "第 4 课",
           "小狗非常可爱  ·  The Puppy Is Very Cute",
           "《小狗非常可爱》  —  The Puppy Is Very Cute  ·  ခွေးလေးက အရမ်းချစ်စရာကောင်းတယ်",
@@ -323,10 +329,10 @@
         ]
       },
       {
-        "title": "句子与课文 — Sentences & Text",
+        "title": "句子 — Sentences (学句子)",
         "type": "text",
         "content": [
-          "第 5 课",
+          "句子 · 学句子",
           "这个公园真热闹  ·  This Park Is Really Lively (Review)",
           "2A. 读一读 · Reading",
           "《这个公园真热闹》  —  读一读 · Short Reading / Rhyme",
@@ -350,7 +356,13 @@
           "မြက်က စိမ်းတယ်၊ သစ်ပင်က မြင့်တယ်။",
           "ခွေးလေးခုန်တယ်၊ ငှက်လေးအော်တယ်၊",
           "ကလေးတွေ မနည်းဘူး၊",
-          "ဒီပန်းခြံ တကယ်စည်ကားတာပဲ!",
+          "ဒီပန်းခြံ တကယ်စည်ကားတာပဲ!"
+        ]
+      },
+      {
+        "title": "课文 — Text (读课文)",
+        "type": "text",
+        "content": [
           "第 5 课",
           "这个公园真热闹  ·  This Park Is Really Lively (Review)",
           "2B. 说一说 · Dialogue",
@@ -576,10 +588,10 @@
         ]
       },
       {
-        "title": "句子与课文 — Sentences & Text",
+        "title": "句子 — Sentences (学句子)",
         "type": "text",
         "content": [
-          "第 6 课",
+          "句子 · 学句子",
           "这双筷子是我的  ·  This Pair of Chopsticks Is Mine",
           "★ 重点词 Focus:",
           "这 / 那 / 哪",
@@ -605,7 +617,13 @@
           "Which bowl is yours?",
           "哪个盘子是姐姐的？",
           "Nǎge pánzi shì jiějie de?",
-          "Which plate is older sister's?",
+          "Which plate is older sister's?"
+        ]
+      },
+      {
+        "title": "课文 — Text (读课文)",
+        "type": "text",
+        "content": [
           "第 6 课",
           "这双筷子是我的  ·  This Pair of Chopsticks Is Mine",
           "《这双筷子是我的》  —  This Pair of Chopsticks Is Mine  ·  ဒီတူတစ်စုံက ကျွန်တော့်ဟာပါ",

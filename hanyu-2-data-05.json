@@ -99,10 +99,10 @@
         ]
       },
       {
-        "title": "句子与课文 — Sentences & Text",
+        "title": "句子 — Sentences (学句子)",
         "type": "text",
         "content": [
-          "第 13 课",
+          "句子 · 学句子",
           "我们都是学生  ·  We Are All Students",
           "★ 重点词 Focus:",
           "都",
@@ -131,7 +131,13 @@
           "Asking Age · 几岁了？",
           "你几岁了？ — 我七岁了。",
           "Nǐ jǐ suì le? — Wǒ qī suì le.",
-          "How old are you? — I am seven years old.",
+          "How old are you? — I am seven years old."
+        ]
+      },
+      {
+        "title": "课文 — Text (读课文)",
+        "type": "text",
+        "content": [
           "第 13 课",
           "我们都是学生  ·  We Are All Students",
           "《我们都是学生》  —  We Are All Students  ·  ကျွန်တော်တို့အားလုံး ကျောင်းသားတွေပါ",
@@ -359,10 +365,10 @@
         ]
       },
       {
-        "title": "句子与课文 — Sentences & Text",
+        "title": "句子 — Sentences (学句子)",
         "type": "text",
         "content": [
-          "第 14 课",
+          "句子 · 学句子",
           "他们一起上学  ·  They Go to School Together",
           "★ 重点词 Focus:",
           "一起",
@@ -387,7 +393,13 @@
           "This pair of shoes is too expensive!",
           "这道题太难了！",
           "Zhè dào tí tài nán le!",
-          "This question is too difficult!",
+          "This question is too difficult!"
+        ]
+      },
+      {
+        "title": "课文 — Text (读课文)",
+        "type": "text",
+        "content": [
           "第 14 课",
           "他们一起上学  ·  They Go to School Together",
           "《他们一起上学》  —  They Go to School Together  ·  သူတို့ အတူတူ ကျောင်းသွားကြတယ်",
@@ -567,10 +579,10 @@
         ]
       },
       {
-        "title": "句子与课文 — Sentences & Text",
+        "title": "句子 — Sentences (学句子)",
         "type": "text",
         "content": [
-          "第 15 课",
+          "句子 · 学句子",
           "下课啦  ·  Class Is Over! (Review)",
           "2A. 读一读 · Reading",
           "《下课啦》  —  读一读 · Short Reading / Rhyme",
@@ -588,7 +600,13 @@
           "အတန်းဆင်းပြီ၊ အတန်းဆင်းပြီ၊",
           "အားကစားကွင်းပေါ်မှာ တကယ်စည်ကားတာပဲ!",
           "တချို့က ပြေး၊ တချို့က ခုန်၊",
-          "နေ့တိုင်းလေ့ကျင့်ရင် ကျန်းမာမယ်!",
+          "နေ့တိုင်းလေ့ကျင့်ရင် ကျန်းမာမယ်!"
+        ]
+      },
+      {
+        "title": "课文 — Text (读课文)",
+        "type": "text",
+        "content": [
           "第 15 课",
           "下课啦  ·  Class Is Over! (Review)",
           "2B. 说一说 · Dialogue",
