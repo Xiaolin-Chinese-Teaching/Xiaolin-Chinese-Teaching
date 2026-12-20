@@ -94,14 +94,9 @@ function renderCulture(section){const lines=(section.content||[]).filter(x=>!/^\
 function renderText(section){
  let lines=(section.content||[]).filter(x=>!/^\\d+ \/ 99$/.test(x));
  if(section.title&&section.title.startsWith('课文')){
-  const lessonTitle=String(currentLesson?.zh||'').trim();
-  lines=lines.filter((line,index)=>{
-   const value=String(line||'').trim();
-   if(/^第\\s*\\d+\\s*课$/.test(value))return false;
-   if(lessonTitle&&index<=2&&value.startsWith(lessonTitle+'  ·'))return false;
-   if(lessonTitle&&index<=3&&value.startsWith('《'+lessonTitle+'》'))return false;
-   return true;
-  });
+  if(currentStep===2&&currentLesson?.number===1){
+   lines=lines.filter(line=>!/^第\\s*1\\s*课$/.test(String(line||'').trim()));
+  }
   return '<div class="text-reading">'+lines.map(line=>{
    const label=/^(ENGLISH TRANSLATION|မြန်မာဘာသာပြန်)/.test(line);
    const passage=/[\\n]/.test(line)||/^[一-鿿].{18,}/.test(line);
