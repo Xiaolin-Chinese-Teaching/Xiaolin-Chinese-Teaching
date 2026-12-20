@@ -249,7 +249,8 @@ function getSelectedVideoUrl(){
     return 'https://www.youtube-nocookie.com/embed/'+videoIds[selectedVideoIndex-1]+'?rel=0';
   }
   if(course.playlist){
-    return 'https://www.youtube-nocookie.com/embed/videoseries?list='+encodeURIComponent(course.playlist);
+    // Always provide a working playlist iframe immediately; the API enhances lesson selection when ready.
+    return 'https://www.youtube.com/embed/videoseries?list='+encodeURIComponent(course.playlist)+'&rel=0';
   }
   return 'https://www.youtube-nocookie.com/embed?listType=search&list='+encodeURIComponent('Xiaolin Chinese Teaching '+course.query);
 }
@@ -276,9 +277,9 @@ function renderCourse(){
   document.getElementById('lessonTitle').textContent=course.title+' · Lesson '+selectedVideoIndex;
   document.getElementById('lessonDescription').textContent=course.desc+(course.playlist?' · Video '+selectedVideoIndex+' of '+course.count+'.':' · Search results are provided by YouTube.');
   const player=document.getElementById('coursePlayer');
-  if(individualVideos[course.id])player.src=getSelectedVideoUrl();
-  else if(course.playlist)loadCurrentPlaylistVideo();
-  else player.src=getSelectedVideoUrl();
+  // Set iframe src for every course so HSK 4–6 never depend on the API callback to show a video.
+  player.src=getSelectedVideoUrl();
+  if(course.playlist&&!individualVideos[course.id])loadCurrentPlaylistVideo();
   const nextButton=document.getElementById('nextLesson');
   nextButton.hidden=!course.playlist||selectedVideoIndex>=course.count;
   document.getElementById('curriculumList').innerHTML=course.playlist?Array.from({length:course.count||1},(_,i)=>'<button class="curriculum-item '+(i+1===selectedVideoIndex?'active':'')+'" data-video="'+(i+1)+'"><strong>Lesson '+(i+1)+'</strong><small>Video '+(i+1)+' in the course playlist</small></button>').join(''):'<p style="padding:12px;font-size:12px;color:#82766d">This course uses YouTube search rather than a fixed lesson playlist.</p>';
