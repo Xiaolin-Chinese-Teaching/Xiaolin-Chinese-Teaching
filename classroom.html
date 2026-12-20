@@ -277,9 +277,18 @@ function renderCourse(){
   document.getElementById('lessonTitle').textContent=course.title+' · Lesson '+selectedVideoIndex;
   document.getElementById('lessonDescription').textContent=course.desc+(course.playlist?' · Video '+selectedVideoIndex+' of '+course.count+'.':' · Search results are provided by YouTube.');
   const player=document.getElementById('coursePlayer');
-  // Set iframe src for every course so HSK 4–6 never depend on the API callback to show a video.
-  player.src=getSelectedVideoUrl();
-  if(course.playlist&&!individualVideos[course.id])loadCurrentPlaylistVideo();
+  if(course.playlist&&!individualVideos[course.id]){
+    // Do not reset the iframe src after the IFrame API has attached to it.
+    // Resetting it destroys the API player state, so every lesson falls back to playlist item 1.
+    if(youtubePlayerReady&&youtubePlayer){
+      loadCurrentPlaylistVideo();
+    }else if(!player.dataset.playlistFallbackSet){
+      player.src=getSelectedVideoUrl();
+      player.dataset.playlistFallbackSet='true';
+    }
+  }else{
+    player.src=getSelectedVideoUrl();
+  }
   const nextButton=document.getElementById('nextLesson');
   nextButton.hidden=!course.playlist||selectedVideoIndex>=course.count;
   document.getElementById('curriculumList').innerHTML=course.playlist?Array.from({length:course.count||1},(_,i)=>'<button class="curriculum-item '+(i+1===selectedVideoIndex?'active':'')+'" data-video="'+(i+1)+'"><strong>Lesson '+(i+1)+'</strong><small>Video '+(i+1)+' in the course playlist</small></button>').join(''):'<p style="padding:12px;font-size:12px;color:#82766d">This course uses YouTube search rather than a fixed lesson playlist.</p>';
