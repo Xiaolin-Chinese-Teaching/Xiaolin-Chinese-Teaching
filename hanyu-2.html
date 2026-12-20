@@ -100,7 +100,8 @@ function renderText(section){
     '西瓜大 苹果小 · The Watermelon Is Big, the Apple Is Small',
     '《西瓜大 苹果小》 — The Watermelon Is Big, the Apple Is Small · ဖရဲသီးက ကြီးတယ်၊ ပန်းသီးက သေးတယ်'
    ]);
-   lines=lines.filter(line=>!removeReadingHeadings.has(String(line||'').trim()));
+   const normalizeReadingHeading=line=>String(line||'').replace(/\\s+/g,' ').trim();
+   lines=lines.filter(line=>!removeReadingHeadings.has(normalizeReadingHeading(line)));
   }
   return '<div class="text-reading">'+lines.map(line=>{
    const label=/^(ENGLISH TRANSLATION|မြန်မာဘာသာပြန်)/.test(line);
