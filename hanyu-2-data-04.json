@@ -1,0 +1,719 @@
+[
+  {
+    "number": 10,
+    "zh": "我们的教室",
+    "en": "Our Classroom (Review)",
+    "sections": [
+      {
+        "title": "生词 — Vocabulary",
+        "type": "vocab",
+        "headers": [
+          "#",
+          "汉字 Char",
+          "拼音 Pinyin",
+          "词性 Cixing",
+          "English",
+          "မြန်မာဘာသာ Burmese"
+        ],
+        "rows": [
+          [
+            "1",
+            "年级",
+            "niánjí",
+            "名词 (Noun)",
+            "grade / year in school",
+            "အတန်းအဆင့်"
+          ],
+          [
+            "2",
+            "班",
+            "bān",
+            "名词 (Noun)",
+            "class",
+            "အခန်း/အတန်း"
+          ],
+          [
+            "3",
+            "墙",
+            "qiáng",
+            "名词 (Noun)",
+            "wall",
+            "နံရံ"
+          ],
+          [
+            "4",
+            "地图",
+            "dìtú",
+            "名词 (Noun)",
+            "map",
+            "မြေပုံ"
+          ],
+          [
+            "5",
+            "干净",
+            "gānjìng",
+            "形容词 (Adj.)",
+            "clean",
+            "သန့်ရှင်းသည်"
+          ],
+          [
+            "6",
+            "中国*",
+            "Zhōngguó",
+            "专名 (Prop. N.)",
+            "China",
+            "တရုတ်နိုင်ငံ"
+          ],
+          [
+            "7",
+            "李小龙*",
+            "Lǐ Xiǎolóng",
+            "专名 (Prop. N.)",
+            "Bruce Lee (Li Xiaolong)",
+            "လီရှောင်လုံ (အမည်)"
+          ]
+        ]
+      },
+      {
+        "title": "句子与课文 — Sentences & Text",
+        "type": "text",
+        "content": [
+          "第 10 课",
+          "我们的教室  ·  Our Classroom (Review)",
+          "2A. 读一读 · Reading",
+          "《我们的教室》  —  读一读 · Short Reading / Rhyme",
+          "我是一年级二班的学生。这是我们的教室。",
+          "教室里有十六张桌子、十六把椅子和一个书架。",
+          "教室前面是黑板，教室后面的墙上是一张中国地图。",
+          "我们的教室很干净。",
+          "Wǒ shì yì niánjí èr bān de xuéshēng. Zhè shì wǒmen de jiàoshì.  ·  Jiàoshì li yǒu shíliù zhāng zhuōzi, shíliù bǎ yǐzi hé yígè shūjià.  ·  Jiàoshì qiánmiàn shì hēibǎn, jiàoshì hòumiàn de qiáng shang shì yì zhāng Zhōngguó dìtú.  ·  Wǒmen de jiàoshì hěn gānjìng.",
+          "ENGLISH TRANSLATION",
+          "I am a Grade 1, Class 2 student. This is our classroom.",
+          "Inside there are 16 desks, 16 chairs, and a bookshelf.",
+          "In front is the blackboard; on the back wall is a map of China.",
+          "Our classroom is very clean.",
+          "မြန်မာဘာသာပြန် (BURMESE)",
+          "ကျွန်တော် ပထမတန်း အခန်း (၂) က ကျောင်းသားပါ။ ဒါ စာသင်ခန်းပါ။",
+          "အခန်းထဲမှာ စားပွဲ (၁၆) လုံး၊ ကုလားထိုင် (၁၆) လုံးနဲ့ စာအုပ်စင်တစ်ခုရှိတယ်။",
+          "အရှေ့မှာ ကျောက်သင်ပုန်း၊ အနောက်နံရံမှာ တရုတ်မြေပုံရှိတယ်။",
+          "ကျွန်တော်တို့ စာသင်ခန်းက အရမ်းသန့်ရှင်းတယ်။",
+          "第 10 课",
+          "我们的教室  ·  Our Classroom (Review)",
+          "2B. 说一说 · Dialogue",
+          "《我们的教室》  —  说一说 · Review Dialogue",
+          "小华：这个书包是谁的？",
+          "小强：是小红的吗？",
+          "小华：不是，她的书包是黄的。",
+          "小强：书包里有什么？",
+          "小华：书包里有一本书和三个本子。",
+          "小强：书上有名字吗？",
+          "小华：有。啊，这个书包是李小龙的。",
+          "Xiǎohuá: Zhège shūbāo shì shéi de?  ·  Xiǎoqiáng: Shì Xiǎohóng de ma?  ·  Xiǎohuá: Bú shì, tā de shūbāo shì huáng de.  ·  Xiǎoqiáng: Shūbāo li yǒu shénme?  ·  Xiǎohuá: Shūbāo li yǒu yì běn shū hé sān gè běnzi.  ·  Xiǎoqiáng: Shū shang yǒu míngzi ma?  ·  Xiǎohuá: Yǒu. À, zhège shūbāo shì Lǐ Xiǎolóng de.",
+          "ENGLISH TRANSLATION",
+          "Xiaohua: Whose schoolbag is this?",
+          "Xiaoqiang: Is it Xiaohong's?",
+          "Xiaohua: No, her schoolbag is yellow.",
+          "Xiaoqiang: What's inside?",
+          "Xiaohua: One book and three notebooks.",
+          "Xiaoqiang: Is there a name on the book?",
+          "Xiaohua: Yes! Oh, this bag is Bruce Lee's (Li Xiaolong's)!",
+          "မြန်မာဘာသာပြန် (BURMESE)",
+          "ရှောင်ဟွာ - ဒီလွယ်အိတ်က ဘယ်သူ့ဟာလဲ?",
+          "ရှောင်ချန် - ရှောင်ဟုန်ဟာလား?",
+          "ရှောင်ဟွာ - မဟုတ်ဘူး၊ သူ့လွယ်အိတ်က အဝါရောင်ပါ။",
+          "ရှောင်ချန် - လွယ်အိတ်ထဲမှာ ဘာရှိလဲ?",
+          "ရှောင်ဟွာ - စာအုပ်တစ်အုပ်နဲ့ ဗလာစာအုပ်သုံးအုပ် ရှိတယ်။",
+          "ရှောင်ချန် - စာအုပ်ပေါ်မှာ နာမည်ပါလား?",
+          "ရှောင်ဟွာ - ပါတယ်။ ဪ ဒီလွယ်အိတ်က လီရှောင်လုံဟာပါ။"
+        ]
+      },
+      {
+        "title": "语法 — Grammar",
+        "type": "grammar",
+        "content": [
+          "第 10 课",
+          "我们的教室  ·  Our Classroom (Review)",
+          "Key Grammar Points & Example Sentences",
+          "1",
+          "Unit 2 Measure Word Review",
+          "Keep each noun paired correctly: 张 (desks/maps), 把 (chairs/rulers), 个 (bookshelves/notebooks), 本 (books).",
+          "Ex:  十六张桌子 · 十六把椅子 · 一张中国地图",
+          "2",
+          "Unit 2 Structure: 大 → 小 Order",
+          "Place larger location/school unit first before smaller unit.",
+          "Ex:  一年级二班 (Grade 1, Class 2) · 教室后面的墙上",
+          "3",
+          "Review: 是…的 & 有",
+          "Combine possession, color, and existence fluently in dialogue.",
+          "Ex:  她的书包是黄的。 · 书包里有一本书和三个本子。",
+          "学句子 (Model Sentences):   我是一年级二班的学生。   ·   教室前面的墙上是黑板。   ·   我们的教室很干净。"
+        ]
+      },
+      {
+        "title": "写汉字 — Character Writing",
+        "type": "writing",
+        "content": [
+          "第 10 课",
+          "我们的教室  ·  Our Classroom (Review)",
+          "Target Radical (本课偏旁):   口/衤/讠/女  Unit 2 Review — Four key radicals of Unit 2",
+          "吃",
+          "chī",
+          "6 strokes",
+          "口 (mouth) + 乞",
+          "裤",
+          "kù",
+          "12 strokes",
+          "衤 (clothes) + 库",
+          "说",
+          "shuō",
+          "9 strokes",
+          "讠 (speech) + 兑",
+          "妈",
+          "mā",
+          "6 strokes",
+          "女 (woman) + 马",
+          "班",
+          "bān",
+          "10 strokes",
+          "王 + 刂 + 王",
+          "图",
+          "tú",
+          "8 strokes",
+          "囗 + 冬",
+          "Writing Tip: Unit 2 Review! Notice how China writes school grades from largest to smallest: 一年级二班 (Grade 1, Class 2).",
+          "Workbook Practice (写一写汉字):  碗, 马路, 电话, 地图, 干净, 饮料, 里, 件, 服, 裤, 红"
+        ]
+      },
+      {
+        "title": "文化 — Culture",
+        "type": "culture",
+        "content": [
+          "第 10 课",
+          "我们的教室  ·  Our Classroom (Review)",
+          "Culture, Etiquette & Language Insights — 第 10 课",
+          "Proverb: 知识就是力量。",
+          "'Knowledge is power.' (Famous motto quoted across Chinese classrooms.) Encourages curiosity and lifelong reading.",
+          "School Grade Order",
+          "Chinese always moves from larger unit to smaller: 一年级二班 (Grade 1, Class 2) — just like dates (Year-Month-Day) and addresses.",
+          "Spot the Difference (p.40)",
+          "Find 3 differences between the two boys holding green apples and orange shirts! Practice describing positions with 左边/右边/上面."
+        ]
+      },
+      {
+        "title": "综合练习 — Comprehensive Exercises",
+        "type": "exercises",
+        "content": [
+          "第 10 课",
+          "我们的教室  ·  Our Classroom (Review)",
+          "Comprehensive Exercises  ·  综合练习",
+          "1. Listening (第一部分一)",
+          "Mark ✓ or ×: (1) 弟弟用筷子。(2) 妹妹很可爱。(3) 这双皮鞋是弟弟的。(4) 桌子上有一部电话。(5) 学校的后面是公园。",
+          "2. Listening Dialogue (第一部分二)",
+          "Answer 5 questions about chopsticks, black pants, Xiaohua's red shirt, bag items, and the zoo behind school.",
+          "3. Reading Comprehension (第二部分)",
+          "Answer questions: 一. 1.B 2.C 3.A 4.B 5.A   二. 1.A 2.B 3.C 4.A 5.C.",
+          "4. Hanzi & Pinyin (第三部分)",
+          "Write words: 碗, 马路, 电话, 地图, 干净, 饮料. Read: yínháng, niánjí, píxié, kuàizi, chāoshì, Zhōngguó.",
+          "Activity Mode: Complete individually or in pairs first. Full official Answer Key (参考答案) is in the Speaker Notes below."
+        ]
+      }
+    ]
+  },
+  {
+    "number": 11,
+    "zh": "小华常去图书馆",
+    "en": "Xiaohua Often Goes to the Library",
+    "sections": [
+      {
+        "title": "生词 — Vocabulary",
+        "type": "vocab",
+        "headers": [
+          "#",
+          "汉字 Char",
+          "拼音 Pinyin",
+          "词性 Cixing",
+          "English",
+          "မြန်မာဘာသာ Burmese"
+        ],
+        "rows": [
+          [
+            "1",
+            "常",
+            "cháng",
+            "副词 (Adv.)",
+            "often; frequently",
+            "မကြာခဏ"
+          ],
+          [
+            "2",
+            "表扬",
+            "biǎoyáng",
+            "动词 (Verb)",
+            "to praise",
+            "ချီးကျူးသည်"
+          ],
+          [
+            "3",
+            "喝",
+            "hē",
+            "动词 (Verb)",
+            "to drink",
+            "သောက်သည်"
+          ],
+          [
+            "4",
+            "茶",
+            "chá",
+            "名词 (Noun)",
+            "tea",
+            "လက်ဖက်ရည်"
+          ],
+          [
+            "5",
+            "酒",
+            "jiǔ",
+            "名词 (Noun)",
+            "alcohol; wine",
+            "အရက်/ဝိုင်"
+          ],
+          [
+            "6",
+            "坐",
+            "zuò",
+            "动词 (Verb)",
+            "to sit; to ride/take",
+            "ထိုင်သည် / စီးသည်"
+          ],
+          [
+            "7",
+            "地铁",
+            "dìtiě",
+            "名词 (Noun)",
+            "subway; metro",
+            "မြေအောက်ရထား"
+          ],
+          [
+            "8",
+            "那儿",
+            "nàr",
+            "代词 (Pron.)",
+            "there",
+            "ဟိုမှာ"
+          ],
+          [
+            "9",
+            "看",
+            "kàn",
+            "动词 (Verb)",
+            "to read; to look",
+            "ကြည့်သည် / ဖတ်သည်"
+          ],
+          [
+            "10",
+            "漫画",
+            "mànhuà",
+            "名词 (Noun)",
+            "comic book; manga",
+            "ကာတွန်းစာအုပ်"
+          ],
+          [
+            "11",
+            "报纸",
+            "bàozhǐ",
+            "名词 (Noun)",
+            "newspaper",
+            "သတင်းစာ"
+          ],
+          [
+            "12",
+            "汉语*",
+            "Hànyǔ",
+            "专名 (Prop. N.)",
+            "Chinese language",
+            "တရုတ်ဘာသာစကား"
+          ]
+        ]
+      },
+      {
+        "title": "句子与课文 — Sentences & Text",
+        "type": "text",
+        "content": [
+          "第 11 课",
+          "小华常去图书馆  ·  Xiaohua Often Goes to the Library",
+          "★ 重点词 Focus:",
+          "常",
+          "常常",
+          "不常",
+          "Single Adverb · 常 + 动词",
+          "哥哥常打篮球。",
+          "Gēge cháng dǎ lánqiú.",
+          "Older brother often plays basketball.",
+          "老师常表扬我们。",
+          "Lǎoshī cháng biǎoyáng wǒmen.",
+          "The teacher often praises us.",
+          "Doubled Adverb · 常常 + 动词",
+          "爷爷常常喝茶。",
+          "Yéye chángcháng hē chá.",
+          "Grandpa often drinks tea.",
+          "奶奶常常说汉语。",
+          "Nǎinai chángcháng shuō Hànyǔ.",
+          "Grandma often speaks Chinese.",
+          "Negative Form · 不常 + 动词",
+          "爸爸不常喝酒。",
+          "Bàba bù cháng hē jiǔ.",
+          "Dad doesn't often drink alcohol.",
+          "妈妈不常坐地铁。",
+          "Māma bù cháng zuò dìtiě.",
+          "Mom doesn't often take the subway.",
+          "第 11 课",
+          "小华常去图书馆  ·  Xiaohua Often Goes to the Library",
+          "《小华常去图书馆》  —  Xiaohua Often Goes to the Library  ·  ရှောင်ဟွာ စာကြည့်တိုက်ကို မကြာခဏ သွားတယ်",
+          "学校有一个图书馆，那儿有很多书。中午，小华常常去图书馆。他常看漫画，不常看报纸。",
+          "Xuéxiào yǒu yígè túshūguǎn, nàr yǒu hěn duō shū. Zhōngwǔ, Xiǎohuá chángcháng qù túshūguǎn. Tā cháng kàn mànhuà, bù cháng kàn bàozhǐ.",
+          "ENGLISH TRANSLATION",
+          "The school has a library, and there are many books there. At noon, Xiaohua often goes to the library. He often reads comics and doesn't often read newspapers.",
+          "မြန်မာဘာသာပြန် (BURMESE)",
+          "ကျောင်းမှာ စာကြည့်တိုက်တစ်ခုရှိပြီး အဲဒီမှာ စာအုပ်တွေအများကြီးရှိတယ်။ နေ့လယ်ဘက်မှာ ရှောင်ဟွာ စာကြည့်တိုက်ကို မကြာခဏသွားတယ်။ သူ ကာတွန်းစာအုပ် မကြာခဏဖတ်ပြီး သတင်းစာတော့ သိပ်မဖတ်ဘူး။"
+        ]
+      },
+      {
+        "title": "语法 — Grammar",
+        "type": "grammar",
+        "content": [
+          "第 11 课",
+          "小华常去图书馆  ·  Xiaohua Often Goes to the Library",
+          "Key Grammar Points & Example Sentences",
+          "1",
+          "Frequency Adverb: 常 / 常常 (often)",
+          "Place 常(常) right BEFORE the verb. Either single 常 or doubled 常常 works.",
+          "Ex:  爷爷常常喝茶。(Grandpa often drinks tea.) · 哥哥常打篮球。",
+          "2",
+          "Negative Form: 不 + 常 + [Verb]",
+          "Always use single 常 (NOT 常常) after 不 to mean 'not often'.",
+          "Ex:  妈妈不常坐地铁。(Mom doesn't often take the subway.)",
+          "3",
+          "Verb 坐 (take transport) & 看 (read)",
+          "Use 坐 for vehicles (坐地铁) and 看 for reading print (看漫画, 看报纸).",
+          "Ex:  他常看漫画，不常看报纸。",
+          "学句子 (Model Sentences):   哥哥常打篮球。   ·   爷爷常常喝茶。   ·   妈妈不常坐地铁。"
+        ]
+      },
+      {
+        "title": "写汉字 — Character Writing",
+        "type": "writing",
+        "content": [
+          "第 11 课",
+          "小华常去图书馆  ·  Xiaohua Often Goes to the Library",
+          "Target Radical (本课偏旁):   氵  三点水 (sāndiǎnshuǐ) — Water radical: left side",
+          "河",
+          "hé",
+          "8 strokes",
+          "氵 (left) + 可 (right)",
+          "游",
+          "yóu",
+          "12 strokes",
+          "氵 (left) + 斿 (right)",
+          "汉",
+          "hàn",
+          "5 strokes",
+          "氵 (left) + 又 (right)",
+          "漂",
+          "piào",
+          "14 strokes",
+          "氵 (left) + 票 (right)",
+          "茶",
+          "chá",
+          "9 strokes",
+          "艹 (top) + 人 + 木",
+          "看",
+          "kàn",
+          "9 strokes",
+          "手 (top) + 目 (bottom)",
+          "Writing Tip: For 三点水 (氵), align the three strokes in a gentle outward arc: 点 → 点 (shifted slightly left) → 提 (flicking sharply upward).",
+          "Workbook Practice (写一写汉字):  常 (11), 喝 (12), 茶 (9), 酒 (10), 坐 (7), 看 (9), 报 (7)"
+        ]
+      },
+      {
+        "title": "文化 — Culture",
+        "type": "culture",
+        "content": [
+          "第 11 课",
+          "小华常去图书馆  ·  Xiaohua Often Goes to the Library",
+          "Culture, Etiquette & Language Insights — 第 11 课",
+          "Chinese Tea Culture (喝茶)",
+          "Offering tea to elders and guests is a classic sign of respect and hospitality. Notice the character 茶 combines 艹 (grass), 人 (person), and 木 (tree).",
+          "Radical 氵 (Water & Liquids)",
+          "Look for 三点水 (氵) in rivers, liquids, and swimming words: 河, 湖, 游, 酒, 汉 (Han river → 汉语/汉字).",
+          "看 for Both 'Watch' & 'Read'",
+          "Chinese uses 看 for reading books/newspapers/comics (看书, 看漫画, 看报纸) as well as watching TV (看电视)."
+        ]
+      },
+      {
+        "title": "综合练习 — Comprehensive Exercises",
+        "type": "exercises",
+        "content": [
+          "第 11 课",
+          "小华常去图书馆  ·  Xiaohua Often Goes to the Library",
+          "Comprehensive Exercises  ·  综合练习",
+          "1. Listen & Choose (测一测二)",
+          "Answer 4 questions: (1) 奶奶常常说汉语。(2) 我常喝茶。(3) 哥哥不常打乒乓球。(4) 姐姐常看报纸，不常看漫画。",
+          "2. Listen & Draw (测一测三)",
+          "Draw per instruction: 桌子上有一本蓝色的漫画书.",
+          "3. Complete Words (测一测四)",
+          "Write: 1.漫画   2.喝茶   3.看书   4.报纸   5.酒   6.地铁.",
+          "4. Textbook Game (说一说 p.44)",
+          "Talk with a friend: What do you often do together? 玩滑板 · 踢足球 · 打乒乓球 · 打篮球.",
+          "Activity Mode: Complete individually or in pairs first. Full official Answer Key (参考答案) is in the Speaker Notes below."
+        ]
+      }
+    ]
+  },
+  {
+    "number": 12,
+    "zh": "小红也学中文",
+    "en": "Xiaohong Also Studies Chinese",
+    "sections": [
+      {
+        "title": "生词 — Vocabulary",
+        "type": "vocab",
+        "headers": [
+          "#",
+          "汉字 Char",
+          "拼音 Pinyin",
+          "词性 Cixing",
+          "English",
+          "မြန်မာဘာသာ Burmese"
+        ],
+        "rows": [
+          [
+            "1",
+            "也",
+            "yě",
+            "副词 (Adv.)",
+            "also; too",
+            "လည်း"
+          ],
+          [
+            "2",
+            "学",
+            "xué",
+            "动词 (Verb)",
+            "to study; to learn",
+            "လေ့လာသည်/သင်ယူသည်"
+          ],
+          [
+            "3",
+            "馒头",
+            "mántou",
+            "名词 (Noun)",
+            "steamed bun",
+            "ပေါက်စီအလွတ်"
+          ],
+          [
+            "4",
+            "铅笔",
+            "qiānbǐ",
+            "名词 (Noun)",
+            "pencil",
+            "ခဲတံ"
+          ],
+          [
+            "5",
+            "香蕉",
+            "xiāngjiāo",
+            "名词 (Noun)",
+            "banana",
+            "ငှက်ပျောသီး"
+          ],
+          [
+            "6",
+            "橙子",
+            "chéngzi",
+            "名词 (Noun)",
+            "orange (fruit)",
+            "လိမ္မော်သီး"
+          ],
+          [
+            "7",
+            "网球",
+            "wǎngqiú",
+            "名词 (Noun)",
+            "tennis",
+            "တင်းနစ်"
+          ],
+          [
+            "8",
+            "爱好",
+            "àihào",
+            "名词 (Noun)",
+            "hobby; interest",
+            "ဝါသနာ"
+          ],
+          [
+            "9",
+            "一样",
+            "yíyàng",
+            "形容词 (Adj.)",
+            "the same",
+            "တူညီသည်"
+          ],
+          [
+            "10",
+            "动画片",
+            "dònghuàpiānr",
+            "名词 (Noun)",
+            "cartoon; animation",
+            "ကာတွန်းကား"
+          ],
+          [
+            "11",
+            "周末",
+            "zhōumò",
+            "名词 (Noun)",
+            "weekend",
+            "စနေတနင်္ဂနွေ"
+          ],
+          [
+            "12",
+            "中文*",
+            "Zhōngwén",
+            "专名 (Prop. N.)",
+            "Chinese (written/subject)",
+            "တရုတ်စာ"
+          ]
+        ]
+      },
+      {
+        "title": "句子与课文 — Sentences & Text",
+        "type": "text",
+        "content": [
+          "第 12 课",
+          "小红也学中文  ·  Xiaohong Also Studies Chinese",
+          "★ 重点词 Focus:",
+          "也",
+          "也是",
+          "也常",
+          "Same Trait or Action · ……也……",
+          "我的眼睛是黑的，头发也是黑的。",
+          "Wǒ de yǎnjing shì hēi de, tóufa yě shì hēi de.",
+          "My eyes are black, and my hair is also black.",
+          "小华吃馒头，小明也吃馒头。",
+          "Xiǎohuá chī mántou, Xiǎomíng yě chī mántou.",
+          "Xiaohua eats steamed buns; Xiaoming does too.",
+          "我有很多铅笔，他也有很多铅笔。",
+          "Wǒ yǒu hěn duō qiānbǐ, tā yě yǒu hěn duō qiānbǐ.",
+          "I have many pencils; he also has many.",
+          "Same Subject, Two Items · 也喜欢 / 也爱 / 也常",
+          "弟弟喜欢香蕉，也喜欢橙子。",
+          "Dìdi xǐhuan xiāngjiāo, yě xǐhuan chéngzi.",
+          "Little brother likes bananas, and oranges too.",
+          "我爱爸爸，也爱妈妈。",
+          "Wǒ ài bàba, yě ài māma.",
+          "I love Dad, and I also love Mom.",
+          "哥哥常打篮球，也常打网球。",
+          "Gēge cháng dǎ lánqiú, yě cháng dǎ wǎngqiú.",
+          "Older brother often plays basketball and tennis too.",
+          "第 12 课",
+          "小红也学中文  ·  Xiaohong Also Studies Chinese",
+          "《小红也学中文》  —  Xiaohong Also Studies Chinese  ·  ရှောင်ဟုန်လည်း တရုတ်စာ လေ့လာတယ်",
+          "小红是小华的同学，也是小华的好朋友。小华学中文，小红也学中文。他们的爱好也一样，小华喜欢动画片，小红也喜欢。周末他们常常看动画片。",
+          "Xiǎohóng shì Xiǎohuá de tóngxué, yě shì Xiǎohuá de hǎo péngyou. Xiǎohuá xué Zhōngwén, Xiǎohóng yě xué Zhōngwén. Tāmen de àihào yě yíyàng, Xiǎohuá xǐhuan dònghuàpiānr, Xiǎohóng yě xǐhuan. Zhōumò tāmen chángcháng kàn dònghuàpiānr.",
+          "ENGLISH TRANSLATION",
+          "Xiaohong is Xiaohua's classmate, and also his good friend. Xiaohua studies Chinese, and Xiaohong also studies Chinese. Their hobbies are the same too — Xiaohua likes cartoons, and Xiaohong does too. On weekends they often watch cartoons.",
+          "မြန်မာဘာသာပြန် (BURMESE)",
+          "ရှောင်ဟုန်က ရှောင်ဟွာရဲ့ အတန်းဖော်ဖြစ်သလို သူငယ်ချင်းကောင်းလည်း ဖြစ်တယ်။ ရှောင်ဟွာ တရုတ်စာသင်သလို ရှောင်ဟုန်လည်း သင်တယ်။ သူတို့ဝါသနာလည်း တူတယ်။ စနေတနင်္ဂနွေမှာ ကာတွန်းကားတွေ မကြာခဏ ကြည့်ကြတယ်။"
+        ]
+      },
+      {
+        "title": "语法 — Grammar",
+        "type": "grammar",
+        "content": [
+          "第 12 课",
+          "小红也学中文  ·  Xiaohong Also Studies Chinese",
+          "Key Grammar Points & Example Sentences",
+          "1",
+          "Adverb 也 (also / too)",
+          "ALWAYS place 也 directly before the verb or adjective — never at the end of a sentence!",
+          "Ex:  小红也学中文。(Xiaohong also studies Chinese.) — NOT 学中文也!",
+          "2",
+          "Combining 也 + 常 / 喜欢",
+          "Put 也 BEFORE other adverbs like 常.",
+          "Ex:  哥哥常打篮球，也常打网球。(He often plays basketball, and tennis too.)",
+          "3",
+          "Sharing Traits: 一样 (the same)",
+          "Describe matching hobbies or objects cleanly.",
+          "Ex:  他们的爱好也一样。(Their hobbies are the same too.)",
+          "学句子 (Model Sentences):   小华学中文，小红也学中文。   ·   弟弟喜欢香蕉，也喜欢橙子。   ·   他们的爱好也一样。"
+        ]
+      },
+      {
+        "title": "写汉字 — Character Writing",
+        "type": "writing",
+        "content": [
+          "第 12 课",
+          "小红也学中文  ·  Xiaohong Also Studies Chinese",
+          "Target Radical (本课偏旁):   又  又字旁 (yòuzìpáng) — Hand/again radical",
+          "对",
+          "duì",
+          "5 strokes",
+          "又 (left) + 寸 (right)",
+          "难",
+          "nán",
+          "10 strokes",
+          "又 (left) + 隹 (right)",
+          "欢",
+          "huān",
+          "6 strokes",
+          "又 (left) + 欠 (right)",
+          "也",
+          "yě",
+          "3 strokes",
+          "横折钩→竖→竖弯钩",
+          "学",
+          "xué",
+          "8 strokes",
+          "点→点→撇→冖→子",
+          "样",
+          "yàng",
+          "10 strokes",
+          "木 (left) + 羊 (right)",
+          "Writing Tip: When 又 appears on the left side (对, 难, 欢), its bottom falling stroke (捺) shortens into a neat dot (点) so it doesn't collide with the right side.",
+          "Workbook Practice (写一写汉字):  也 (3), 学 (8), 爱 (10), 好 (6), 文 (4), 周 (8), 样 (10)"
+        ]
+      },
+      {
+        "title": "文化 — Culture",
+        "type": "culture",
+        "content": [
+          "第 12 课",
+          "小红也学中文  ·  Xiaohong Also Studies Chinese",
+          "Culture, Etiquette & Language Insights — 第 12 课",
+          "Riddle on p.48: 人有它大，天没有它大。",
+          "Answer: 一 (one)! 人 + 一 = 大 (big), while 天 (sky) minus 一 = 大! A classic Hanzi addition/subtraction riddle.",
+          "Tone Sandhi of 一样 (yíyàng)",
+          "Before a 4th-tone syllable (样 yàng), 一 shifts from 1st tone (yī) to 2nd tone (yí) → yíyàng.",
+          "中文 vs 汉语",
+          "汉语 emphasizes the spoken language of the Han people; 中文 refers broadly to Chinese as a written language or school subject."
+        ]
+      },
+      {
+        "title": "综合练习 — Comprehensive Exercises",
+        "type": "exercises",
+        "content": [
+          "第 12 课",
+          "小红也学中文  ·  Xiaohong Also Studies Chinese",
+          "Comprehensive Exercises  ·  综合练习",
+          "1. Listen & Mark (测一测一)",
+          "Mark ✓ or ×: (1) 桌子上有三个橙子。(2) 他常打网球。(3) 他不喜欢香蕉。",
+          "2. Listen & Choose (测一测二)",
+          "Answer 3 questions: (1) 姐姐喜欢什么？ (2) 谁常打网球？ (3) 谁常看动画片？",
+          "3. Complete Words (测一测三)",
+          "Write: 1.文 (中文)   2.香 (香蕉)   3.动 (动画片)   4.周 (周末)   5.样 (一样).",
+          "4. Practice 也 Placement",
+          "Combine pairs using 也: 我吃馒头 + 他吃馒头 → 他也吃馒头。 Keep 也 strictly before the verb!",
+          "Activity Mode: Complete individually or in pairs first. Full official Answer Key (参考答案) is in the Speaker Notes below."
+        ]
+      }
+    ]
+  }
+]

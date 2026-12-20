@@ -1,0 +1,734 @@
+[
+  {
+    "number": 7,
+    "zh": "小华的衣服是红的",
+    "en": "Xiaohua's Clothes Are Red",
+    "sections": [
+      {
+        "title": "生词 — Vocabulary",
+        "type": "vocab",
+        "headers": [
+          "#",
+          "汉字 Char",
+          "拼音 Pinyin",
+          "词性 Cixing",
+          "English",
+          "မြန်မာဘာသာ Burmese"
+        ],
+        "rows": [
+          [
+            "1",
+            "衣服",
+            "yīfu",
+            "名词 (Noun)",
+            "clothes",
+            "အဝတ်အစား"
+          ],
+          [
+            "2",
+            "红",
+            "hóng",
+            "形容词 (Adj.)",
+            "red",
+            "အနီရောင်"
+          ],
+          [
+            "3",
+            "皮鞋",
+            "píxié",
+            "名词 (Noun)",
+            "leather shoes",
+            "သားရေဖိနပ်"
+          ],
+          [
+            "4",
+            "黑",
+            "hēi",
+            "形容词 (Adj.)",
+            "black",
+            "အနက်ရောင်"
+          ],
+          [
+            "5",
+            "裤子",
+            "kùzi",
+            "名词 (Noun)",
+            "pants; trousers",
+            "ဘောင်းဘီ"
+          ],
+          [
+            "6",
+            "条",
+            "tiáo",
+            "量词 (M.W.)",
+            "measure word for pants/skirts",
+            "ဘောင်းဘီ/စကတ် ရေတွက်ပစ္စည်း"
+          ],
+          [
+            "7",
+            "裙子",
+            "qúnzi",
+            "名词 (Noun)",
+            "skirt; dress",
+            "စကတ် / ဂါဝန်"
+          ],
+          [
+            "8",
+            "黄",
+            "huáng",
+            "形容词 (Adj.)",
+            "yellow",
+            "အဝါရောင်"
+          ],
+          [
+            "9",
+            "颜色",
+            "yánsè",
+            "名词 (Noun)",
+            "color",
+            "အရောင်"
+          ],
+          [
+            "10",
+            "帽子",
+            "màozi",
+            "名词 (Noun)",
+            "hat; cap",
+            "ဦးထုပ်"
+          ],
+          [
+            "11",
+            "件",
+            "jiàn",
+            "量词 (M.W.)",
+            "measure word for shirts/coats",
+            "အင်္ကျီ ရေတွက်ပစ္စည်း"
+          ],
+          [
+            "12",
+            "说",
+            "shuō",
+            "动词 (Verb)",
+            "to say; to speak",
+            "ပြောသည်"
+          ]
+        ]
+      },
+      {
+        "title": "句子与课文 — Sentences & Text",
+        "type": "text",
+        "content": [
+          "第 7 课",
+          "小华的衣服是红的  ·  Xiaohua's Clothes Are Red",
+          "★ 重点词 Focus:",
+          "是……的",
+          "红 / 黑 / 白 / 蓝 / 黄",
+          "件 / 条 / 双",
+          "什么颜色",
+          "Colors with 是…的 · 颜色描述",
+          "爸爸的皮鞋是黑的。  (Bàba de píxié shì hēi de.)",
+          "Dad's leather shoes are black.",
+          "爸爸的衣服是红的。  (Bàba de yīfu shì hóng de.)",
+          "Dad's clothes are red.",
+          "爸爸的裤子是蓝的。  (Bàba de kùzi shì lán de.)",
+          "Dad's pants are blue.",
+          "Measure Words · 条 / 双",
+          "这条白裙子是妹妹的。  (Zhè tiáo bái qúnzi shì mèimei de.)",
+          "This white skirt is younger sister's.",
+          "这条黄裤子是小强的。  (Zhè tiáo huáng kùzi shì Xiǎoqiáng de.)",
+          "These yellow pants are Xiaoqiang's.",
+          "这双黑皮鞋是爸爸的。  (Zhè shuāng hēi píxié shì bàba de.)",
+          "This pair of black shoes is Dad's.",
+          "Asking Color · 什么颜色的？",
+          "你的裙子是什么颜色的？  (Nǐ de qúnzi shì shénme yánsè de?)",
+          "What color is your skirt?",
+          "爸爸的皮鞋是什么颜色的？  (Bàba de píxié shì shénme yánsè de?)",
+          "What color are Dad's shoes?",
+          "小强的帽子是什么颜色的？  (Xiǎoqiáng de màozi shì shénme yánsè de?)",
+          "What color is Xiaoqiang's hat?",
+          "第 7 课",
+          "小华的衣服是红的  ·  Xiaohua's Clothes Are Red",
+          "《小华的衣服是红的》  —  Xiaohua's Clothes Are Red  ·  ရှောင်ဟွာရဲ့ အဝတ်အစားက အနီရောင်ပါ",
+          "妹妹问小华：“哥哥，这件白衣服是你的吗？”小华说：“不是我的，是小明的。那件是我的，我的衣服是红的。”",
+          "Mèimei wèn Xiǎohuá: “Gēge, zhè jiàn bái yīfu shì nǐ de ma?” Xiǎohuá shuō: “Bú shì wǒ de, shì Xiǎomíng de. Nà jiàn shì wǒ de, wǒ de yīfu shì hóng de.”",
+          "ENGLISH TRANSLATION",
+          "Younger sister asks Xiaohua: 'Older brother, is this white shirt yours?' Xiaohua says: 'It's not mine, it's Xiaoming's. That one is mine; my shirt is red.'",
+          "မြန်မာဘာသာပြန် (BURMESE)",
+          "ညီမလေးက ရှောင်ဟွာကို မေးတယ် - 'အစ်ကို ဒီအင်္ကျီအဖြူက အစ်ကို့ဟာလား?' ရှောင်ဟွာက - 'ငါ့ဟာမဟုတ်ဘူး၊ ရှောင်မင်ဟာပါ။ ဟိုတစ်ထည်က ငါ့ဟာ၊ ငါ့အင်္ကျီက အနီရောင်ပါ။'"
+        ]
+      },
+      {
+        "title": "语法 — Grammar",
+        "type": "grammar",
+        "content": [
+          "第 7 课",
+          "小华的衣服是红的  ·  Xiaohua's Clothes Are Red",
+          "Key Grammar Points & Example Sentences",
+          "1",
+          "The 是…的 Pattern for Colors",
+          "Use [Item] + 是 + [Color] + 的 to highlight an object's color category.",
+          "Ex:  爸爸的皮鞋是黑的。(Dad's shoes are black.) · 我的衣服是红的。",
+          "2",
+          "Asking Color: 是什么颜色的？",
+          "Keep exact statement order and swap the color for 什么颜色.",
+          "Ex:  你的裙子是什么颜色的？(What color is your skirt?)",
+          "3",
+          "Clothing Measure Words",
+          "Match 件 (tops/coats), 条 (pants/skirts), 双 (shoes/socks).",
+          "Ex:  这件白衣服 · 这条黄裤子 · 这双黑皮鞋",
+          "学句子 (Model Sentences):   爸爸的皮鞋是黑的。   ·   这条白裙子是妹妹的。   ·   你的裙子是什么颜色的？"
+        ]
+      },
+      {
+        "title": "写汉字 — Character Writing",
+        "type": "writing",
+        "content": [
+          "第 7 课",
+          "小华的衣服是红的  ·  Xiaohua's Clothes Are Red",
+          "Target Radical (本课偏旁):   衤  衣字旁 (yīzìpáng) — Clothing radical: 5 strokes (two dots!)",
+          "衬",
+          "chèn",
+          "8 strokes",
+          "衤 (left) + 寸 (right)",
+          "衫",
+          "shān",
+          "8 strokes",
+          "衤 (left) + 彡 (right)",
+          "裤",
+          "kù",
+          "12 strokes",
+          "衤 (left) + 库 (right)",
+          "裙",
+          "qún",
+          "12 strokes",
+          "衤 (left) + 君 (right)",
+          "红",
+          "hóng",
+          "6 strokes",
+          "纟 (left) + 工 (right)",
+          "件",
+          "jiàn",
+          "6 strokes",
+          "亻 (left) + 牛 (right)",
+          "Writing Tip: Be careful! 衣字旁 (衤) has TWO dots/short strokes on the right (like 裤, 裙, 衬衫). Don't confuse it with 示字旁 (礻), which has only ONE dot.",
+          "Workbook Practice (写一写汉字):  黑 (12), 衣 (6), 裤 (12), 条 (7), 黄 (11), 红 (6), 件 (6)"
+        ]
+      },
+      {
+        "title": "文化 — Culture",
+        "type": "culture",
+        "content": [
+          "第 7 课",
+          "小华的衣服是红的  ·  Xiaohua's Clothes Are Red",
+          "Culture, Etiquette & Language Insights — 第 7 课",
+          "Clothing Measure Words",
+          "Chinese chooses measure words by shape: 一件衣服 (tops/coats), 一条裤子/裙子 (long items), 一双皮鞋 (pairs), 一顶帽子 (hats).",
+          "Symbolism of Red (红) & Yellow (黄)",
+          "Red symbolizes joy, luck, and celebration in Chinese culture; yellow was historically associated with royalty and warmth.",
+          "Radical 衤 (Clothing)",
+          "Whenever you spot 衤 on the left of a character (衬, 衫, 裤, 裙), you can guess it relates to clothing or fabric!"
+        ]
+      },
+      {
+        "title": "综合练习 — Comprehensive Exercises",
+        "type": "exercises",
+        "content": [
+          "第 7 课",
+          "小华的衣服是红的  ·  Xiaohua's Clothes Are Red",
+          "Comprehensive Exercises  ·  综合练习",
+          "1. Listen & Color (测一测一)",
+          "Color per script: (1) 两个红苹果 (2) 绿裙子 (3) 蓝杯子 (4) 小黑狗.",
+          "2. Complete the Words (测一测二)",
+          "Write: (1) 黑 (black)   (2) 衣 (clothes)   (3) 裤 (pants).",
+          "3. Fill in Blanks (测一测三)",
+          "Write: 条 (MW) · 黄 (yellow) · 颜色 (color) · 说 (say) · 红 (red) · 件 (MW).",
+          "4. Textbook Game (生日晚会 p.28)",
+          "Pick a matching outfit for Xiaohua going to Xiaohong's birthday party and describe the colors in Mandarin.",
+          "Activity Mode: Complete individually or in pairs first. Full official Answer Key (参考答案) is in the Speaker Notes below."
+        ]
+      }
+    ]
+  },
+  {
+    "number": 8,
+    "zh": "书包里有什么",
+    "en": "What Is in the Schoolbag?",
+    "sections": [
+      {
+        "title": "生词 — Vocabulary",
+        "type": "vocab",
+        "headers": [
+          "#",
+          "汉字 Char",
+          "拼音 Pinyin",
+          "词性 Cixing",
+          "English",
+          "မြန်မာဘာသာ Burmese"
+        ],
+        "rows": [
+          [
+            "1",
+            "里",
+            "li",
+            "方位词 (Loc.)",
+            "inside; in",
+            "အထဲ"
+          ],
+          [
+            "2",
+            "块",
+            "kuài",
+            "量词 (M.W.)",
+            "piece / flat block",
+            "တုံး/ချပ် ရေတွက်ပစ္စည်း"
+          ],
+          [
+            "3",
+            "黑板",
+            "hēibǎn",
+            "名词 (Noun)",
+            "blackboard",
+            "ကျောက်သင်ပုန်း"
+          ],
+          [
+            "4",
+            "办公室",
+            "bàngōngshì",
+            "名词 (Noun)",
+            "office",
+            "ရုံးခန်း"
+          ],
+          [
+            "5",
+            "部",
+            "bù",
+            "量词 (M.W.)",
+            "measure word for phones/movies",
+            "ဖုန်း ရေတွက်ပစ္စည်း"
+          ],
+          [
+            "6",
+            "电话",
+            "diànhuà",
+            "名词 (Noun)",
+            "telephone",
+            "တယ်လီဖုန်း"
+          ],
+          [
+            "7",
+            "冰箱",
+            "bīngxiāng",
+            "名词 (Noun)",
+            "refrigerator",
+            "ရေခဲသေတ္တာ"
+          ],
+          [
+            "8",
+            "饮料",
+            "yǐnliào",
+            "名词 (Noun)",
+            "drink; beverage",
+            "အချိုရည်"
+          ],
+          [
+            "9",
+            "盒子",
+            "hézi",
+            "名词 (Noun)",
+            "box",
+            "ဘူး"
+          ],
+          [
+            "10",
+            "饼干",
+            "bǐnggān",
+            "名词 (Noun)",
+            "biscuit; cookie",
+            "ဘီစကွတ်"
+          ],
+          [
+            "11",
+            "橡皮",
+            "xiàngpí",
+            "名词 (Noun)",
+            "eraser; rubber",
+            "ခဲဖျက်"
+          ]
+        ]
+      },
+      {
+        "title": "句子与课文 — Sentences & Text",
+        "type": "text",
+        "content": [
+          "第 8 课",
+          "书包里有什么  ·  What Is in the Schoolbag?",
+          "★ 重点词 Focus:",
+          "里有",
+          "本 / 块 / 部",
+          "很多",
+          "Exact Count Inside · ……里有 + 数量",
+          "书包里有三本书。",
+          "Shūbāo li yǒu sān běn shū.",
+          "There are three books in the schoolbag.",
+          "教室里有一块黑板。",
+          "Jiàoshì li yǒu yí kuài hēibǎn.",
+          "There is a blackboard in the classroom.",
+          "办公室里有一部电话。",
+          "Bàngōngshì li yǒu yí bù diànhuà.",
+          "There is a telephone in the office.",
+          "Many Items Inside · ……里有很多……",
+          "衣柜里有很多衣服。",
+          "Yīguì li yǒu hěn duō yīfu.",
+          "There are many clothes in the wardrobe.",
+          "冰箱里有很多饮料。",
+          "Bīngxiāng li yǒu hěn duō yǐnliào.",
+          "There are many drinks in the fridge.",
+          "盒子里有很多饼干。",
+          "Hézi li yǒu hěn duō bǐnggān.",
+          "There are many cookies in the box.",
+          "第 8 课",
+          "书包里有什么  ·  What Is in the Schoolbag?",
+          "《书包里有什么》  —  What Is in the Schoolbag?  ·  ကျောင်းလွယ်အိတ်ထဲမှာ ဘာတွေရှိလဲ",
+          "老师问小华：“你的书包里有什么？”小华说：“我的书包里有三本书、两个本子、五支笔、一把尺子和一块橡皮。”",
+          "Lǎoshī wèn Xiǎohuá: “Nǐ de shūbāo li yǒu shénme?” Xiǎohuá shuō: “Wǒ de shūbāo li yǒu sān běn shū, liǎng gè běnzi, wǔ zhī bǐ, yì bǎ chǐzi hé yí kuài xiàngpí.”",
+          "ENGLISH TRANSLATION",
+          "The teacher asks Xiaohua: 'What is in your schoolbag?' Xiaohua says: 'In my schoolbag there are three books, two notebooks, five pens, one ruler, and one eraser.'",
+          "မြန်မာဘာသာပြန် (BURMESE)",
+          "ဆရာမက ရှောင်ဟွာကို မေးတယ် - 'မင်းလွယ်အိတ်ထဲမှာ ဘာတွေရှိလဲ?' ရှောင်ဟွာက - 'စာအုပ်သုံးအုပ်၊ ဗလာစာအုပ်နှစ်အုပ်၊ ဘောပင်ငါးချောင်း၊ ပေတံတစ်ချောင်းနဲ့ ခဲဖျက်တစ်တုံး ရှိပါတယ်။'"
+        ]
+      },
+      {
+        "title": "语法 — Grammar",
+        "type": "grammar",
+        "content": [
+          "第 8 课",
+          "书包里有什么  ·  What Is in the Schoolbag?",
+          "Key Grammar Points & Example Sentences",
+          "1",
+          "Existence Pattern: [Place] + 里 + 有 + [Item]",
+          "State what exists inside a container or room.",
+          "Ex:  教室里有一块黑板。(There is a blackboard in the classroom.)",
+          "2",
+          "Using 顿号 (、) in Lists",
+          "Separate listed items with 、 (not comma), and put 和 only before the final item.",
+          "Ex:  三本书、两个本子、五支笔、一把尺子和一块橡皮。",
+          "3",
+          "New Measure Words: 块 & 部",
+          "Use 块 for flat/block items and 部 for telephones or movies.",
+          "Ex:  一块黑板 · 一块橡皮 · 一部电话 (one telephone)",
+          "学句子 (Model Sentences):   书包里有三本书。   ·   教室里有一块黑板。   ·   冰箱里有很多饮料。"
+        ]
+      },
+      {
+        "title": "写汉字 — Character Writing",
+        "type": "writing",
+        "content": [
+          "第 8 课",
+          "书包里有什么  ·  What Is in the Schoolbag?",
+          "Target Radical (本课偏旁):   讠  言字旁 (yánzìpáng) — Speech/language radical: left side",
+          "说",
+          "shuō",
+          "9 strokes",
+          "讠 (left) + 兑 (right)",
+          "谁",
+          "shuí",
+          "10 strokes",
+          "讠 (left) + 隹 (right)",
+          "讲",
+          "jiǎng",
+          "6 strokes",
+          "讠 (left) + 井 (right)",
+          "读",
+          "dú",
+          "10 strokes",
+          "讠 (left) + 卖 (right)",
+          "里",
+          "lǐ",
+          "7 strokes",
+          "日 + 土",
+          "块",
+          "kuài",
+          "7 strokes",
+          "土 (left) + 夬 (right)",
+          "Writing Tip: 言字旁 (讠) is written in just two strokes: 点 (dot) → 横折提 (horizontal-down-flick upward). Keep the dot centered directly above the corner.",
+          "Workbook Practice (写一写汉字):  里 (7), 块 (7), 部 (10), 话 (8), 饼 (9), 干 (3)"
+        ]
+      },
+      {
+        "title": "文化 — Culture",
+        "type": "culture",
+        "content": [
+          "第 8 课",
+          "书包里有什么  ·  What Is in the Schoolbag?",
+          "Culture, Etiquette & Language Insights — 第 8 课",
+          "Radical 讠 (Words & Speech)",
+          "Simplified from 言, the 讠 radical marks verbs and words about language and speaking: 说, 谁, 讲, 读, 话, 语.",
+          "Listing Items with Pause Mark (、)",
+          "Notice in L8: 三本书、两个本子、五支笔、一把尺子和一块橡皮 — Chinese uses 顿号 (、) between list items and 和 only before the last item.",
+          "Everyday Measure Words",
+          "This lesson adds two essential measure words: 块 (一块黑板, 一块橡皮) and 部 (一部电话, 一部手机)."
+        ]
+      },
+      {
+        "title": "综合练习 — Comprehensive Exercises",
+        "type": "exercises",
+        "content": [
+          "第 8 课",
+          "书包里有什么  ·  What Is in the Schoolbag?",
+          "Comprehensive Exercises  ·  综合练习",
+          "1. Listen & Mark (测一测一)",
+          "Mark ✓ or ×: (1) 房间里有一部电话。(2) 衣柜里有很多衣服。(3) 教室里有一块黑板。",
+          "2. Listen & Choose (测一测二)",
+          "Answer 3 listening questions about counts in the schoolbag, classroom, and park.",
+          "3. Match Measure Words (测一测三)",
+          "Match nouns to measure words: 书 → 本 · 尺子 → 把 · 黑板 → 块 · 电话 → 部 · 筷子 → 双.",
+          "4. Textbook Game (猜一猜 p.32)",
+          "Guess what's inside 陈老师的包! Practice saying: 陈老师的包里有电话、书、尺子、笔…",
+          "Activity Mode: Complete individually or in pairs first. Full official Answer Key (参考答案) is in the Speaker Notes below."
+        ]
+      }
+    ]
+  },
+  {
+    "number": 9,
+    "zh": "学校前面是马路",
+    "en": "In Front of the School Is a Road",
+    "sections": [
+      {
+        "title": "生词 — Vocabulary",
+        "type": "vocab",
+        "headers": [
+          "#",
+          "汉字 Char",
+          "拼音 Pinyin",
+          "词性 Cixing",
+          "English",
+          "မြန်မာဘာသာ Burmese"
+        ],
+        "rows": [
+          [
+            "1",
+            "前面",
+            "qiánmiàn",
+            "方位词 (Loc.)",
+            "front; in front of",
+            "အရှေ့ဘက်"
+          ],
+          [
+            "2",
+            "马路",
+            "mǎlù",
+            "名词 (Noun)",
+            "road; street",
+            "ကားလမ်း"
+          ],
+          [
+            "3",
+            "对面",
+            "duìmiàn",
+            "方位词 (Loc.)",
+            "opposite; across from",
+            "မျက်နှာချင်းဆိုင်"
+          ],
+          [
+            "4",
+            "银行",
+            "yínháng",
+            "名词 (Noun)",
+            "bank",
+            "ဘဏ်"
+          ],
+          [
+            "5",
+            "后面",
+            "hòumiàn",
+            "方位词 (Loc.)",
+            "back; behind",
+            "အနောက်ဘက်"
+          ],
+          [
+            "6",
+            "超市",
+            "chāoshì",
+            "名词 (Noun)",
+            "supermarket",
+            "စူပါမားကတ်"
+          ],
+          [
+            "7",
+            "邮局",
+            "yóujú",
+            "名词 (Noun)",
+            "post office",
+            "စာတိုက်"
+          ],
+          [
+            "8",
+            "地方",
+            "dìfang",
+            "名词 (Noun)",
+            "place",
+            "နေရာ"
+          ],
+          [
+            "9",
+            "游乐场",
+            "yóulèchǎng",
+            "名词 (Noun)",
+            "amusement park",
+            "ကစားကွင်း/အပန်းဖြေဥယျာဉ်"
+          ],
+          [
+            "10",
+            "门口",
+            "ménkǒu",
+            "名词 (Noun)",
+            "doorway; entrance",
+            "တံခါးဝ/ဝင်ပေါက်"
+          ],
+          [
+            "11",
+            "车站",
+            "chēzhàn",
+            "名词 (Noun)",
+            "bus/train station",
+            "ကားဂိတ်/ဘူတာရုံ"
+          ]
+        ]
+      },
+      {
+        "title": "句子与课文 — Sentences & Text",
+        "type": "text",
+        "content": [
+          "第 9 课",
+          "学校前面是马路  ·  In Front of the School Is a Road",
+          "★ 重点词 Focus:",
+          "左边 / 右边",
+          "对面",
+          "前面 / 后面",
+          "在 / 是",
+          "Left & Right · 左边 / 右边",
+          "小华的左边是妈妈。",
+          "Xiǎohuá de zuǒbiān shì māma.",
+          "Mom is on Xiaohua's left.",
+          "小华的右边是爸爸。",
+          "Xiǎohuá de yòubiān shì bàba.",
+          "Dad is on Xiaohua's right.",
+          "Opposite · 对面",
+          "学校对面是银行。",
+          "Xuéxiào duìmiàn shì yínháng.",
+          "Opposite the school is the bank.",
+          "银行对面是学校。",
+          "Yínháng duìmiàn shì xuéxiào.",
+          "Opposite the bank is the school.",
+          "Front & Back with 在 · 在……前面/后面",
+          "马路在小华家前面。",
+          "Mǎlù zài Xiǎohuá jiā qiánmiàn.",
+          "The road is in front of Xiaohua's home.",
+          "动物园在小华家后面。",
+          "Dòngwùyuán zài Xiǎohuá jiā hòumiàn.",
+          "The zoo is behind Xiaohua's home.",
+          "第 9 课",
+          "学校前面是马路  ·  In Front of the School Is a Road",
+          "《学校前面是马路》  —  In Front of the School Is a Road  ·  ကျောင်းရှေ့မှာ ကားလမ်းရှိတယ်",
+          "这是小华的学校。学校前面是马路，后面是公园。超市在学校的左边，银行和邮局在学校的右边，学校对面是什么地方？是游乐场。游乐场的门口有一个车站。",
+          "Zhè shì Xiǎohuá de xuéxiào. Xuéxiào qiánmiàn shì mǎlù, hòumiàn shì gōngyuán. Chāoshì zài xuéxiào de zuǒbiān, yínháng hé yóujú zài xuéxiào de yòubiān, xuéxiào duìmiàn shì shénme dìfang? Shì yóulèchǎng. Yóulèchǎng de ménkǒu yǒu yígè chēzhàn.",
+          "ENGLISH TRANSLATION",
+          "This is Xiaohua's school. In front of the school is a road, and behind it is a park. The supermarket is on the left, the bank and post office are on the right. What is opposite the school? An amusement park! At its entrance there is a bus station.",
+          "မြန်မာဘာသာပြန် (BURMESE)",
+          "ဒါ ရှောင်ဟွာရဲ့ ကျောင်းပါ။ ကျောင်းရှေ့မှာ ကားလမ်း၊ အနောက်မှာ ပန်းခြံရှိတယ်။ ဘယ်ဘက်မှာ စူပါမားကတ်၊ ညာဘက်မှာ ဘဏ်နဲ့ စာတိုက်ရှိတယ်။ မျက်နှာချင်းဆိုင်မှာ အပန်းဖြေဥယျာဉ်ရှိပြီး ဝင်ပေါက်မှာ ကားဂိတ်တစ်ခုရှိတယ်။"
+        ]
+      },
+      {
+        "title": "语法 — Grammar",
+        "type": "grammar",
+        "content": [
+          "第 9 课",
+          "学校前面是马路  ·  In Front of the School Is a Road",
+          "Key Grammar Points & Example Sentences",
+          "1",
+          "Two Location Patterns (是 vs 在)",
+          "Pattern A: [Ref] + [Dir.] + 是 + [Place].  Pattern B: [Place] + 在 + [Ref] + [Dir.].",
+          "Ex:  学校前面是马路。 ↔ 马路在学校前面。",
+          "2",
+          "Direction Words with 面 / 边",
+          "前面 (front), 后面 (back), 对面 (opposite), 左边 (left), 右边 (right).",
+          "Ex:  学校对面是银行。 / 银行对面是学校。",
+          "3",
+          "Asking Place: ... 是什么地方？",
+          "Use 什么地方 to ask what building or landmark is at a spot.",
+          "Ex:  学校对面是什么地方？→ 是游乐场。",
+          "学句子 (Model Sentences):   小华的左边是妈妈。   ·   学校对面是银行。   ·   马路在小华家前面。"
+        ]
+      },
+      {
+        "title": "写汉字 — Character Writing",
+        "type": "writing",
+        "content": [
+          "第 9 课",
+          "学校前面是马路  ·  In Front of the School Is a Road",
+          "Target Radical (本课偏旁):   女  女字旁 (nǚzìpáng) — Female radical: left side",
+          "她",
+          "tā",
+          "6 strokes",
+          "女 (left) + 也 (right)",
+          "好",
+          "hǎo",
+          "6 strokes",
+          "女 (left) + 子 (right)",
+          "妈",
+          "mā",
+          "6 strokes",
+          "女 (left) + 马 (right)",
+          "姐",
+          "jiě",
+          "8 strokes",
+          "女 (left) + 且 (right)",
+          "前",
+          "qián",
+          "9 strokes",
+          "点→撇→横→月→刂",
+          "后",
+          "hòu",
+          "6 strokes",
+          "撇→撇→横→口",
+          "Writing Tip: When 女 sits on the left side as a radical (她, 好, 妈, 姐), its final horizontal stroke tilts upward into a rising stroke (提) so it tucks neatly under the right side.",
+          "Workbook Practice (写一写汉字):  前 (9), 后 (6), 马 (3), 路 (13), 行 (6), 对 (5), 门 (3)"
+        ]
+      },
+      {
+        "title": "文化 — Culture",
+        "type": "culture",
+        "content": [
+          "第 9 课",
+          "学校前面是马路  ·  In Front of the School Is a Road",
+          "Culture, Etiquette & Language Insights — 第 9 课",
+          "Two Ways to Describe Location",
+          "A + 在 + B + Direction (超市在学校的左边) focuses on where A is; B + Direction + 是 + A (学校前面是马路) introduces what is at that spot.",
+          "Radical 女 (Family & Women)",
+          "Many warm kinship words use 女: 妈, 姐, 妹, 奶, and 好 (a woman 女 with a child 子 originally symbolized 'good / happy').",
+          "Reading City Maps",
+          "Common town landmarks in China include 超市 (supermarket), 银行 (bank), 邮局 (post office), 车站 (station), and 游乐场 (amusement park)."
+        ]
+      },
+      {
+        "title": "综合练习 — Comprehensive Exercises",
+        "type": "exercises",
+        "content": [
+          "第 9 课",
+          "学校前面是马路  ·  In Front of the School Is a Road",
+          "Comprehensive Exercises  ·  综合练习",
+          "1. Listen & Mark (测一测一)",
+          "Mark ✓ or ×: (1) 奶奶家后面是马路。(2) 银行对面是学校。",
+          "2. Listening Choice (测一测二)",
+          "Answer 5 listening questions: 1.A 2.B 3.A 4.C 5.B.",
+          "3. Read Pinyin (测一测三)",
+          "Read aloud: yínháng · chāoshì · yóujú · chēzhàn · dìfang · duìmiàn.",
+          "4. Textbook Game (怎么走最近 p.36)",
+          "Help Mom plan the shortest route from 公司 → 银行 → 超市 → 学校 (pick up Xiaohua) → 家!",
+          "Activity Mode: Complete individually or in pairs first. Full official Answer Key (参考答案) is in the Speaker Notes below."
+        ]
+      }
+    ]
+  }
+]

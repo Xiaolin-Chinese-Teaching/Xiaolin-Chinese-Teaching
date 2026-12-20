@@ -1,0 +1,787 @@
+[
+  {
+    "number": 1,
+    "zh": "西瓜大 苹果小",
+    "en": "The Watermelon Is Big, the Apple Is Small",
+    "sections": [
+      {
+        "title": "生词 — Vocabulary",
+        "type": "vocab",
+        "headers": [
+          "#",
+          "汉字 Char",
+          "拼音 Pinyin",
+          "词性 Cixing",
+          "English",
+          "မြန်မာဘာသာ Burmese"
+        ],
+        "rows": [
+          [
+            "1",
+            "西瓜",
+            "xīguā",
+            "名词 (Noun)",
+            "watermelon",
+            "ဖရဲသီး"
+          ],
+          [
+            "2",
+            "大",
+            "dà",
+            "形容词 (Adj.)",
+            "big; large",
+            "ကြီးသည်"
+          ],
+          [
+            "3",
+            "苹果",
+            "píngguǒ",
+            "名词 (Noun)",
+            "apple",
+            "ပန်းသီး"
+          ],
+          [
+            "4",
+            "小",
+            "xiǎo",
+            "形容词 (Adj.)",
+            "small; little",
+            "သေးသည်"
+          ],
+          [
+            "5",
+            "多",
+            "duō",
+            "形容词 (Adj.)",
+            "many; much",
+            "များသည်"
+          ],
+          [
+            "6",
+            "少",
+            "shǎo",
+            "形容词 (Adj.)",
+            "few; little",
+            "နည်းသည်"
+          ],
+          [
+            "7",
+            "男",
+            "nán",
+            "形容词 (Adj.)",
+            "male; boy",
+            "ယောကျ်ား / အထီး"
+          ],
+          [
+            "8",
+            "女",
+            "nǚ",
+            "形容词 (Adj.)",
+            "female; girl",
+            "မိန်းမ / အမ"
+          ],
+          [
+            "9",
+            "头发",
+            "tóufa",
+            "名词 (Noun)",
+            "hair (on head)",
+            "ဆံပင်"
+          ],
+          [
+            "10",
+            "长",
+            "cháng",
+            "形容词 (Adj.)",
+            "long",
+            "ရှည်သည်"
+          ],
+          [
+            "11",
+            "短",
+            "duǎn",
+            "形容词 (Adj.)",
+            "short (length)",
+            "တိုသည်"
+          ],
+          [
+            "12",
+            "水果",
+            "shuǐguǒ",
+            "名词 (Noun)",
+            "fruit",
+            "သစ်သီး"
+          ],
+          [
+            "13",
+            "梨",
+            "lí",
+            "名词 (Noun)",
+            "pear",
+            "သစ်တော်သီး"
+          ]
+        ]
+      },
+      {
+        "title": "句子与课文 — Sentences & Text",
+        "type": "text",
+        "content": [
+          "第 1 课",
+          "西瓜大 苹果小  ·  The Watermelon Is Big, the Apple Is Small",
+          "★ 重点词 Focus:",
+          "大 / 小",
+          "多 / 少",
+          "长 / 短",
+          "男 / 女",
+          "Size Contrast · 大小对比",
+          "西瓜大，苹果小。",
+          "Xīguā dà, píngguǒ xiǎo.",
+          "The watermelon is big; the apple is small.",
+          "篮球大，乒乓球小。",
+          "Lánqiú dà, pīngpāngqiú xiǎo.",
+          "The basketball is big; the ping-pong ball is small.",
+          "Quantity & Gender · 多少与男女",
+          "学生多，老师少。",
+          "Xuéshēng duō, lǎoshī shǎo.",
+          "There are many students and few teachers.",
+          "男同学多，女同学少。",
+          "Nán tóngxué duō, nǚ tóngxué shǎo.",
+          "There are more boy classmates than girl classmates.",
+          "Comparing Possessions · 我的 / 你的",
+          "你的苹果多，我的苹果少。",
+          "Nǐ de píngguǒ duō, wǒ de píngguǒ shǎo.",
+          "You have many apples; I have few.",
+          "你的房间大，我的房间小。",
+          "Nǐ de fángjiān dà, wǒ de fángjiān xiǎo.",
+          "Your room is big; my room is small.",
+          "你的头发长，我的头发短。",
+          "Nǐ de tóufa cháng, wǒ de tóufa duǎn.",
+          "Your hair is long; my hair is short.",
+          "第 1 课",
+          "西瓜大 苹果小  ·  The Watermelon Is Big, the Apple Is Small",
+          "《西瓜大 苹果小》  —  The Watermelon Is Big, the Apple Is Small  ·  ဖရဲသီးက ကြီးတယ်၊ ပန်းသီးက သေးတယ်",
+          "晚上我们吃水果，苹果多，梨少。哥哥吃梨，我和妹妹吃苹果。我的苹果大，妹妹的苹果小。",
+          "Wǎnshang wǒmen chī shuǐguǒ, píngguǒ duō, lí shǎo. Gēge chī lí, wǒ hé mèimei chī píngguǒ. Wǒ de píngguǒ dà, mèimei de píngguǒ xiǎo.",
+          "ENGLISH TRANSLATION",
+          "In the evening we eat fruit; there are many apples and few pears. Older brother eats a pear, and younger sister and I eat apples. My apple is big, and younger sister's apple is small.",
+          "မြန်မာဘာသာပြန် (BURMESE)",
+          "ညနေခင်းမှာ ကျွန်တော်တို့ သစ်သီးစားကြတယ်။ ပန်းသီးများပြီး သစ်တော်သီးနည်းတယ်။ အစ်ကိုက သစ်တော်သီးစားပြီး ကျွန်တော်နဲ့ ညီမလေးက ပန်းသီးစားတယ်။ ကျွန်တော့်ပန်းသီးက ကြီးပြီး ညီမလေးပန်းသီးက သေးတယ်။"
+        ]
+      },
+      {
+        "title": "语法 — Grammar",
+        "type": "grammar",
+        "content": [
+          "第 1 课",
+          "西瓜大 苹果小  ·  The Watermelon Is Big, the Apple Is Small",
+          "Key Grammar Points & Example Sentences",
+          "1",
+          "Adjective Predicate: [Noun] + [Adj.]",
+          "Directly describe size, quantity, or length without adding 是.",
+          "Ex:  西瓜大，苹果小。(Watermelons are big, apples are small.)",
+          "2",
+          "Possessive 的 (de) for Comparison",
+          "Use [Person] + 的 + [Noun] + [Adj.] to contrast two items.",
+          "Ex:  你的头发长，我的头发短。(Your hair is long, mine is short.)",
+          "3",
+          "Opposite Pairs (反义词)",
+          "Pair matching antonyms cleanly to make vivid contrasts.",
+          "Ex:  大↔小 (big/small) · 多↔少 (many/few) · 男↔女 · 长↔短",
+          "学句子 (Model Sentences):   西瓜大，苹果小。   ·   学生多，老师少。   ·   你的头发长，我的头发短。"
+        ]
+      },
+      {
+        "title": "写汉字 — Character Writing",
+        "type": "writing",
+        "content": [
+          "第 1 课",
+          "西瓜大 苹果小  ·  The Watermelon Is Big, the Apple Is Small",
+          "Target Radical (本课偏旁):   木  木字旁 (mùzìpáng) — Tree/wood radical: left or bottom",
+          "果",
+          "guǒ",
+          "8 strokes",
+          "竖→横折→横→横→横→竖→撇→捺",
+          "梨",
+          "lí",
+          "11 strokes",
+          "撇→横→竖→撇→点→竖→竖钩→横→竖→撇→捺",
+          "桌",
+          "zhuō",
+          "10 strokes",
+          "竖→横→竖→横折→横→横→横→竖→撇→捺",
+          "椅",
+          "yǐ",
+          "12 strokes",
+          "木 (left) + 奇 (right)",
+          "大",
+          "dà",
+          "3 strokes",
+          "横→撇→捺",
+          "小",
+          "xiǎo",
+          "3 strokes",
+          "竖钩→点→点",
+          "Writing Tip: The wood radical 木 appears in fruit and furniture characters (果, 梨, 桌, 椅). On the left side (椅), its right falling stroke (捺) becomes a dot (点).",
+          "Workbook Practice (写一写汉字):  大 (3), 小 (3), 多 (6), 少 (4), 长 (4), 女 (3), 男 (7)"
+        ]
+      },
+      {
+        "title": "文化 — Culture",
+        "type": "culture",
+        "content": [
+          "第 1 课",
+          "西瓜大 苹果小  ·  The Watermelon Is Big, the Apple Is Small",
+          "Culture, Etiquette & Language Insights — 第 1 课",
+          "Opposite Pairs (反义词)",
+          "Book 2 opens by pairing natural opposites: 大 ↔ 小 (big/small), 多 ↔ 少 (many/few), 男 ↔ 女 (male/female), 长 ↔ 短 (long/short).",
+          "Radical 木 (Wood / Tree)",
+          "Many Chinese characters for plants, fruits, and wooden objects carry 木, such as 苹果, 梨, 桌子, and 椅子.",
+          "No 是 with Adjectives",
+          "Chinese uses [Noun] + [Adjective] directly for contrasts (西瓜大，苹果小). Adding 是 would sound unnatural in simple descriptions."
+        ]
+      },
+      {
+        "title": "综合练习 — Comprehensive Exercises",
+        "type": "exercises",
+        "content": [
+          "第 1 课",
+          "西瓜大 苹果小  ·  The Watermelon Is Big, the Apple Is Small",
+          "Comprehensive Exercises  ·  综合练习",
+          "1. Read & Compare (学句子)",
+          "Practice pairs: 西瓜大，苹果小 · 篮球大，乒乓球小 · 学生多，老师少 · 你的房间大，我的房间小.",
+          "2. Listen & Mark (测一测二)",
+          "Listen and mark ✓ or ×: (1) 苹果多，西瓜少。(2) 女同学多，男同学少。(3) 妹妹的梨大，哥哥的梨小。",
+          "3. Fill in the Blanks (测一测三)",
+          "Complete with vocab: (1) ___ (watermelon) 大   (2) ___ (apple) 小   (3) ___ (boy student) 多   (4) ___ (female teacher) 少.",
+          "4. Textbook Game (比一比)",
+          "Look at p.4 picture: Is 苹果 or 草莓 more in number? Which fruit is bigger? Say complete sentences using 多/少 and 大/小.",
+          "Activity Mode: Complete individually or in pairs first. Full official Answer Key (参考答案) is in the Speaker Notes below."
+        ]
+      }
+    ]
+  },
+  {
+    "number": 2,
+    "zh": "今天的天气很好",
+    "en": "Today's Weather Is Very Good",
+    "sections": [
+      {
+        "title": "生词 — Vocabulary",
+        "type": "vocab",
+        "headers": [
+          "#",
+          "汉字 Char",
+          "拼音 Pinyin",
+          "词性 Cixing",
+          "English",
+          "မြန်မာဘာသာ Burmese"
+        ],
+        "rows": [
+          [
+            "1",
+            "今天",
+            "jīntiān",
+            "名词 (Noun)",
+            "today",
+            "ဒီနေ့"
+          ],
+          [
+            "2",
+            "天气",
+            "tiānqì",
+            "名词 (Noun)",
+            "weather",
+            "ရာသီဥတု"
+          ],
+          [
+            "3",
+            "很",
+            "hěn",
+            "副词 (Adv.)",
+            "very",
+            "အရမ်း / အလွန်"
+          ],
+          [
+            "4",
+            "花",
+            "huā",
+            "名词 (Noun)",
+            "flower",
+            "ပန်း"
+          ],
+          [
+            "5",
+            "漂亮",
+            "piàoliang",
+            "形容词 (Adj.)",
+            "pretty; beautiful",
+            "လှပသည်"
+          ],
+          [
+            "6",
+            "风",
+            "fēng",
+            "名词 (Noun)",
+            "wind",
+            "လေ"
+          ],
+          [
+            "7",
+            "高兴",
+            "gāoxìng",
+            "形容词 (Adj.)",
+            "happy; glad",
+            "ပျော်ရွှင်သည်"
+          ],
+          [
+            "8",
+            "脚",
+            "jiǎo",
+            "名词 (Noun)",
+            "foot",
+            "ခြေထောက်"
+          ],
+          [
+            "9",
+            "新",
+            "xīn",
+            "形容词 (Adj.)",
+            "new",
+            "အသစ်"
+          ],
+          [
+            "10",
+            "旧",
+            "jiù",
+            "形容词 (Adj.)",
+            "old (things)",
+            "အဟောင်း"
+          ],
+          [
+            "11",
+            "蓝",
+            "lán",
+            "形容词 (Adj.)",
+            "blue",
+            "အပြာရောင်"
+          ],
+          [
+            "12",
+            "云",
+            "yún",
+            "名词 (Noun)",
+            "cloud",
+            "တိမ်"
+          ],
+          [
+            "13",
+            "白",
+            "bái",
+            "形容词 (Adj.)",
+            "white",
+            "အဖြူရောင်"
+          ]
+        ]
+      },
+      {
+        "title": "句子与课文 — Sentences & Text",
+        "type": "text",
+        "content": [
+          "第 2 课",
+          "今天的天气很好  ·  Today's Weather Is Very Good",
+          "★ 重点词 Focus:",
+          "很",
+          "的",
+          "新 / 旧",
+          "漂亮 / 高兴",
+          "Simple Descriptions · 很 + 形容词",
+          "花很漂亮。",
+          "Huā hěn piàoliang.",
+          "The flowers are very pretty.",
+          "风很小。",
+          "Fēng hěn xiǎo.",
+          "The wind is very light.",
+          "我们很高兴。",
+          "Wǒmen hěn gāoxìng.",
+          "We are very happy.",
+          "Modified Nouns & Opposites · 的 + 很",
+          "今天的天气很好。",
+          "Jīntiān de tiānqì hěn hǎo.",
+          "Today's weather is very good.",
+          "爸爸的脚很大。",
+          "Bàba de jiǎo hěn dà.",
+          "Dad's feet are very big.",
+          "我的字典很新，他的字典很旧。",
+          "Wǒ de zìdiǎn hěn xīn, tā de zìdiǎn hěn jiù.",
+          "My dictionary is very new; his is very old.",
+          "第 2 课",
+          "今天的天气很好  ·  Today's Weather Is Very Good",
+          "《今天的天气很好》  —  Today's Weather Is Very Good  ·  ဒီနေ့ ရာသီဥတု အရမ်းကောင်းတယ်",
+          "今天的天气很好，天很蓝，云很白。早上我们去学校，学校很大。我们的教室很新、很漂亮。",
+          "Jīntiān de tiānqì hěn hǎo, tiān hěn lán, yún hěn bái. Zǎoshang wǒmen qù xuéxiào, xuéxiào hěn dà. Wǒmen de jiàoshì hěn xīn, hěn piàoliang.",
+          "ENGLISH TRANSLATION",
+          "Today's weather is very good; the sky is very blue and the clouds are very white. In the morning we go to school; the school is very big. Our classroom is very new and very pretty.",
+          "မြန်မာဘာသာပြန် (BURMESE)",
+          "ဒီနေ့ ရာသီဥတု အရမ်းကောင်းတယ်။ ကောင်းကင်က ပြာပြီး တိမ်တွေက ဖြူတယ်။ မနက်ခင်းမှာ ကျွန်တော်တို့ ကျောင်းသွားကြတယ်။ ကျောင်းက အရမ်းကြီးတယ်။ စာသင်ခန်းက အသစ်ဖြစ်ပြီး အရမ်းလှတယ်။"
+        ]
+      },
+      {
+        "title": "语法 — Grammar",
+        "type": "grammar",
+        "content": [
+          "第 2 课",
+          "今天的天气很好  ·  Today's Weather Is Very Good",
+          "Key Grammar Points & Example Sentences",
+          "1",
+          "Linking with 很: [Noun] + 很 + [Adj.]",
+          "In simple statements, 很 links the noun and adjective naturally (often weak 'very').",
+          "Ex:  花很漂亮。(The flowers are pretty.) · 风很小。(The wind is light.)",
+          "2",
+          "Describing Two Qualities with 、",
+          "Separate two parallel adjectives with a pause mark (、) and repeat 很.",
+          "Ex:  我们的教室很新、很漂亮。(Our classroom is very new and pretty.)",
+          "3",
+          "Modifying Nouns with 的",
+          "Attach 的 after time words or pronouns before a noun.",
+          "Ex:  今天的天气 (today's weather) · 爸爸的脚 (dad's feet) · 我的字典",
+          "学句子 (Model Sentences):   花很漂亮。   ·   今天的天气很好。   ·   我的字典很新，他的字典很旧。"
+        ]
+      },
+      {
+        "title": "写汉字 — Character Writing",
+        "type": "writing",
+        "content": [
+          "第 2 课",
+          "今天的天气很好  ·  Today's Weather Is Very Good",
+          "Target Radical (本课偏旁):   艹  草字头 (cǎozìtóu) — Grass/plant radical: always at top",
+          "蓝",
+          "lán",
+          "13 strokes",
+          "艹 (top) + 监 (bottom)",
+          "草",
+          "cǎo",
+          "9 strokes",
+          "艹 (top) + 早 (bottom)",
+          "苹",
+          "píng",
+          "8 strokes",
+          "艹 (top) + 平 (bottom)",
+          "花",
+          "huā",
+          "7 strokes",
+          "艹 (top) + 化 (bottom)",
+          "白",
+          "bái",
+          "5 strokes",
+          "撇→竖→横折→横→横",
+          "云",
+          "yún",
+          "4 strokes",
+          "横→横→撇折→点",
+          "Writing Tip: Write the grass radical 艹 first (横→竖→竖), keeping the two short vertical strokes slightly tilted inward before building the lower component.",
+          "Workbook Practice (写一写汉字):  今 (4), 天 (4), 气 (4), 很 (9), 花 (7), 风 (4), 白 (5)"
+        ]
+      },
+      {
+        "title": "文化 — Culture",
+        "type": "culture",
+        "content": [
+          "第 2 课",
+          "今天的天气很好  ·  Today's Weather Is Very Good",
+          "Culture, Etiquette & Language Insights — 第 2 课",
+          "Subtle Meaning of 很",
+          "In everyday sentences like 天很蓝 or 我很高兴, 很 often acts as a natural rhythm linker rather than a strong 'very'. Omit it mainly for direct contrasts.",
+          "Radical 艹 (Grass & Flowers)",
+          "Most characters for flowers, grasses, herbs, and leafy plants carry 艹 at the top: 花, 草, 蓝 (indigo plant), 苹.",
+          "Describing Sky & Nature",
+          "Traditional Chinese nature descriptions pair simple color and weather words symmetrically: 天很蓝，云很白，风很小."
+        ]
+      },
+      {
+        "title": "综合练习 — Comprehensive Exercises",
+        "type": "exercises",
+        "content": [
+          "第 2 课",
+          "今天的天气很好  ·  Today's Weather Is Very Good",
+          "Comprehensive Exercises  ·  综合练习",
+          "1. Write Hanzi & Pinyin (测一测一)",
+          "Fill in: (1) 花 huā   (2) 脚 jiǎo   (3) 新 xīn   (4) 今天 jīntiān   (5) 高兴 gāoxìng.",
+          "2. Listen & Mark (测一测二)",
+          "Listen and mark ✓ or ×: (1) 今天的天气很好。(2) 她很高兴。(3) 今天的风很大。",
+          "3. Match Sentences (测一测三)",
+          "Match subject to predicate: 天气 / 云 / 风 / 花  ↔  很漂亮 / 很好 / 很白 / 很小.",
+          "4. Fill in Blanks (测一测四)",
+          "Complete: (1) 我们很___ (happy)   (2) 天很蓝，___ (clouds) 很白   (3) 花很___ (pretty).",
+          "Activity Mode: Complete individually or in pairs first. Full official Answer Key (参考答案) is in the Speaker Notes below."
+        ]
+      }
+    ]
+  },
+  {
+    "number": 3,
+    "zh": "我们真高兴啊",
+    "en": "We Are Really Happy!",
+    "sections": [
+      {
+        "title": "生词 — Vocabulary",
+        "type": "vocab",
+        "headers": [
+          "#",
+          "汉字 Char",
+          "拼音 Pinyin",
+          "词性 Cixing",
+          "English",
+          "မြန်မာဘာသာ Burmese"
+        ],
+        "rows": [
+          [
+            "1",
+            "真",
+            "zhēn",
+            "副词 (Adv.)",
+            "really; truly",
+            "တကယ်"
+          ],
+          [
+            "2",
+            "高",
+            "gāo",
+            "形容词 (Adj.)",
+            "tall; high",
+            "မြင့်သည်"
+          ],
+          [
+            "3",
+            "啊",
+            "a",
+            "助词 (Part.)",
+            "exclamatory particle",
+            "အာမေဍိတ်ပစ္စည်း"
+          ],
+          [
+            "4",
+            "座",
+            "zuò",
+            "量词 (M.W.)",
+            "measure word for mountains/bridges",
+            "တောင်/တံတား ရေတွက်ပစ္စည်း"
+          ],
+          [
+            "5",
+            "山",
+            "shān",
+            "名词 (Noun)",
+            "mountain; hill",
+            "တောင်"
+          ],
+          [
+            "6",
+            "好看",
+            "hǎokàn",
+            "形容词 (Adj.)",
+            "good-looking; nice",
+            "ကြည့်ကောင်းသည်"
+          ],
+          [
+            "7",
+            "好吃",
+            "hǎochī",
+            "形容词 (Adj.)",
+            "delicious; tasty",
+            "အရသာရှိသည်"
+          ],
+          [
+            "8",
+            "好玩",
+            "hǎowánr",
+            "形容词 (Adj.)",
+            "fun; interesting",
+            "ကစားလို့ကောင်းသည်"
+          ],
+          [
+            "9",
+            "首",
+            "shǒu",
+            "量词 (M.W.)",
+            "measure word for songs/poems",
+            "သီချင်း/ကဗျာ ရေတွက်ပစ္စည်း"
+          ],
+          [
+            "10",
+            "歌",
+            "gē",
+            "名词 (Noun)",
+            "song",
+            "သီချင်း"
+          ],
+          [
+            "11",
+            "好听",
+            "hǎotīng",
+            "形容词 (Adj.)",
+            "pleasant to hear",
+            "နားထောင်ကောင်းသည်"
+          ],
+          [
+            "12",
+            "爬",
+            "pá",
+            "动词 (Verb)",
+            "to climb",
+            "တက်သည်"
+          ],
+          [
+            "13",
+            "空气",
+            "kōngqì",
+            "名词 (Noun)",
+            "air",
+            "လေထု"
+          ],
+          [
+            "14",
+            "树",
+            "shù",
+            "名词 (Noun)",
+            "tree",
+            "သစ်ပင်"
+          ]
+        ]
+      },
+      {
+        "title": "句子与课文 — Sentences & Text",
+        "type": "text",
+        "content": [
+          "第 3 课",
+          "我们真高兴啊  ·  We Are Really Happy!",
+          "★ 重点词 Focus:",
+          "真…啊！",
+          "座 / 首",
+          "好看 / 好吃 / 好玩儿 / 好听",
+          "Exclamations about Nature · 自然感叹",
+          "这座山真高啊！",
+          "Zhè zuò shān zhēn gāo a!",
+          "How tall this mountain is!",
+          "山上的花真漂亮啊！",
+          "Shān shang de huā zhēn piàoliang a!",
+          "How pretty the flowers on the mountain are!",
+          "这儿的水果真多啊！",
+          "Zhèr de shuǐguǒ zhēn duō a!",
+          "How much fruit there is here!",
+          "好 + Verb Adjectives · 好+动词",
+          "他的书包真好看啊！",
+          "Tā de shūbāo zhēn hǎokàn a!",
+          "His schoolbag looks so nice!",
+          "饺子真好吃啊！",
+          "Jiǎozi zhēn hǎochī a!",
+          "The dumplings are so delicious!",
+          "这个游戏真好玩啊！",
+          "Zhège yóuxì zhēn hǎowánr a!",
+          "This game is so fun!",
+          "这首歌真好听啊！",
+          "Zhè shǒu gē zhēn hǎotīng a!",
+          "This song sounds so good!",
+          "第 3 课",
+          "我们真高兴啊  ·  We Are Really Happy!",
+          "《我们真高兴啊》  —  We Are Really Happy!  ·  ကျွန်တော်တို့ တကယ်ပျော်တာပဲ!",
+          "早上我和爸爸去爬山，这座山真高啊！山上的空气很好，树很多、很漂亮。我们真高兴啊！",
+          "Zǎoshang wǒ hé bàba qù pá shān, zhè zuò shān zhēn gāo a! Shān shang de kōngqì hěn hǎo, shù hěn duō, hěn piàoliang. Wǒmen zhēn gāoxìng a!",
+          "ENGLISH TRANSLATION",
+          "In the morning Dad and I go mountain climbing. How tall this mountain is! The air on the mountain is very fresh, and there are many pretty trees. We are so happy!",
+          "မြန်မာဘာသာပြန် (BURMESE)",
+          "မနက်ခင်းမှာ ကျွန်တော်နဲ့ ဖေဖေ တောင်တက်သွားကြတယ်။ ဒီတောင်က တကယ်မြင့်တာပဲ! တောင်ပေါ်က လေထုက အရမ်းကောင်းပြီး သစ်ပင်တွေလည်း များပြီး လှတယ်။ ကျွန်တော်တို့ တကယ်ပျော်တာပဲ!"
+        ]
+      },
+      {
+        "title": "语法 — Grammar",
+        "type": "grammar",
+        "content": [
+          "第 3 课",
+          "我们真高兴啊  ·  We Are Really Happy!",
+          "Key Grammar Points & Example Sentences",
+          "1",
+          "Exclamation: 真 + [Adj.] + 啊！",
+          "Shows strong delight, surprise, or admiration. 真 emphasizes emotion more than 很.",
+          "Ex:  这座山真高啊！(How tall this mountain is!) · 饺子真好吃啊！",
+          "2",
+          "好 + Verb Adjectives",
+          "Combine 好 with sense/action verbs to describe enjoyable qualities.",
+          "Ex:  好看 (pretty) · 好吃 (delicious) · 好玩儿 (fun) · 好听 (nice to hear)",
+          "3",
+          "Measure Words 座 & 首",
+          "Match measure words accurately before nouns: 座 for mountains, 首 for songs.",
+          "Ex:  这座山 (this mountain) · 这首歌真好听啊！(This song sounds great!)",
+          "学句子 (Model Sentences):   这座山真高啊！   ·   饺子真好吃啊！   ·   这首歌真好听啊！"
+        ]
+      },
+      {
+        "title": "写汉字 — Character Writing",
+        "type": "writing",
+        "content": [
+          "第 3 课",
+          "我们真高兴啊  ·  We Are Really Happy!",
+          "Target Radical (本课偏旁):   亻  单立人 (dānlìrén) — Person radical: left side",
+          "你",
+          "nǐ",
+          "7 strokes",
+          "亻 (left) + 尔 (right)",
+          "们",
+          "men",
+          "5 strokes",
+          "亻 (left) + 门 (right)",
+          "他",
+          "tā",
+          "5 strokes",
+          "亻 (left) + 也 (right)",
+          "什",
+          "shén",
+          "4 strokes",
+          "亻 (left) + 十 (right)",
+          "山",
+          "shān",
+          "3 strokes",
+          "竖→竖折→竖",
+          "高",
+          "gāo",
+          "10 strokes",
+          "点→横→口→冂→口",
+          "Writing Tip: For 单立人 (亻), keep the left radical narrow (about 1/3 width) so the right component fits comfortably. Write 撇 first, then a vertical 竖 straight down.",
+          "Workbook Practice (写一写汉字):  真 (10), 高 (10), 山 (3), 歌 (14), 树 (9), 爬 (8)"
+        ]
+      },
+      {
+        "title": "文化 — Culture",
+        "type": "culture",
+        "content": [
+          "第 3 课",
+          "我们真高兴啊  ·  We Are Really Happy!",
+          "Culture, Etiquette & Language Insights — 第 3 课",
+          "好 + Verb = Pleasant to...",
+          "A super productive Chinese pattern! 好 + 看 (nice to look at), 好 + 吃 (delicious), 好 + 听 (nice to hear), 好 + 玩儿 (fun to play).",
+          "Radical 亻 (Person)",
+          "Characters with 亻 (single standing person) relate to people or human actions: 你, 们, 他, 什, 休.",
+          "Measure Words 座 & 首",
+          "Use 座 for large fixed objects like mountains and bridges (一座山, 一座桥), and 首 for songs and poems (一首歌)."
+        ]
+      },
+      {
+        "title": "综合练习 — Comprehensive Exercises",
+        "type": "exercises",
+        "content": [
+          "第 3 课",
+          "我们真高兴啊  ·  We Are Really Happy!",
+          "Comprehensive Exercises  ·  综合练习",
+          "1. Listen & Mark (测一测一)",
+          "Mark ✓ or ×: (1) 这座山真高啊！(2) 饺子真好吃啊！(3) 这儿的西瓜真多啊！",
+          "2. Listen & Choose (测一测二)",
+          "Choose the matching picture/answer: (1) B   (2) A   (3) C (from Teacher's Manual listening script).",
+          "3. Complete Sentences (测一测三)",
+          "Write the missing characters: 爬 (climb) · 啊 (exclam.) · 空气 (air) · 树 (tree) · 看 (look/nice).",
+          "4. Textbook Game (连一连)",
+          "Match each item on p.12 to its adjective: 冰淇淋 (ice cream) → 好吃 · 足球 (soccer) → 好玩 · 花 (flower) → 好看.",
+          "Activity Mode: Complete individually or in pairs first. Full official Answer Key (参考答案) is in the Speaker Notes below."
+        ]
+      }
+    ]
+  }
+]

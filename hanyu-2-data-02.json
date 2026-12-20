@@ -1,0 +1,712 @@
+[
+  {
+    "number": 4,
+    "zh": "小狗非常可爱",
+    "en": "The Puppy Is Very Cute",
+    "sections": [
+      {
+        "title": "生词 — Vocabulary",
+        "type": "vocab",
+        "headers": [
+          "#",
+          "汉字 Char",
+          "拼音 Pinyin",
+          "词性 Cixing",
+          "English",
+          "မြန်မာဘာသာ Burmese"
+        ],
+        "rows": [
+          [
+            "1",
+            "狗",
+            "gǒu",
+            "名词 (Noun)",
+            "dog",
+            "ခွေး"
+          ],
+          [
+            "2",
+            "非常",
+            "fēicháng",
+            "副词 (Adv.)",
+            "very; extremely",
+            "အလွန် / အရမ်း"
+          ],
+          [
+            "3",
+            "可爱",
+            "kě'ài",
+            "形容词 (Adj.)",
+            "cute; lovely",
+            "ချစ်စရာကောင်းသည်"
+          ],
+          [
+            "4",
+            "人",
+            "rén",
+            "名词 (Noun)",
+            "person; people",
+            "လူ"
+          ],
+          [
+            "5",
+            "忙",
+            "máng",
+            "形容词 (Adj.)",
+            "busy",
+            "အလုပ်များသည်"
+          ],
+          [
+            "6",
+            "累",
+            "lèi",
+            "形容词 (Adj.)",
+            "tired",
+            "ပင်ပန်းသည်"
+          ],
+          [
+            "7",
+            "聪明",
+            "cōngmíng",
+            "形容词 (Adj.)",
+            "smart; clever",
+            "ထက်မြက်သည်"
+          ],
+          [
+            "8",
+            "只",
+            "zhī",
+            "量词 (M.W.)",
+            "measure word for small animals",
+            "တိရစ္ဆာန် ရေတွက်ပစ္စည်း"
+          ],
+          [
+            "9",
+            "猫",
+            "māo",
+            "名词 (Noun)",
+            "cat",
+            "ကြောင်"
+          ],
+          [
+            "10",
+            "鸟",
+            "niǎo",
+            "名词 (Noun)",
+            "bird",
+            "ငှက်"
+          ],
+          [
+            "11",
+            "喜欢",
+            "xǐhuan",
+            "动词 (Verb)",
+            "to like",
+            "ကြိုက်နှစ်သက်သည်"
+          ],
+          [
+            "12",
+            "它",
+            "tā",
+            "代词 (Pron.)",
+            "it (animals/objects)",
+            "၎င်း / သူ (တိရစ္ဆာန်)"
+          ]
+        ]
+      },
+      {
+        "title": "句子与课文 — Sentences & Text",
+        "type": "text",
+        "content": [
+          "第 4 课",
+          "小狗非常可爱  ·  The Puppy Is Very Cute",
+          "★ 重点词 Focus:",
+          "非常",
+          "可爱 / 聪明",
+          "忙 / 累",
+          "Strong Degree · 非常 + 形容词",
+          "人非常多。",
+          "Rén fēicháng duō.",
+          "There are extremely many people.",
+          "老师非常忙。",
+          "Lǎoshī fēicháng máng.",
+          "The teacher is very busy.",
+          "爸爸非常累。",
+          "Bàba fēicháng lèi.",
+          "Dad is very tired.",
+          "Describing Family · 我的……非常……",
+          "我的妹妹非常可爱。",
+          "Wǒ de mèimei fēicháng kě'ài.",
+          "My younger sister is very cute.",
+          "我的弟弟非常聪明。",
+          "Wǒ de dìdi fēicháng cōngmíng.",
+          "My younger brother is very smart.",
+          "我的妈妈非常漂亮。",
+          "Wǒ de māma fēicháng piàoliang.",
+          "My mom is very pretty.",
+          "第 4 课",
+          "小狗非常可爱  ·  The Puppy Is Very Cute",
+          "《小狗非常可爱》  —  The Puppy Is Very Cute  ·  ခွေးလေးက အရမ်းချစ်စရာကောင်းတယ်",
+          "我家有一只小狗、一只小猫和两只小鸟。小狗非常可爱，小猫非常聪明，小鸟非常好看。我非常喜欢它们。",
+          "Wǒ jiā yǒu yì zhī xiǎogǒu, yì zhī xiǎomāo hé liǎng zhī xiǎoniǎo. Xiǎogǒu fēicháng kě'ài, xiǎomāo fēicháng cōngmíng, xiǎoniǎo fēicháng hǎokàn. Wǒ fēicháng xǐhuan tāmen.",
+          "ENGLISH TRANSLATION",
+          "My family has one puppy, one kitten, and two little birds. The puppy is very cute, the kitten is very clever, and the birds are very pretty. I like them very much.",
+          "မြန်မာဘာသာပြန် (BURMESE)",
+          "ကျွန်တော့်အိမ်မှာ ခွေးလေးတစ်ကောင်၊ ကြောင်လေးတစ်ကောင်နဲ့ ငှက်လေးနှစ်ကောင်ရှိတယ်။ ခွေးလေးက ချစ်စရာကောင်းတယ်၊ ကြောင်လေးက ထက်မြက်တယ်၊ ငှက်လေးတွေက လှတယ်။ ကျွန်တော် သူတို့ကို အရမ်းချစ်တယ်။"
+        ]
+      },
+      {
+        "title": "语法 — Grammar",
+        "type": "grammar",
+        "content": [
+          "第 4 课",
+          "小狗非常可爱  ·  The Puppy Is Very Cute",
+          "Key Grammar Points & Example Sentences",
+          "1",
+          "High Degree: 非常 + [Adj. / Feeling Verb]",
+          "Stronger than 很 ('extremely / very much'). Can modify adjectives or 喜欢/爱.",
+          "Ex:  人非常多。(Very crowded.) · 我非常喜欢它们。(I really like them.)",
+          "2",
+          "Animal Measure Word 只 (zhī)",
+          "Use 只 for dogs, cats, birds, and many small animals. Use 两 (not 二) before 只.",
+          "Ex:  一只小狗 (one puppy) · 两只小鸟 (two little birds)",
+          "3",
+          "Plural Pronoun 它们 (tāmen)",
+          "Use 它/它们 for animals and objects, 他 for male/mixed people, 她 for females.",
+          "Ex:  我非常喜欢它们。(I like them very much — referring to the pets.)",
+          "学句子 (Model Sentences):   人非常多。   ·   我的妹妹非常可爱。   ·   小狗非常可爱，小猫非常聪明。"
+        ]
+      },
+      {
+        "title": "写汉字 — Character Writing",
+        "type": "writing",
+        "content": [
+          "第 4 课",
+          "小狗非常可爱  ·  The Puppy Is Very Cute",
+          "Target Radical (本课偏旁):   犭  反犬旁 (fǎnquǎnpáng) — Animal radical: left side",
+          "猫",
+          "māo",
+          "11 strokes",
+          "犭 (left) + 苗 (right)",
+          "狗",
+          "gǒu",
+          "8 strokes",
+          "犭 (left) + 句 (right)",
+          "猪",
+          "zhū",
+          "11 strokes",
+          "犭 (left) + 者 (right)",
+          "猴",
+          "hóu",
+          "12 strokes",
+          "犭 (left) + 侯 (right)",
+          "人",
+          "rén",
+          "2 strokes",
+          "撇→捺",
+          "鸟",
+          "niǎo",
+          "5 strokes",
+          "撇→横折钩→点→竖折折钩→横",
+          "Writing Tip: 反犬旁 (犭) has three strokes: 撇 → 弯钩 → 撇. Notice the curved hook stays slim so it balances the wider right component in 猫, 狗, 猪, 猴.",
+          "Workbook Practice (写一写汉字):  狗 (8), 猫 (11), 鸟 (5), 人 (2), 忙 (6), 累 (11), 只 (5)"
+        ]
+      },
+      {
+        "title": "文化 — Culture",
+        "type": "culture",
+        "content": [
+          "第 4 课",
+          "小狗非常可爱  ·  The Puppy Is Very Cute",
+          "Culture, Etiquette & Language Insights — 第 4 课",
+          "Three Pronouns Sound tā",
+          "他 (亻 male), 她 (女 female), and 它 (宀 animal/object) are all pronounced tā! Writing reveals who or what you mean.",
+          "Animal Radicals Classification",
+          "Textbook p.16 sorts animals by radical: 犭 (furry mammals: 狗, 猫, 猪), 鸟 (birds: 鸽, 鸭, 鹰), and 鱼 (aquatic: 鲨, 鲸).",
+          "Strength of 非常 vs 很",
+          "非常 expresses stronger feeling than 很 ('extremely / very much'), and fits both adjectives (非常可爱) and feeling verbs (非常喜欢)."
+        ]
+      },
+      {
+        "title": "综合练习 — Comprehensive Exercises",
+        "type": "exercises",
+        "content": [
+          "第 4 课",
+          "小狗非常可爱  ·  The Puppy Is Very Cute",
+          "Comprehensive Exercises  ·  综合练习",
+          "1. Write Hanzi & Pinyin (测一测一)",
+          "Fill in: (1) 非常 fēicháng   (2) 聪明 cōngmíng   (3) 喜欢 xǐhuan   (4) 可爱 kě'ài.",
+          "2. Listen & Mark (测一测二)",
+          "Mark ✓ or ×: (1) 人非常多。(2) 他们家的小鸟非常漂亮。(3) 我的弟弟非常聪明。",
+          "3. Fill in the Blanks (测一测三)",
+          "Choose from word bank: 只 (MW) · 可爱 (cute) · 非常 (very) · 喜欢 (like) · 它 (it).",
+          "4. Textbook Game (动物分类)",
+          "Sort into 犭 / 鸟 / 鱼 boxes on p.16: 狗, 猫, 猪 (犭) · 鸽, 鸭, 鹰 (鸟) · 鲨, 鲸 (鱼).",
+          "Activity Mode: Complete individually or in pairs first. Full official Answer Key (参考答案) is in the Speaker Notes below."
+        ]
+      }
+    ]
+  },
+  {
+    "number": 5,
+    "zh": "这个公园真热闹",
+    "en": "This Park Is Really Lively (Review)",
+    "sections": [
+      {
+        "title": "生词 — Vocabulary",
+        "type": "vocab",
+        "headers": [
+          "#",
+          "汉字 Char",
+          "拼音 Pinyin",
+          "词性 Cixing",
+          "English",
+          "မြန်မာဘာသာ Burmese"
+        ],
+        "rows": [
+          [
+            "1",
+            "热闹",
+            "rènao",
+            "形容词 (Adj.)",
+            "lively; bustling",
+            "စည်ကားသည်"
+          ],
+          [
+            "2",
+            "草",
+            "cǎo",
+            "名词 (Noun)",
+            "grass",
+            "မြက်"
+          ],
+          [
+            "3",
+            "绿",
+            "lǜ",
+            "形容词 (Adj.)",
+            "green",
+            "အစိမ်းရောင်"
+          ],
+          [
+            "4",
+            "朋友",
+            "péngyou",
+            "名词 (Noun)",
+            "friend",
+            "သူငယ်ချင်း"
+          ],
+          [
+            "5",
+            "湖",
+            "hú",
+            "名词 (Noun)",
+            "lake",
+            "ရေကန်"
+          ],
+          [
+            "6",
+            "色",
+            "sè",
+            "名词 (Noun)",
+            "color",
+            "အရောင်"
+          ],
+          [
+            "7",
+            "桥",
+            "qiáo",
+            "名词 (Noun)",
+            "bridge",
+            "တံတား"
+          ]
+        ]
+      },
+      {
+        "title": "句子与课文 — Sentences & Text",
+        "type": "text",
+        "content": [
+          "第 5 课",
+          "这个公园真热闹  ·  This Park Is Really Lively (Review)",
+          "2A. 读一读 · Reading",
+          "《这个公园真热闹》  —  读一读 · Short Reading / Rhyme",
+          "今天天气非常好，",
+          "天很蓝，风很小，",
+          "草很绿，树很高。",
+          "小狗跳，小鸟叫，",
+          "小朋友啊，真不少，",
+          "这个公园真热闹！",
+          "Jīntiān tiānqì fēicháng hǎo,  ·  tiān hěn lán, fēng hěn xiǎo,  ·  cǎo hěn lǜ, shù hěn gāo.  ·  Xiǎogǒu tiào, xiǎoniǎo jiào,  ·  xiǎo péngyou a, zhēn bù shǎo,  ·  zhège gōngyuán zhēn rènao!",
+          "ENGLISH TRANSLATION",
+          "Today's weather is super nice:",
+          "The sky is blue, the wind is light,",
+          "The grass is green, the trees are tall.",
+          "Puppies jump, little birds chirp,",
+          "Lots of kids —",
+          "This park is so lively!",
+          "မြန်မာဘာသာပြန် (BURMESE)",
+          "ဒီနေ့ ရာသီဥတု အရမ်းကောင်းတယ်၊",
+          "ကောင်းကင်က ပြာတယ်၊ လေက ဖြည်းတယ်၊",
+          "မြက်က စိမ်းတယ်၊ သစ်ပင်က မြင့်တယ်။",
+          "ခွေးလေးခုန်တယ်၊ ငှက်လေးအော်တယ်၊",
+          "ကလေးတွေ မနည်းဘူး၊",
+          "ဒီပန်းခြံ တကယ်စည်ကားတာပဲ!",
+          "第 5 课",
+          "这个公园真热闹  ·  This Park Is Really Lively (Review)",
+          "2B. 说一说 · Dialogue",
+          "《这个公园真热闹》  —  说一说 · Review Dialogue",
+          "小强：早上你去哪儿了？",
+          "小华：我去公园了。",
+          "小强：那个公园大吗？",
+          "小华：公园很大、很漂亮。",
+          "小强：那儿有什么？",
+          "小华：有树，有花，有一个很大的湖，湖上有一座白色的桥。",
+          "小强：人多吗？",
+          "小华：非常多，公园很热闹。",
+          "Xiǎoqiáng: Zǎoshang nǐ qù nǎr le?  ·  Xiǎohuá: Wǒ qù gōngyuán le.  ·  Xiǎoqiáng: Nàge gōngyuán dà ma?  ·  Xiǎohuá: Gōngyuán hěn dà, hěn piàoliang.  ·  Xiǎoqiáng: Nàr yǒu shénme?  ·  Xiǎohuá: Yǒu shù, yǒu huā, yǒu yígè hěn dà de hú, hú shang yǒu yí zuò báisè de qiáo.  ·  Xiǎoqiáng: Rén duō ma?  ·  Xiǎohuá: Fēicháng duō, gōngyuán hěn rènao.",
+          "ENGLISH TRANSLATION",
+          "Xiaoqiang: Where did you go this morning?",
+          "Xiaohua: I went to the park.",
+          "Xiaoqiang: Is that park big?",
+          "Xiaohua: It's very big and very pretty.",
+          "Xiaoqiang: What's there?",
+          "Xiaohua: Trees, flowers, a big lake, and a white bridge over the lake.",
+          "Xiaoqiang: Many people?",
+          "Xiaohua: So many — it's very lively!",
+          "မြန်မာဘာသာပြန် (BURMESE)",
+          "ရှောင်ချန် - မနက်က မင်းဘယ်သွားလဲ?",
+          "ရှောင်ဟွာ - ပန်းခြံသွားတယ်။",
+          "ရှောင်ချန် - ပန်းခြံက ကြီးလား?",
+          "ရှောင်ဟွာ - အရမ်းကြီးပြီး လှတယ်။",
+          "ရှောင်ချန် - အဲဒီမှာ ဘာရှိလဲ?",
+          "ရှောင်ဟွာ - သစ်ပင်၊ ပန်း၊ ရေကန်ကြီးနဲ့ တံတားဖြူတစ်စင်းရှိတယ်။",
+          "ရှောင်ချန် - လူများလား?",
+          "ရှောင်ဟွာ - အရမ်းများပြီး စည်ကားတယ်။"
+        ]
+      },
+      {
+        "title": "语法 — Grammar",
+        "type": "grammar",
+        "content": [
+          "第 5 课",
+          "这个公园真热闹  ·  This Park Is Really Lively (Review)",
+          "Key Grammar Points & Example Sentences",
+          "1",
+          "Unit 1 Degree Scale: Plain → 很 → 真…啊 → 非常",
+          "Compare emphasis: 苹果大 (contrast) · 天很蓝 (neutral) · 真高啊 (exclamation) · 非常热闹 (strong).",
+          "Ex:  这个公园真热闹！ / 公园非常热闹。",
+          "2",
+          "Color + 色 + 的 + Noun",
+          "Combine a color word with 色 (color) + 的 to describe objects clearly.",
+          "Ex:  一座白色的桥 (a white bridge) · 绿色的草 (green grass)",
+          "3",
+          "Existence Review: [Place] + 有 + [Noun]",
+          "Describe what is inside or on top of a place.",
+          "Ex:  湖上有一座白色的桥。(There is a white bridge on the lake.)",
+          "学句子 (Model Sentences):   天很蓝，风很小，草很绿，树很高。   ·   湖上有一座白色的桥。   ·   这个公园真热闹！"
+        ]
+      },
+      {
+        "title": "写汉字 — Character Writing",
+        "type": "writing",
+        "content": [
+          "第 5 课",
+          "这个公园真热闹  ·  This Park Is Really Lively (Review)",
+          "Target Radical (本课偏旁):   木/艹/亻/犭  Unit 1 Review — Four key radicals of Unit 1",
+          "草",
+          "cǎo",
+          "9 strokes",
+          "艹 (grass) + 早",
+          "桥",
+          "qiáo",
+          "10 strokes",
+          "木 (wood) + 乔",
+          "湖",
+          "hú",
+          "12 strokes",
+          "氵 (water) + 胡",
+          "绿",
+          "lǜ",
+          "11 strokes",
+          "纟 (silk) + 录",
+          "色",
+          "sè",
+          "6 strokes",
+          "撇→横撇→横折→竖→横→竖弯钩",
+          "友",
+          "yǒu",
+          "4 strokes",
+          "横→撇→横撇→捺",
+          "Writing Tip: Unit 1 Review! Notice how radicals group meaning: 桥 (木 wood bridge), 草 (艹 grass), 湖 (氵 water lake), 狗/猫 (犭 animals), 你/们 (亻 people).",
+          "Workbook Practice (写一写汉字):  女, 花, 树, 狗, 猫, 桥, 气, 常, 兴, 可, 友, 首, 喜, 头"
+        ]
+      },
+      {
+        "title": "文化 — Culture",
+        "type": "culture",
+        "content": [
+          "第 5 课",
+          "这个公园真热闹  ·  This Park Is Really Lively (Review)",
+          "Culture, Etiquette & Language Insights — 第 5 课",
+          "Proverb: 三人行，必有我师焉。",
+          "From Confucius' Analects: 'When three people walk together, there is surely a teacher for me among them.' We can learn good qualities from everyone.",
+          "Character Riddle (猜谜语 p.20)",
+          "Clue: 不是男生 (not a boy → 女) + 生 = 姓 (surname)! Combining meaning clues forms a new Hanzi.",
+          "Unit 1 Rhyme Rhythm",
+          "读一读 reads in 3-3 / 3-3-3 beats: 天很蓝，风很小，草很绿，树很高 — great for building natural Mandarin intonation."
+        ]
+      },
+      {
+        "title": "综合练习 — Comprehensive Exercises",
+        "type": "exercises",
+        "content": [
+          "第 5 课",
+          "这个公园真热闹  ·  This Park Is Really Lively (Review)",
+          "Comprehensive Exercises  ·  综合练习",
+          "1. Listening (第一部分一)",
+          "Listen & mark ✓ or ×: (1) 苹果大，梨小。(2) 男同学多，女同学少。(3) 今天风很小。(4) 饺子真好吃啊！(5) 这座山非常高。",
+          "2. Listening Dialogue (第一部分二)",
+          "Answer 5 questions about Xiaohua & Xiaoqiang's fruit, class, weather, bag, and friends.",
+          "3. Reading Comprehension (第二部分)",
+          "Choose the best answer: 一. 1.A 2.B 3.C 4.A 5.B   二. 1.A 2.B 3.A 4.B 5.C.",
+          "4. Hanzi & Pinyin (第三部分)",
+          "Match radicals & write: 女, 花, 树, 狗, 猫, 桥. Read Pinyin: rènao, lǜsè, péngyou, cōngmíng, hǎowánr.",
+          "Activity Mode: Complete individually or in pairs first. Full official Answer Key (参考答案) is in the Speaker Notes below."
+        ]
+      }
+    ]
+  },
+  {
+    "number": 6,
+    "zh": "这双筷子是我的",
+    "en": "This Pair of Chopsticks Is Mine",
+    "sections": [
+      {
+        "title": "生词 — Vocabulary",
+        "type": "vocab",
+        "headers": [
+          "#",
+          "汉字 Char",
+          "拼音 Pinyin",
+          "词性 Cixing",
+          "English",
+          "မြန်မာဘာသာ Burmese"
+        ],
+        "rows": [
+          [
+            "1",
+            "双",
+            "shuāng",
+            "量词 (M.W.)",
+            "pair (chopsticks/shoes)",
+            "တစ်စုံ"
+          ],
+          [
+            "2",
+            "筷子",
+            "kuàizi",
+            "名词 (Noun)",
+            "chopsticks",
+            "တူ"
+          ],
+          [
+            "3",
+            "杯子",
+            "bēizi",
+            "名词 (Noun)",
+            "cup; glass",
+            "ခွက်"
+          ],
+          [
+            "4",
+            "牙刷",
+            "yáshuā",
+            "名词 (Noun)",
+            "toothbrush",
+            "သွားတိုက်တံ"
+          ],
+          [
+            "5",
+            "哪",
+            "nǎ",
+            "代词 (Pron.)",
+            "which",
+            "ဘယ်ဟာ"
+          ],
+          [
+            "6",
+            "碗",
+            "wǎn",
+            "名词 (Noun)",
+            "bowl",
+            "ပန်းကန်လုံး"
+          ],
+          [
+            "7",
+            "盘子",
+            "pánzi",
+            "名词 (Noun)",
+            "plate; dish",
+            "ပန်းကန်ပြား"
+          ],
+          [
+            "8",
+            "啦",
+            "la",
+            "助词 (Part.)",
+            "particle (= 了 + 啊)",
+            "ဝါကျအဆုံးသတ်ပစ္စည်း"
+          ],
+          [
+            "9",
+            "用",
+            "yòng",
+            "动词 (Verb)",
+            "to use",
+            "အသုံးပြုသည်"
+          ],
+          [
+            "10",
+            "勺子",
+            "sháozi",
+            "名词 (Noun)",
+            "spoon",
+            "ဇွန်း"
+          ]
+        ]
+      },
+      {
+        "title": "句子与课文 — Sentences & Text",
+        "type": "text",
+        "content": [
+          "第 6 课",
+          "这双筷子是我的  ·  This Pair of Chopsticks Is Mine",
+          "★ 重点词 Focus:",
+          "这 / 那 / 哪",
+          "双 / 把 / 个",
+          "是……的",
+          "Statements with 的 · 所有权",
+          "那个杯子是妹妹的。",
+          "Nàge bēizi shì mèimei de.",
+          "That cup is younger sister's.",
+          "这双筷子是我的。",
+          "Zhè shuāng kuàizi shì wǒ de.",
+          "This pair of chopsticks is mine.",
+          "Asking Owner · 是谁的？",
+          "那台电脑是谁的？",
+          "Nà tái diànnǎo shì shéi de?",
+          "Whose computer is that?",
+          "这把牙刷是谁的？",
+          "Zhè bǎ yáshuā shì shéi de?",
+          "Whose toothbrush is this?",
+          "Asking Which · 哪 + 量词",
+          "哪个碗是你的？",
+          "Nǎge wǎn shì nǐ de?",
+          "Which bowl is yours?",
+          "哪个盘子是姐姐的？",
+          "Nǎge pánzi shì jiějie de?",
+          "Which plate is older sister's?",
+          "第 6 课",
+          "这双筷子是我的  ·  This Pair of Chopsticks Is Mine",
+          "《这双筷子是我的》  —  This Pair of Chopsticks Is Mine  ·  ဒီတူတစ်စုံက ကျွန်တော့်ဟာပါ",
+          "吃饭啦！这双筷子是我的，那双是弟弟的，哪双是妹妹的？妹妹不用筷子，她用勺子。",
+          "Chīfàn la! Zhè shuāng kuàizi shì wǒ de, nà shuāng shì dìdi de, nǎ shuāng shì mèimei de? Mèimei bú yòng kuàizi, tā yòng sháozi.",
+          "ENGLISH TRANSLATION",
+          "Time to eat! This pair of chopsticks is mine, that pair is younger brother's, and which pair is younger sister's? Younger sister doesn't use chopsticks; she uses a spoon.",
+          "မြန်မာဘာသာပြန် (BURMESE)",
+          "ထမင်းစားကြစို့! ဒီတူတစ်စုံက ကျွန်တော့်ဟာ၊ ဟိုတူတစ်စုံက ညီလေးဟာ၊ ဘယ်တူတစ်စုံက ညီမလေးဟာလဲ? ညီမလေးက တူမသုံးဘူး၊ ဇွန်းသုံးတယ်။"
+        ]
+      },
+      {
+        "title": "语法 — Grammar",
+        "type": "grammar",
+        "content": [
+          "第 6 课",
+          "这双筷子是我的  ·  This Pair of Chopsticks Is Mine",
+          "Key Grammar Points & Example Sentences",
+          "1",
+          "Possessive Pronoun: [Person] + 的",
+          "Omit the repeated noun after 的 to say 'mine, yours, brother's'.",
+          "Ex:  这双筷子是我的。(This pair of chopsticks is mine.)",
+          "2",
+          "Demonstratives 这 / 那 / 哪 + Measure Word",
+          "Point near (这), far (那), or ask 'which' (哪) right before the measure word.",
+          "Ex:  这双 (this pair) · 那双 (that pair) · 哪双 (which pair?)",
+          "3",
+          "Asking Owner: ... 是谁的？",
+          "Use 谁的 (whose) at the end after 是 to ask who owns an object.",
+          "Ex:  那把牙刷是谁的？(Whose toothbrush is that?)",
+          "学句子 (Model Sentences):   那个杯子是妹妹的。   ·   这双筷子是我的。   ·   那把牙刷是谁的？"
+        ]
+      },
+      {
+        "title": "写汉字 — Character Writing",
+        "type": "writing",
+        "content": [
+          "第 6 课",
+          "这双筷子是我的  ·  This Pair of Chopsticks Is Mine",
+          "Target Radical (本课偏旁):   口  口字旁 (kǒuzìpáng) — Mouth radical: left side",
+          "吃",
+          "chī",
+          "6 strokes",
+          "口 (left) + 乞 (right)",
+          "吧",
+          "ba",
+          "7 strokes",
+          "口 (left) + 巴 (right)",
+          "啊",
+          "a",
+          "10 strokes",
+          "口 (left) + 阿 (right)",
+          "叫",
+          "jiào",
+          "5 strokes",
+          "口 (left) + 丩 (right)",
+          "双",
+          "shuāng",
+          "4 strokes",
+          "又 + 又",
+          "用",
+          "yòng",
+          "5 strokes",
+          "撇→横折钩→横→横→竖",
+          "Writing Tip: The mouth radical 口 on the left side stays small and slightly raised above the baseline (吃, 吧, 啊, 叫). Note: 哪 also has a 口 radical on the left!",
+          "Workbook Practice (写一写汉字):  双 (4), 用 (5), 哪 (9), 碗 (13), 杯 (8), 勺 (3)"
+        ]
+      },
+      {
+        "title": "文化 — Culture",
+        "type": "culture",
+        "content": [
+          "第 6 课",
+          "这双筷子是我的  ·  This Pair of Chopsticks Is Mine",
+          "Culture, Etiquette & Language Insights — 第 6 课",
+          "Chinese Tableware & Chopsticks",
+          "Everyday meals use 碗 (bowl), 盘子 (plate), 筷子 (chopsticks), and 勺子 (spoon). Young children often start with a spoon before mastering chopsticks.",
+          "Radical 口 (Mouth & Speech)",
+          "口 signals actions involving the mouth: eating (吃), calling (叫), and sentence particles (吧, 啊, 哪, 啦).",
+          "Contraction 啦 = 了 + 啊",
+          "Saying 吃饭啦！ sounds warmer and livelier than plain 吃饭了！— very common in family conversations."
+        ]
+      },
+      {
+        "title": "综合练习 — Comprehensive Exercises",
+        "type": "exercises",
+        "content": [
+          "第 6 课",
+          "这双筷子是我的  ·  This Pair of Chopsticks Is Mine",
+          "Comprehensive Exercises  ·  综合练习",
+          "1. Listen & Choose (测一测一)",
+          "Pick the matching item: (1) 这本书是小华的。(2) 那个杯子不是妹妹的。(3) 那双筷子是爸爸的。",
+          "2. Write Hanzi (测一测二)",
+          "Fill in the tableware characters: 1. 筷   2. 碗   3. 杯   4. 勺   5. 牙刷   6. 盘.",
+          "3. Pair with Measure Words",
+          "Practice: 一双筷子 · 一个杯子 · 一把牙刷 · 一台电脑 · 一个碗 · 一个盘子.",
+          "4. Textbook Game (餐具名称 p.24)",
+          "Name and color each utensil: 筷子 (chopsticks), 勺子 (spoon), 叉子 (fork), 杯子 (cup), 碗 (bowl), 盘子 (plate).",
+          "Activity Mode: Complete individually or in pairs first. Full official Answer Key (参考答案) is in the Speaker Notes below."
+        ]
+      }
+    ]
+  }
+]
