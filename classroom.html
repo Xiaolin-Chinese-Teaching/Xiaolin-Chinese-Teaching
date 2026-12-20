@@ -69,7 +69,7 @@ const courseData=[
 {id:'hsk1',title:'HSK 1 · Beginner',desc:'Build your foundation with essential words and simple sentences.',playlist:'PL-xEf99u1CLAh9yMdNkYlGiL7cSn8XvcJ',count:44},
 {id:'hsk2',title:'HSK 2 · Elementary',desc:'Expand everyday vocabulary and communicate in familiar situations.',playlist:'PL-xEf99u1CLCCLw5msAli-QpVSiSg26pJ',count:38},
 {id:'hsk3',title:'HSK 3 · Pre-intermediate',desc:'Build longer sentences and strengthen reading and listening skills.',playlist:'PL-xEf99u1CLDb07zt6ec5oWYTJzTJaBc5',count:61},
-{id:'hsk4a',title:'HSK 4 上 · Intermediate',desc:'Study the first part of HSK 4 vocabulary, grammar and practical communication.',playlist:'PL-xEf99u1CLBhAwsUphT2_NPqlllbfwQf',count:35},
+{id:'hsk4a',title:'HSK 4 上 · Intermediate',desc:'Study the first part of HSK 4 vocabulary, grammar and practical communication.',playlist:'PL-xEf99u1CLBhAwsUphT2_NPqlllbfwQf',count:34},
 {id:'hsk4b',title:'HSK 4 下 · Intermediate',desc:'Continue HSK 4 with the second part of the course.',playlist:'PL-xEf99u1CLDe4v2LaMTXIly3IkSGf7hJ',count:31},
 {id:'hsk5a',title:'HSK 5 上 · Upper intermediate',desc:'Develop advanced reading, vocabulary and expression in the first part of HSK 5.',playlist:'PL-xEf99u1CLAtQ0c2E3aznv74MUAHynHY',count:73},
 {id:'hsk5b',title:'HSK 5 下 · Upper intermediate',desc:'Continue your HSK 5 studies with the second part of the course.',playlist:'PL-xEf99u1CLDn66TTalCF-uiWHKl78igD',count:51},
@@ -163,6 +163,42 @@ const hsk2VideoIds = [
   "tU-t2PorWlM",
   "FXLBij0WJJs"
 ];
+const hsk4aVideoIds = [
+  "QMIP4kws7x0",
+  "OMOYw14tK3s",
+  "bRyUNVUP9_Y",
+  "d5Gw2w5VUYs",
+  "01eMj6eYir4",
+  "X-GpQ3gQ6i4",
+  "aQCOaDOIcQk",
+  "jWpcZA5Gkno",
+  "7RXw_c24R2U",
+  "k3zTxRpsh-0",
+  "pc0ufnUJ1Ho",
+  "LJ1mmxWQEfU",
+  "eyiaPA7mFsg",
+  "S7Eppp1JVNk",
+  "3iFWqHo3lC4",
+  "0xcfbfqgcXo",
+  "vP-MUcRLvnA",
+  "eYtC8ElQPEU",
+  "X_WompO2YXM",
+  "gJpa2z9Xq7M",
+  "Iu96aBRbQNY",
+  "Zpf6nrUwQB4",
+  "kfKu5kW0Agk",
+  "r9P0_m66EOc",
+  "-ugoSD0aPvA",
+  "bF_grELsYoI",
+  "f8eJpqAlKDA",
+  "K5mdLV0A5G4",
+  "JR6bccCt06w",
+  "sewBIKRFnW4",
+  "UJ1w6pmfavI",
+  "xw2jvH0tQcE",
+  "fTtEMZ_8pAA",
+  "VNG2Pv24uA0"
+];
 const hsk3VideoIds = [
   "CvG6EvAiaTo",
   "5ouxk4HDj20",
@@ -242,7 +278,7 @@ const notesKey='xiaolinClassroomNotes:'+course.id;
 let selectedVideoIndex=1;
 let youtubePlayer=null;
 let youtubePlayerReady=false;
-const individualVideos={hsk1:hsk1VideoIds,hsk2:hsk2VideoIds,hsk3:hsk3VideoIds};
+const individualVideos={hsk1:hsk1VideoIds,hsk2:hsk2VideoIds,hsk3:hsk3VideoIds,hsk4a:hsk4aVideoIds};
 function getSelectedVideoUrl(){
   const videoIds=individualVideos[course.id];
   if(videoIds&&videoIds[selectedVideoIndex-1]){
