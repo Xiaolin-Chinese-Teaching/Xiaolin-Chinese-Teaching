@@ -92,42 +92,72 @@ function renderCharacterWriting(section){
 }
 function renderCulture(section){const lines=(section.content||[]).filter(x=>!/^\d+ \/ 99$/.test(String(x).trim()));const points=[];for(let i=0;i<lines.length;){const title=String(lines[i]||'').trim();const detail=String(lines[i+1]||'').trim();if(!title){i++;continue;}if(!detail){points.push({title,detail:''});i++;continue;}points.push({title,detail});i+=2;}if(!points.length)return '<div class="empty">No culture points are available in this lesson.</div>';return '<div class="culture-list">'+points.map((p,i)=>'<article class="culture-card"><h4 class="culture-card-title"><span class="culture-card-index">'+(i+1)+'</span>'+esc(p.title)+'</h4><p class="culture-card-text">'+esc(p.detail)+'</p></article>').join('')+'</div>';}
 function renderText(section){
- let lines=(section.content||[]).filter(x=>!/^\\d+ \/ 99$/.test(x));
+ let lines=(section.content||[]).filter(x=>!/^\\d+ \/ 99$/.test(String(x||'').trim()));
+ const isMyanmar=value=>/[က-႟]/.test(String(value||''));
+ const isChinese=value=>/[一-鿿]/.test(String(value||''));
+ const isPinyin=value=>/[āáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜü]/i.test(String(value||''));
+ const isTopic=value=>!isChinese(value)&&!isMyanmar(value)&&!isPinyin(value)&&/^[A-Za-z][A-Za-z &/()+!?…:—-]* · /.test(String(value||'').trim());
  if(section.title&&section.title.startsWith('课文')){
   if(currentStep===2&&currentLesson?.number===1){
-   const removeReadingHeadings=new Set([
-    '第 1 课',
-    '西瓜大 苹果小 · The Watermelon Is Big, the Apple Is Small',
-    '《西瓜大 苹果小》 — The Watermelon Is Big, the Apple Is Small · ဖရဲသီးက ကြီးတယ်၊ ပန်းသီးက သေးတယ်'
-   ]);
-   const normalizeReadingHeading=line=>String(line||'').replace(/\\s+/g,' ').trim();
+   const removeReadingHeadings=new Set(['第 1 课','西瓜大 苹果小 · The Watermelon Is Big, the Apple Is Small','《西瓜大 苹果小》 — The Watermelon Is Big, the Apple Is Small · ဖရဲသီးက ကြီးတယ်၊ ပန်းသီးက သေးတယ်']);
+   const normalizeReadingHeading=line=>String(line||'').replace(/\s+/g,' ').trim();
    lines=lines.filter(line=>!removeReadingHeadings.has(normalizeReadingHeading(line)));
   }
   return '<div class="text-reading">'+lines.map(line=>{
-   const label=/^(ENGLISH TRANSLATION|မြန်မာဘာသာပြန်)/.test(line);
-   const passage=/[\\n]/.test(line)||/^[一-鿿].{18,}/.test(line);
+   const label=/^(ENGLISH TRANSLATION|မြန်မာဘာသာပြန်)/.test(String(line||''));
+   const passage=/[\n]/.test(String(line||''))||/^[一-鿿].{18,}/.test(String(line||''));
    return '<div class="content-line '+(label?'label ':'')+(passage?'passage':'')+'">'+esc(line)+'</div>';
   }).join('')+'</div>';
  }
- if(section.title&&section.title.startsWith('句子')&&lines.includes('Size Contrast · 大小对比')){
-  let out='',topic='';
-  for(let i=2;i<lines.length;i++){
-   const line=String(lines[i]||'');
-   if(/^(Size Contrast|Quantity & Gender|Comparing Possessions) · /.test(line)){
-    topic=line;
-    out+='<div class="sentence-topic">'+esc(line)+'</div>';
-    continue;
+ if(section.title&&section.title.startsWith('句子')){
+  // Remove the repeated section heading and lesson title at the top.
+  if(lines.length&&/^句子\s*[·—]/.test(String(lines[0]||'').trim()))lines.shift();
+  if(lines.length&&currentLesson&&String(lines[0]||'').replace(/\s+/g,' ').trim().startsWith(String(currentLesson.zh||'')))lines.shift();
+  // Review lessons contain a reading passage rather than grouped sentence examples.
+  if(lines.some(line=>/^2A\.\s*读一读/.test(String(line||'')))){
+   return '<div class="text-reading">'+lines.filter(line=>!/^2A\.\s*读一读/.test(String(line||''))).map(line=>{
+    const label=/^(ENGLISH TRANSLATION|မြန်မာဘာသာပြန်)/.test(String(line||''));
+    const passage=/[\n]/.test(String(line||''))||/^[一-鿿].{8,}/.test(String(line||''));
+    return '<div class="content-line '+(label?'label ':'')+(passage?'passage':'')+'">'+esc(line)+'</div>';
+   }).join('')+'</div>';
+  }
+  // Remove the Focus list; topic headings mark the end of that list.
+  const focusIndex=lines.findIndex(line=>/^★\s*重点词\s*Focus:/i.test(String(line||'').trim()));
+  if(focusIndex>=0){
+   let nextTopic=lines.findIndex((line,index)=>index>focusIndex&&isTopic(line));
+   lines.splice(focusIndex,(nextTopic<0?lines.length:nextTopic)-focusIndex);
+  }
+  let out='';
+  for(let i=0;i<lines.length;){
+   const value=String(lines[i]||'').trim();
+   if(!value){i++;continue;}
+   if(isTopic(value)){
+    out+='<div class="sentence-topic">'+esc(value)+'</div>';i++;continue;
    }
-   if(topic&&/^[一-鿿]/.test(line)&&i+3<lines.length){
-    const burmese=lines[i+1]||'',pinyin=lines[i+2]||'',translation=lines[i+3]||'';
-    out+='<article class="sentence-example"><div class="sentence-hanzi">'+esc(line)+'</div><div class="sentence-pinyin">'+esc(pinyin)+'</div><div class="sentence-translation">'+esc(translation)+'</div><div class="sentence-burmese">'+esc(burmese)+'</div></article>';
-    i+=3;continue;
+   if(isChinese(value)){
+    let hanzi=value,pinyin='',english='',burmese='';
+    // Some lesson 7 entries include pinyin in parentheses on the Chinese line.
+    const embedded=hanzi.match(/^(.*?)\s*[（(]([^（）()]+)[）)]\s*$/);
+    if(embedded&&isPinyin(embedded[2])){hanzi=embedded[1].trim();pinyin=embedded[2].trim();}
+    let j=i+1;
+    if(j<lines.length&&isMyanmar(lines[j]))burmese=String(lines[j++]).trim();
+    if(!pinyin&&j<lines.length&&isPinyin(lines[j]))pinyin=String(lines[j++]).trim();
+    if(j<lines.length&&!isChinese(lines[j])&&!isMyanmar(lines[j])&&!isPinyin(lines[j])&&!isTopic(lines[j])&&!/^(ENGLISH TRANSLATION|မြန်မာဘာသာပြန်)/i.test(String(lines[j]||''))){
+     english=String(lines[j++]).trim();
+    }
+    if(!burmese&&j<lines.length&&isMyanmar(lines[j]))burmese=String(lines[j++]).trim();
+    out+='<article class="sentence-example"><div class="sentence-hanzi">'+esc(hanzi)+'</div>'+
+      (pinyin?'<div class="sentence-pinyin">'+esc(pinyin)+'</div>':'')+
+      (english?'<div class="sentence-translation">'+esc(english)+'</div>':'')+
+      (burmese?'<div class="sentence-burmese">'+esc(burmese)+'</div>':'')+'</article>';
+    i=j>i?j:i+1;continue;
    }
-   out+='<div class="content-line">'+esc(line)+'</div>';
+   // Keep any supplementary notes readable without turning them into topic cards.
+   out+='<div class="content-line">'+esc(value)+'</div>';i++;
   }
   return out;
  }
- return lines.map(line=>{let label=/^(ENGLISH TRANSLATION|မြန်မာဘာသာပြန်|Comprehensive Exercises|Key Grammar Points|Target Strokes|Writing Tip:|Workbook Practice|Activity Mode:|教师参考答案)/.test(line);let passage=/[\\n]/.test(line)||/^[一-鿿].{18,}/.test(line);return '<div class="content-line '+(label?'label ':'')+(passage?'passage':'')+'">'+esc(line)+'</div>';}).join('');
+ return lines.map(line=>{let label=/^(ENGLISH TRANSLATION|မြန်မာဘာသာပြန်|Comprehensive Exercises|Key Grammar Points|Target Strokes|Writing Tip:|Workbook Practice|Activity Mode:|教师参考答案)/.test(line);let passage=/[\n]/.test(line)||/^[一-鿿].{18,}/.test(line);return '<div class="content-line '+(label?'label ':'')+(passage?'passage':'')+'">'+esc(line)+'</div>';}).join('');
 }
 
 function parseExerciseTasks(section){
