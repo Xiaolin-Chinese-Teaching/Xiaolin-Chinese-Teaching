@@ -302,6 +302,59 @@ const hsk5aVideoIds = [
   "DZfH0efdKBU",
   "-vNwukxgwOM"
 ];
+const hsk5bVideoIds = [
+  "-Dq5BvxB6Yg",
+  "V7ONIjjYo3A",
+  "11etFlqxvwQ",
+  "gVVoydEUqT8",
+  "c3frxLstU0Q",
+  "7XoRLVoo7qg",
+  "EWXn-EaVu-I",
+  "9LVPkXTm8yM",
+  "uBL0DNjEF5g",
+  "DKPMsIJyWkE",
+  "hiNzbeGsxnc",
+  "8DHMlBuXqLU",
+  "HoSqEaV0ypk",
+  "2Msj6puzsFo",
+  "HNiAUvdSXOk",
+  "TiEDjY80uCw",
+  "D6OBFj7e5PE",
+  "D6OBFj7e5PE",
+  "41v_0IWvjXA",
+  "yjLx88_8ZlE",
+  "u9vMjPhq2uk",
+  "3KfjXonPx3g",
+  "uiWgdZEyL2A",
+  "luiU9guafh4",
+  "7nEA4HjCEHM",
+  "ustcDNF7ZzQ",
+  "MX2T_CKtaMM",
+  "nyXSvVeKkxg",
+  "Pu9_xdynsJ0",
+  "CJDDebLF5Hw",
+  "UsjO4M_Mwfs",
+  "MuD5WKQqAWg",
+  "FbFCeyWkzCc",
+  "0Lgex844Bz4",
+  "j9UuFcQf3xM",
+  "u5yk7Gb2g6E",
+  "nz8Ls0V7-3c",
+  "Tjqr0nl6hMc",
+  "oQ47LTV4MLM",
+  "JSpZwofpQ4w",
+  "oK1ttg4Au90",
+  "N6xH-cuXAnY",
+  "0CJnuC4w_S0",
+  "9RHTT9DNexY",
+  "1HXmDPRtLNY",
+  "TsPOJ2L3JuE",
+  "7BJCYk7XnrA",
+  "ItJHIQw8Ki8",
+  "it3iJy-HClA",
+  "2aJ6AAsSJ2Q",
+  "d0tkHDg6vGM"
+];
 const hsk3VideoIds = [
   "CvG6EvAiaTo",
   "5ouxk4HDj20",
@@ -381,7 +434,7 @@ const notesKey='xiaolinClassroomNotes:'+course.id;
 let selectedVideoIndex=1;
 let youtubePlayer=null;
 let youtubePlayerReady=false;
-const individualVideos={hsk1:hsk1VideoIds,hsk2:hsk2VideoIds,hsk3:hsk3VideoIds,hsk4a:hsk4aVideoIds,hsk4b:hsk4bVideoIds,hsk5a:hsk5aVideoIds};
+const individualVideos={hsk1:hsk1VideoIds,hsk2:hsk2VideoIds,hsk3:hsk3VideoIds,hsk4a:hsk4aVideoIds,hsk4b:hsk4bVideoIds,hsk5a:hsk5aVideoIds,hsk5b:hsk5bVideoIds};
 function getSelectedVideoUrl(){
   const videoIds=individualVideos[course.id];
   if(videoIds&&videoIds[selectedVideoIndex-1]){
