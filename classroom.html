@@ -73,7 +73,7 @@ const courseData=[
 {id:'hsk4b',title:'HSK 4 下 · Intermediate',desc:'Continue HSK 4 with the second part of the course.',playlist:'PL-xEf99u1CLDe4v2LaMTXIly3IkSGf7hJ',count:31},
 {id:'hsk5a',title:'HSK 5 上 · Upper intermediate',desc:'Develop advanced reading, vocabulary and expression in the first part of HSK 5.',playlist:'PL-xEf99u1CLAtQ0c2E3aznv74MUAHynHY',count:67},
 {id:'hsk5b',title:'HSK 5 下 · Upper intermediate',desc:'Continue your HSK 5 studies with the second part of the course.',playlist:'PL-xEf99u1CLDn66TTalCF-uiWHKl78igD',count:51},
-{id:'hsk6',title:'HSK 6 · Advanced',desc:'Challenge yourself with advanced Chinese and exam preparation.',playlist:'PL-xEf99u1CLBhzKejzQkvF5UfiT87SW7c',count:13},
+{id:'hsk6',title:'HSK 6 · Advanced',desc:'Challenge yourself with advanced Chinese and exam preparation.',playlist:'PL-xEf99u1CLBhzKejzQkvF5UfiT87SW7c',count:8},
 {id:'hskk',title:'HSKK · Speaking tests',desc:'Practise spoken Chinese with elementary, intermediate and advanced mock tests.',query:'HSKK mock test'},
 {id:'listening',title:'HSK Listening & Mock Tests',desc:'Find listening practice and mock tests across HSK levels 1–6.',query:'HSK listening mock test'},
 {id:'grammar',title:'Grammar, vocabulary & podcasts',desc:'Explore grammar explanations, vocabulary lessons, podcasts and other channel topics.',query:'Chinese grammar vocabulary podcast'}];
@@ -355,6 +355,16 @@ const hsk5bVideoIds = [
   "2aJ6AAsSJ2Q",
   "d0tkHDg6vGM"
 ];
+const hsk6VideoIds = [
+  "3BdsdHQ7yL0",
+  "-sgTmKZTz5A",
+  "GBekGIM0seQ",
+  "nfsapRa_0Y0",
+  "cDx33DCNWuk",
+  "VAw3jhfC10Q",
+  "GMu_yaz-aVU",
+  "fil9NLr9_5Q"
+];
 const hsk3VideoIds = [
   "CvG6EvAiaTo",
   "5ouxk4HDj20",
@@ -434,7 +444,7 @@ const notesKey='xiaolinClassroomNotes:'+course.id;
 let selectedVideoIndex=1;
 let youtubePlayer=null;
 let youtubePlayerReady=false;
-const individualVideos={hsk1:hsk1VideoIds,hsk2:hsk2VideoIds,hsk3:hsk3VideoIds,hsk4a:hsk4aVideoIds,hsk4b:hsk4bVideoIds,hsk5a:hsk5aVideoIds,hsk5b:hsk5bVideoIds};
+const individualVideos={hsk1:hsk1VideoIds,hsk2:hsk2VideoIds,hsk3:hsk3VideoIds,hsk4a:hsk4aVideoIds,hsk4b:hsk4bVideoIds,hsk5a:hsk5aVideoIds,hsk5b:hsk5bVideoIds,hsk6:hsk6VideoIds};
 function getSelectedVideoUrl(){
   const videoIds=individualVideos[course.id];
   if(videoIds&&videoIds[selectedVideoIndex-1]){
