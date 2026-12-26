@@ -62,12 +62,13 @@ create index if not exists subscriptions_user_status_idx on public.subscriptions
 create or replace function public.has_premium_access(check_user_id uuid default auth.uid())
 returns boolean language sql stable security definer set search_path = public
 as $$
-  select exists(select 1 from public.profiles p where p.id=check_user_id and p.role in ('admin','teacher'))
+  select (check_user_id = auth.uid() or (auth.uid() is not null and public.is_platform_admin(auth.uid())))
+  and (exists(select 1 from public.profiles p where p.id=check_user_id and p.role in ('admin','teacher'))
   or exists(
     select 1 from public.subscriptions s
     where s.user_id=check_user_id and s.status='active'
       and (s.current_period_end is null or s.current_period_end > now())
-  );
+  ));
 $$;
 
 create table if not exists public.courses (
