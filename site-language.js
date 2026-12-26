@@ -190,4 +190,40 @@ const init=()=>{
   if(!observer){observer=new MutationObserver(records=>{records.forEach(record=>{record.addedNodes.forEach(node=>{if(node.nodeType===Node.TEXT_NODE){const original=node.__xiaolinOriginal||node.nodeValue.trim();if(!node.__xiaolinOriginal)node.__xiaolinOriginal=original;const translated=translateText(original,current);const leading=node.nodeValue.match(/^\s*/)?.[0]||'',trailing=node.nodeValue.match(/\s*$/)?.[0]||'';node.nodeValue=leading+translated+trailing;}else if(node.nodeType===Node.ELEMENT_NODE){applyText(node,current);applyAttributes(current);}});});});observer.observe(document.body,{childList:true,subtree:true});}
  };
  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init,{once:true});else init();
- window.addEventListener('storage',event=>{if(event.key==='xiaolinSiteLanguage'&&event.newValue)apply(event.newValue);});})();
+ window.addEventListener('storage',event=>{if(event.key==='xiaolinSiteLanguage'&&event.newValue)apply(event.newValue);});
+function addDashboardShortcut(){
+ if(document.getElementById('xiaolinDashboardShortcut'))return;
+ const link=document.createElement('a');
+ link.id='xiaolinDashboardShortcut';
+ link.href='student-dashboard.html';
+ link.textContent='My Dashboard';
+ link.setAttribute('aria-label','Return to your student dashboard');
+ link.style.cssText='position:fixed;right:22px;bottom:22px;z-index:9999;display:none;align-items:center;gap:8px;padding:13px 18px;border-radius:28px;background:#982b2d;color:#fff;font:700 13px/1.2 "DM Sans",sans-serif;box-shadow:0 5px 20px rgba(40,20,15,.22);text-decoration:none;border:2px solid #fff;';
+ document.body.appendChild(link);
+ const loadScript=(src)=>new Promise((resolve,reject)=>{
+  const existing=[...document.scripts].find(s=>s.src&&s.src.includes(src));
+  if(existing){if(src.includes('supabase-js')&&window.supabase)return resolve();existing.addEventListener('load',resolve,{once:true});existing.addEventListener('error',reject,{once:true});if(src.includes('supabase-config')&&window.XIAOLIN_SUPABASE_CONFIG)return resolve();return;}
+  const script=document.createElement('script');script.src=src;script.onload=resolve;script.onerror=reject;document.head.appendChild(script);
+ });
+ (async()=>{
+  try{
+   if(!window.supabase)await loadScript('https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2');
+   if(!window.XIAOLIN_SUPABASE_CONFIG)await loadScript('supabase-config.js');
+   const config=window.XIAOLIN_SUPABASE_CONFIG||{};
+   if(!config.url||!config.anonKey||!window.supabase)return;
+   const client=window.supabase.createClient(config.url,config.anonKey,{auth:{persistSession:true,autoRefreshToken:true,detectSessionInUrl:true}});
+   const refresh=async(session)=>{
+    if(!session){link.style.display='none';return;}
+    let role='student';
+    try{const {data}=await client.from('profiles').select('role').eq('id',session.user.id).maybeSingle();if(data?.role)role=data.role;}catch(e){}
+    link.href=role==='admin'?'admin.html':'student-dashboard.html';
+    link.textContent=role==='admin'?'Admin Dashboard':'My Dashboard';
+    link.style.display='inline-flex';
+   };
+   const {data}=await client.auth.getSession();await refresh(data.session);
+   client.auth.onAuthStateChange((_event,session)=>{refresh(session);});
+  }catch(error){console.warn('Dashboard shortcut could not initialise.',error);}
+ })();
+}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',addDashboardShortcut,{once:true});else addDashboardShortcut();
+})();
