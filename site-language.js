@@ -213,6 +213,7 @@ function addDashboardShortcut(){
    if(!config.url||!config.anonKey||!window.supabase)return;
    const client=window.supabase.createClient(config.url,config.anonKey,{auth:{persistSession:true,autoRefreshToken:true,detectSessionInUrl:true}});
    const refresh=async(session)=>{
+    document.querySelectorAll('.login-link').forEach(item=>{item.style.display=session?'none':'';});
     if(!session){link.style.display='none';return;}
     let role='student';
     try{const {data}=await client.from('profiles').select('role').eq('id',session.user.id).maybeSingle();if(data?.role)role=data.role;}catch(e){}
