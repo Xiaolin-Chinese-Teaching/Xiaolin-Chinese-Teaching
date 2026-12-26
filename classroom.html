@@ -6,6 +6,7 @@
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Noto+Sans+SC:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css?v=global-container-footer-20261219">
 <style>
+.course-access-gate{max-width:760px;margin:70px auto;padding:24px 20px}.access-gate-card{background:#fff;border:1px solid #eadfd4;border-radius:16px;padding:38px 28px;text-align:center;box-shadow:0 10px 30px rgba(52,35,22,.06)}.access-gate-icon{font-size:34px}.access-gate-card h1{font-size:26px;margin:12px 0}.access-gate-card p{color:#766b62;line-height:1.7}.access-gate-actions{display:flex;justify-content:center;flex-wrap:wrap;gap:10px;margin-top:22px}.access-gate-actions a{display:inline-block;padding:11px 16px;border-radius:8px;background:#a52e2e;color:#fff;text-decoration:none;font-weight:700;font-size:13px}.access-gate-actions a:nth-child(n+2){background:#f7eee7;color:#8f2c2c}.course-access-gate[hidden],.classroom-shell[hidden]{display:none!important}
 .classroom-shell{max-width:1440px;margin:0 auto;padding:34px 4% 70px}.classroom-top{display:flex;justify-content:space-between;align-items:center;gap:15px;margin-bottom:22px}.classroom-top h1{font-size:clamp(24px,3vw,34px);margin:5px 0}.back-courses{color:#9d3030;font-weight:700;text-decoration:none;font-size:13px}
 .classroom-layout{display:grid;grid-template-columns:minmax(245px,310px) minmax(0,1fr);gap:22px;align-items:start}.curriculum-panel,.classroom-main,.discussion-panel{background:#fff;border:1px solid #eadfd4;border-radius:15px;box-shadow:0 10px 30px rgba(52,35,22,.05)}
 .curriculum-panel{overflow:hidden;position:sticky;top:18px}.curriculum-heading{padding:20px;border-bottom:1px solid #eee5dc}
@@ -59,12 +60,12 @@
 <header class="site-header"><a class="brand" href="index.html"><span class="brand-mark">林</span><span><strong>Xiaolin</strong><small>CHINESE TEACHING</small></span></a>
 <button class="menu-toggle" id="menuToggle" aria-label="Open navigation">☰</button><nav id="mainNav"><a href="index.html">Home</a><div class="nav-course-menu"><a class="nav-course-trigger" href="courses.html">Courses <span aria-hidden="true">⌄</span></a><div class="nav-course-dropdown"><a class="course-category-link" href="courses.html?category=hsk">HSK</a><a class="course-category-link" href="hanyu.html">Hanyu</a><a class="course-category-link" href="courses.html?category=developing-chinese">Developing Chinese</a><a class="course-category-link" href="courses.html?category=psle">PSLE</a><a class="course-category-link" href="courses.html?category=all">All courses</a></div></div><a href="vocabulary.html">Vocabulary</a><a href="practice.html">Practice</a><div class="nav-course-menu nav-psle-menu"><a class="nav-course-trigger" href="psle.html" aria-haspopup="true" aria-expanded="false">PSLE <span aria-hidden="true">⌄</span></a><div class="nav-course-dropdown" aria-label="Select primary level"><a href="psle.html?level=p1">P1</a><a href="psle.html?level=p2">P2</a><a href="psle.html?level=p3">P3</a><a href="psle.html?level=p4">P4</a><a href="psle.html?level=p5">P5</a><a href="psle.html?level=p6">P6</a></div></div><a href="story.html">Story</a><a href="idiom.html">Idiom</a><a href="membership.html">Membership</a></nav>
 <div class="header-actions"><a class="login-link" href="index.html#student-account">Student login</a><div class="language-picker"><img id="languageFlag" class="language-flag" src="https://flagcdn.com/w40/gb.png" alt="United Kingdom flag"><select id="pageLanguage" aria-label="Select language"><option value="en">English</option><option value="my">မြန်မာ</option><option value="zh">中文</option></select></div></div></header>
-<main class="classroom-shell"><div class="classroom-top"><div><div class="eyebrow">XIAOLIN ONLINE CLASSROOM</div><h1 id="classroomHeading">Course classroom</h1></div><a class="back-courses" href="courses.html">← Back to all courses</a></div>
+<section id="courseAccessGate" class="course-access-gate" hidden><div class="access-gate-card"><div class="access-gate-icon">🔒</div><h1>Course access required</h1><p id="courseAccessMessage">We could not verify access to this course.</p><div class="access-gate-actions"><a id="courseSignInLink" href="student-login.html">Sign in</a><a href="membership.html">View Premium membership</a><a href="courses.html">Back to courses</a></div></div></section><main class="classroom-shell" id="classroomShell" hidden><div class="classroom-top"><div><div class="eyebrow">XIAOLIN ONLINE CLASSROOM</div><h1 id="classroomHeading">Course classroom</h1></div><a class="back-courses" href="courses.html">← Back to all courses</a></div>
 <div class="classroom-layout" id="classroomLayout"><aside class="curriculum-panel" id="curriculumPanel"><div class="curriculum-heading"><div class="curriculum-heading-top"><div class="eyebrow">CURRICULUM</div><button class="curriculum-toggle" id="toggleCurriculum" type="button" aria-controls="curriculumPanel" aria-expanded="true" aria-label="Hide course curriculum">▮ Hide</button></div><h2>Course curriculum</h2><p>Select a lesson from this course curriculum to watch it on the right.</p></div><div class="curriculum-list" id="curriculumList"></div></aside>
 <div><section class="classroom-main"><div class="lesson-title-row"><div><div class="eyebrow">NOW LEARNING</div><h2 id="lessonTitle">Loading course…</h2><p id="lessonDescription"></p></div></div><button class="curriculum-toggle curriculum-reopen" id="showCurriculum" type="button" aria-controls="curriculumPanel">▮ Show curriculum</button><div class="classroom-player"><iframe id="coursePlayer" title="Course lesson video" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><div class="next-lesson-row"><button class="next-lesson-btn" id="nextLesson" type="button">Next lesson →</button></div></section>
 <section class="discussion-panel"><h3>Discussion & learning notes</h3><p>Write down a question, reflection or note about this lesson. Notes are saved in this browser only and are not visible to other students.</p><textarea id="discussionInput" placeholder="Write your question or learning note…"></textarea><div class="discussion-actions"><button id="saveNote">Save note</button></div><div class="note-list" id="noteList"></div></section></div></div></main>
 <footer><a class="brand footer-brand" href="index.html"><span class="brand-mark">林</span><span><strong>Xiaolin</strong><small>CHINESE TEACHING</small></span></a><p>Making Chinese learning clear, simple and enjoyable.</p><div class="footer-links"><a href="index.html">Home</a><a href="membership.html">Membership</a><a href="https://www.youtube.com/@XiaolinChineseTeaching" target="_blank" rel="noopener">YouTube</a></div><span>© <span id="year"></span> Xiaolin Chinese Teaching.</span></footer>
-<script src="site-language.js?v=language-recovery-v13-20261219"></script><script>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script><script src="supabase-config.js?v=premium-access-20261226"></script><script src="site-language.js?v=language-recovery-v13-20261219"></script><script>
 const courseData=[
 {id:'hsk1',title:'HSK 1 · Beginner',desc:'Build your foundation with essential words and simple sentences.',playlist:'PL-xEf99u1CLAh9yMdNkYlGiL7cSn8XvcJ',count:44},
 {id:'hsk2',title:'HSK 2 · Elementary',desc:'Expand everyday vocabulary and communicate in familiar situations.',playlist:'PL-xEf99u1CLCCLw5msAli-QpVSiSg26pJ',count:38},
@@ -501,7 +502,34 @@ function renderNotes(){const notes=JSON.parse(localStorage.getItem(notesKey)||'[
 document.getElementById('nextLesson').addEventListener('click',()=>{if(course.playlist&&selectedVideoIndex<course.count){selectedVideoIndex+=1;renderCourse();}});
 document.getElementById('saveNote').addEventListener('click',()=>{const input=document.getElementById('discussionInput'),value=input.value.trim();if(!value)return;const notes=JSON.parse(localStorage.getItem(notesKey)||'[]');notes.unshift({text:value,time:Date.now()});localStorage.setItem(notesKey,JSON.stringify(notes));input.value='';renderNotes();});
 document.getElementById('menuToggle').addEventListener('click',()=>document.getElementById('mainNav').classList.toggle('open'));document.querySelectorAll('#mainNav a').forEach(a=>a.addEventListener('click',()=>document.getElementById('mainNav').classList.remove('open')));document.getElementById('toggleCurriculum').addEventListener('click',()=>setCurriculumVisible(false));document.getElementById('showCurriculum').addEventListener('click',()=>setCurriculumVisible(true));document.getElementById('year').textContent=new Date().getFullYear();
-renderCourse();
-startPlaylistPlayer();
-setCurriculumVisible(localStorage.getItem(curriculumPreferenceKey)!=='hide');
+async function initializeProtectedClassroom(){
+  const gate=document.getElementById('courseAccessGate');
+  const shell=document.getElementById('classroomShell');
+  const message=document.getElementById('courseAccessMessage');
+  const signIn=document.getElementById('courseSignInLink');
+  signIn.href='student-login.html?next='+encodeURIComponent(location.pathname+location.search);
+  try{
+    const config=window.XIAOLIN_SUPABASE_CONFIG||{};
+    if(!window.supabase||!config.url||!config.anonKey)throw new Error('The course access service is not configured.');
+    const client=window.supabase.createClient(config.url,config.anonKey,{auth:{persistSession:true,autoRefreshToken:true,detectSessionInUrl:true}});
+    const {data,error}=await client.from('courses')
+      .select('slug,title,access_level,published')
+      .eq('slug',courseId).eq('published',true).maybeSingle();
+    if(error)throw error;
+    if(!data){
+      message.textContent='This course is not available to your account. If it is a Premium course, sign in with an active Premium membership. If your membership has expired, renew it to restore access.';
+      gate.hidden=false;
+      return;
+    }
+    shell.hidden=false;
+    renderCourse();
+    startPlaylistPlayer();
+    setCurriculumVisible(localStorage.getItem(curriculumPreferenceKey)!=='hide');
+  }catch(error){
+    console.error('Course access verification failed:',error);
+    message.textContent='We could not verify your course access right now. Please refresh the page. If the problem continues, contact Xiaolin Chinese Teaching.';
+    gate.hidden=false;
+  }
+}
+initializeProtectedClassroom();
 </script></body></html>
