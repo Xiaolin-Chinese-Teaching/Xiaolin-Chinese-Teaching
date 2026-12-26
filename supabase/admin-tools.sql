@@ -143,3 +143,29 @@ grant execute on function public.admin_set_membership(uuid,text,text,timestamptz
 
 -- Course editor permissions: row-level security still restricts writes to admins.
 grant insert, update, delete on public.courses to authenticated;
+
+
+-- Public course catalogue: expose published course metadata only.
+-- Premium lesson content is not stored in this catalogue table.
+create or replace function public.list_published_courses()
+returns table (
+  id uuid,
+  slug text,
+  title text,
+  description text,
+  access_level text,
+  published boolean,
+  created_at timestamptz
+)
+language sql
+stable
+security definer
+set search_path = public
+as $$
+  select c.id, c.slug, c.title, c.description, c.access_level, c.published, c.created_at
+  from public.courses c
+  where c.published = true
+  order by c.created_at desc;
+$$;
+
+grant execute on function public.list_published_courses() to anon, authenticated;
