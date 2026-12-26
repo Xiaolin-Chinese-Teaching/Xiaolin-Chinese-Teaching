@@ -1,22 +1,159 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#982b2d"><title>Student Dashboard | Xiaolin Chinese Teaching"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Noto+Sans+SC:wght@400;500;600;700;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="style.css?v=global-container-footer-20261219">
-<style>
-.dash-wrap{max-width:1120px;margin:auto;padding:55px 5% 80px}.dash-head{display:flex;justify-content:space-between;gap:20px;align-items:center;flex-wrap:wrap}.dash-head h1{font-size:36px;margin:10px 0}.dash-head p{color:var(--muted);font-size:13px}.dash-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:28px 0}.dash-card{border:1px solid var(--line);padding:22px;background:#fff}.dash-card h3{font-size:15px;margin:10px 0}.dash-card p{font-size:12px;line-height:1.7;color:var(--muted)}.dash-stat{font-size:23px;font-weight:800;color:var(--red)}.dash-section{margin-top:35px}.dash-section h2{font-size:22px}.dash-actions{display:flex;gap:10px;flex-wrap:wrap}.status-pill{display:inline-block;padding:6px 10px;background:#f6eee6;color:#87552f;border-radius:20px;font-size:10px;font-weight:700}.dash-message{padding:13px;background:#f8f3ec;font-size:12px;line-height:1.7}.dash-message[hidden]{display:none}@media(max-width:700px){.dash-grid{grid-template-columns:1fr}}
-</style></head><body>
-<div class="announcement"><span>欢迎来到 Xiaolin Chinese Teaching</span><span>Learn Chinese step by step · 一步一步，学好中文</span></div>
-<header class="site-header"><a class="brand" href="index.html"><span class="brand-mark">林</span><span><strong>Xiaolin</strong><small>CHINESE TEACHING</small></span></a><div class="header-actions"><a class="login-link" href="courses.html">Browse courses</a><button id="signOut" class="header-cta" type="button">Sign out</button></div></header>
-<main class="dash-wrap"><div class="dash-head"><div><div class="eyebrow">STUDENT PORTAL</div><h1>Welcome, <span id="studentName">student</span>.</h1><p>Your learning space for Xiaolin Chinese Teaching.</p></div><span id="rolePill" class="status-pill">Student account</span></div>
-<div id="dashMessage" class="dash-message" hidden></div>
-<div class="dash-grid"><article class="dash-card"><div class="eyebrow">MEMBERSHIP</div><h3 id="membershipName">Checking membership…</h3><div id="membershipStatus" class="dash-stat">—</div><p id="membershipDetail">Your course access will appear here.</p><a href="membership.html" class="text-link">View plans →</a></article>
-<article class="dash-card"><div class="eyebrow">LEARNING PROGRESS</div><h3>Completed lessons</h3><div id="completedCount" class="dash-stat">0</div><p>Progress synchronisation is ready to use when lesson tracking is connected.</p></article>
-<article class="dash-card"><div class="eyebrow">ACCOUNT</div><h3 id="accountEmail">Your email</h3><p id="accountCreated">Account details</p><span class="status-pill">Email account</span></article></div>
-<section class="dash-section"><h2>Continue learning</h2><p class="dash-message">Your existing public learning materials remain available. Premium lessons should be assigned to a course and subscription entitlement before they are restricted.</p><div class="dash-actions"><a class="button button-red" href="courses.html">Explore courses →</a><a class="button button-outline" href="practice.html">Practise Chinese</a></div></section>
-<section class="dash-section"><h2>Saved learning</h2><p class="dash-message">Cross-device lesson progress is stored in the student_progress database table. Existing browser-only progress is not automatically migrated; see the setup guide for the integration step.</p></section>
-</main>
-<footer><a class="brand footer-brand" href="index.html"><span class="brand-mark">林</span><span><strong>Xiaolin</strong><small>CHINESE TEACHING</small></span></a><span>© <span id="year"></span> Xiaolin Chinese Teaching.</span></footer>
-<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script><script src="supabase-config.js"></script><script src="auth.js"></script>
-<script>
-const $ = id => document.getElementById(id);
-$("signOut").addEventListener("click",()=>xiaolinAuth.signOut());$("year").textContent=new Date().getFullYear();
-(async()=>{if(!xiaolinAuth.configured){location.href="student-login.html";return;}const user=await xiaolinAuth.requireUser();if(!user)return;try{const profile=await xiaolinAuth.getProfile(user.id);$("studentName").textContent=profile?.full_name||user.user_metadata?.full_name||user.email.split("@")[0];$("rolePill").textContent=profile?.role==="admin"||profile?.role==="teacher"?(profile.role==="admin"?"Administrator":"Teacher"):"Student account";$("accountEmail").textContent=user.email;$("accountCreated").textContent="Joined "+new Date(user.created_at).toLocaleDateString();const premium=await xiaolinAuth.hasPremiumAccess(user.id);$("membershipName").textContent=premium?"Premium membership":"Free account";$("membershipStatus").textContent=premium?"ACTIVE":"FREE";$("membershipDetail").textContent=premium?"Premium entitlement is active on this account.":"Choose a membership plan to request premium access.";if(profile?.role==="admin"){$("dashMessage").hidden=false;$("dashMessage").innerHTML='Administrator tools are available in the <a href="admin.html">admin dashboard</a>.';}else if(profile?.role==="teacher"){$("dashMessage").hidden=false;$("dashMessage").textContent="Your account has the teacher role. A dedicated teacher workspace can be added for course and class management.";}const {count}=await xiaolinAuth.client.from("student_progress").select("*",{count:"exact",head:true}).eq("user_id",user.id).eq("completed",true);$("completedCount").textContent=String(count||0);}catch(err){$("dashMessage").hidden=false;$("dashMessage").textContent="Your account is signed in, but the profile or database setup needs attention: "+err.message;}})();
-</script></body></html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#982b2d">
+  <title>Student Dashboard | Xiaolin Chinese Teaching</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Noto+Sans+SC:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=global-container-footer-20261219">
+  <style>
+    .dash-wrap{max-width:1120px;margin:auto;padding:55px 5% 80px}
+    .dash-head{display:flex;justify-content:space-between;gap:20px;align-items:center;flex-wrap:wrap}
+    .dash-head h1{font-size:36px;margin:10px 0}
+    .dash-head p{color:var(--muted);font-size:13px}
+    .dash-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:28px 0}
+    .dash-card{border:1px solid var(--line);padding:22px;background:#fff}
+    .dash-card h3{font-size:15px;margin:10px 0}
+    .dash-card p{font-size:12px;line-height:1.7;color:var(--muted)}
+    .dash-stat{font-size:23px;font-weight:800;color:var(--red)}
+    .dash-section{margin-top:35px}
+    .dash-section h2{font-size:22px}
+    .dash-actions{display:flex;gap:10px;flex-wrap:wrap}
+    .status-pill{display:inline-block;padding:6px 10px;background:#f6eee6;color:#87552f;border-radius:20px;font-size:10px;font-weight:700}
+    .dash-message{padding:13px;background:#f8f3ec;font-size:12px;line-height:1.7}
+    .dash-message[hidden]{display:none}
+    @media(max-width:700px){.dash-grid{grid-template-columns:1fr}}
+  </style>
+</head>
+<body>
+  <div class="announcement">
+    <span>欢迎来到 Xiaolin Chinese Teaching</span>
+    <span>Learn Chinese step by step · 一步一步，学好中文</span>
+  </div>
+  <header class="site-header">
+    <a class="brand" href="index.html">
+      <span class="brand-mark">林</span>
+      <span><strong>Xiaolin</strong><small>CHINESE TEACHING</small></span>
+    </a>
+    <div class="header-actions">
+      <a class="login-link" href="courses.html">Browse courses</a>
+      <button id="signOut" class="header-cta" type="button">Sign out</button>
+    </div>
+  </header>
+
+  <main class="dash-wrap">
+    <div class="dash-head">
+      <div>
+        <div class="eyebrow">STUDENT PORTAL</div>
+        <h1>Welcome, <span id="studentName">student</span>.</h1>
+        <p>Your learning space for Xiaolin Chinese Teaching.</p>
+      </div>
+      <span id="rolePill" class="status-pill">Student account</span>
+    </div>
+
+    <div id="dashMessage" class="dash-message" hidden></div>
+
+    <div class="dash-grid">
+      <article class="dash-card">
+        <div class="eyebrow">MEMBERSHIP</div>
+        <h3 id="membershipName">Checking membership…</h3>
+        <div id="membershipStatus" class="dash-stat">—</div>
+        <p id="membershipDetail">Your course access will appear here.</p>
+        <a href="membership.html" class="text-link">View plans →</a>
+      </article>
+      <article class="dash-card">
+        <div class="eyebrow">LEARNING PROGRESS</div>
+        <h3>Completed lessons</h3>
+        <div id="completedCount" class="dash-stat">0</div>
+        <p>Progress synchronisation is ready to use when lesson tracking is connected.</p>
+      </article>
+      <article class="dash-card">
+        <div class="eyebrow">ACCOUNT</div>
+        <h3 id="accountEmail">Your email</h3>
+        <p id="accountCreated">Account details</p>
+        <span class="status-pill">Email account</span>
+      </article>
+    </div>
+
+    <section class="dash-section">
+      <h2>Continue learning</h2>
+      <p class="dash-message">Your existing public learning materials remain available. Premium lessons should be assigned to a course and subscription entitlement before they are restricted.</p>
+      <div class="dash-actions">
+        <a class="button button-red" href="courses.html">Explore courses →</a>
+        <a class="button button-outline" href="practice.html">Practise Chinese</a>
+      </div>
+    </section>
+
+    <section class="dash-section">
+      <h2>Saved learning</h2>
+      <p class="dash-message">Cross-device lesson progress is stored in the student_progress database table. Existing browser-only progress is not automatically migrated; see the setup guide for the integration step.</p>
+    </section>
+  </main>
+
+  <footer>
+    <a class="brand footer-brand" href="index.html">
+      <span class="brand-mark">林</span>
+      <span><strong>Xiaolin</strong><small>CHINESE TEACHING</small></span>
+    </a>
+    <span>© <span id="year"></span> Xiaolin Chinese Teaching.</span>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="supabase-config.js"></script>
+  <script src="auth.js"></script>
+  <script>
+    const $ = id => document.getElementById(id);
+
+    $("signOut").addEventListener("click", () => xiaolinAuth.signOut());
+    $("year").textContent = new Date().getFullYear();
+
+    (async () => {
+      if (!xiaolinAuth.configured) {
+        location.href = "student-login.html";
+        return;
+      }
+
+      const user = await xiaolinAuth.requireUser();
+      if (!user) return;
+
+      try {
+        const profile = await xiaolinAuth.getProfile(user.id);
+        $("studentName").textContent = profile?.full_name || user.user_metadata?.full_name || user.email.split("@")[0];
+        $("rolePill").textContent = profile?.role === "admin" || profile?.role === "teacher"
+          ? (profile.role === "admin" ? "Administrator" : "Teacher")
+          : "Student account";
+        $("accountEmail").textContent = user.email;
+        $("accountCreated").textContent = "Joined " + new Date(user.created_at).toLocaleDateString();
+
+        const premium = await xiaolinAuth.hasPremiumAccess(user.id);
+        $("membershipName").textContent = premium ? "Premium membership" : "Free account";
+        $("membershipStatus").textContent = premium ? "ACTIVE" : "FREE";
+        $("membershipDetail").textContent = premium
+          ? "Premium entitlement is active on this account."
+          : "Choose a membership plan to request premium access.";
+
+        if (profile?.role === "admin") {
+          $("dashMessage").hidden = false;
+          $("dashMessage").innerHTML = 'Administrator tools are available in the <a href="admin.html">admin dashboard</a>.';
+        } else if (profile?.role === "teacher") {
+          $("dashMessage").hidden = false;
+          $("dashMessage").textContent = "Your account has the teacher role. A dedicated teacher workspace can be added for course and class management.";
+        }
+
+        const { count } = await xiaolinAuth.client
+          .from("student_progress")
+          .select("*", { count: "exact", head: true })
+          .eq("user_id", user.id)
+          .eq("completed", true);
+        $("completedCount").textContent = String(count || 0);
+      } catch (err) {
+        $("dashMessage").hidden = false;
+        $("dashMessage").textContent = "Your account is signed in, but the profile or database setup needs attention: " + err.message;
+      }
+    })();
+  </script>
+</body>
+</html>
