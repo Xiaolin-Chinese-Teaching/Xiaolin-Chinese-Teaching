@@ -230,6 +230,9 @@ language sql stable security definer set search_path=public
 as $$
  select c.id,c.slug,c.title,c.description,c.access_level,c.published,c.created_at,
         c.level,c.course_type,c.playlist_id,c.search_query,c.video_count,c.cover_url,c.course_url
- from public.courses c where c.published=true order by c.created_at asc;
+ from public.courses c
+ where c.published=true
+   and (c.access_level='free' or public.has_premium_access(auth.uid()))
+ order by c.created_at asc;
 $$;
 grant execute on function public.list_published_courses() to anon, authenticated;
