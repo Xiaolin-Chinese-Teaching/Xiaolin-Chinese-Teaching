@@ -109,7 +109,7 @@
           if(!confirm("Grant this account Premium access for "+label+"? Confirm that payment has been checked separately."))return;
           let periodEnd=null;
           if(duration!=="lifetime"){const end=new Date();end.setDate(end.getDate()+Number(duration));periodEnd=end.toISOString();}
-          args={target_user_id:id,new_plan:duration==="lifetime"?"lifetime":(duration==="30"?"monthly":"custom"),new_status:"active",period_end:periodEnd};
+          args={target_user_id:id,new_plan:duration==="lifetime"?"comp":"monthly",new_status:"active",period_end:periodEnd};
         } else {
           if(!confirm("Revoke the latest membership entitlement for this account?"))return;
           args={target_user_id:id,new_plan:"monthly",new_status:"cancelled",period_end:null};
