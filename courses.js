@@ -102,3 +102,92 @@ const params=new URLSearchParams(location.search);const requestedCourse=params.g
 document.getElementById('menuToggle').addEventListener('click',()=>document.getElementById('mainNav').classList.toggle('open'));
 document.querySelectorAll('#mainNav a').forEach(a=>a.addEventListener('click',()=>document.getElementById('mainNav').classList.remove('open')));
 document.getElementById('year').textContent=new Date().getFullYear();
+
+// Admin-managed course catalogue (published records from Supabase).
+// This catalogue contains course metadata only; lesson content is connected separately.
+(async function loadManagedCourseCatalogue(){
+ const grid=document.getElementById('courseGrid');
+ if(!grid)return;
+ const config=window.XIAOLIN_SUPABASE_CONFIG||{};
+ if(!window.supabase||!config.url||!config.anonKey)return;
+ const client=window.supabase.createClient(config.url,config.anonKey,{
+   auth:{persistSession:true,autoRefreshToken:true,detectSessionInUrl:true}
+ });
+ let catalogue;
+ try{
+   const {data,error}=await client.rpc('list_published_courses');
+   if(error)throw error;
+   catalogue=data||[];
+ }catch(error){
+   console.error('Could not load published course catalogue:',error);
+   return;
+ }
+ if(!catalogue.length)return;
+
+ const section=document.createElement('section');
+ section.className='managed-course-section';
+ section.innerHTML='<div class="managed-course-heading"><div><div class="eyebrow">NEW COURSE CATALOGUE</div><h2>Courses from Xiaolin</h2></div><p>Courses published by the teaching team.</p></div><div class="managed-course-grid" id="managedCourseGrid"></div><p class="managed-course-note" id="managedCourseMessage" role="status" aria-live="polite"></p>';
+ grid.insertAdjacentElement('afterend',section);
+ const managedGrid=section.querySelector('#managedCourseGrid');
+ const message=section.querySelector('#managedCourseMessage');
+
+ let user=null;
+ let premium=false;
+ try{
+   const {data}=await client.auth.getUser();
+   user=data?.user||null;
+   if(user){
+     const {data:access,error}=await client.rpc('has_premium_access',{check_user_id:user.id});
+     if(!error)premium=access===true;
+   }
+ }catch(error){console.warn('Could not check course entitlement:',error);}
+
+ const escapeHtml=value=>String(value??'').replace(/[&<>"']/g,ch=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));
+ managedGrid.innerHTML=catalogue.map(course=>{
+   const isPremium=course.access_level==='premium';
+   const locked=isPremium&&!premium;
+   const accessLabel=isPremium?'PREMIUM':'FREE';
+   const actionLabel=locked?(user?'Premium access required':'Sign in for Premium'):'View course';
+   return '<article class="managed-course-card"><div class="managed-course-card-top"><span class="managed-course-access '+(isPremium?'premium':'free')+'">'+accessLabel+'</span><span class="managed-course-published">PUBLISHED</span></div><h3>'+escapeHtml(course.title)+'</h3><p>'+escapeHtml(course.description||'Explore this Chinese learning course.')+'</p><button type="button" data-managed-course="'+escapeHtml(course.id)+'" data-managed-slug="'+escapeHtml(course.slug)+'" data-locked="'+String(locked)+'">'+actionLabel+' →</button></article>';
+ }).join('');
+
+ managedGrid.addEventListener('click',async event=>{
+   const button=event.target.closest('[data-managed-course]');
+   if(!button)return;
+   const course=catalogue.find(item=>item.id===button.dataset.managedCourse);
+   if(!course)return;
+   const isPremium=course.access_level==='premium';
+   if(isPremium&&!user){
+     location.href='student-login.html?next='+encodeURIComponent('courses.html');
+     return;
+   }
+   if(isPremium&&!premium){
+     message.textContent='This is a Premium course. Please choose a membership plan to request Premium access.';
+     return;
+   }
+   message.textContent='“'+course.title+'” is published in the course catalogue. Its lessons and learning materials have not been connected yet.';
+ });
+ const style=document.createElement('style');
+ style.textContent=`
+ .managed-course-section{max-width:1840px;margin:46px auto 20px;padding:0 clamp(18px,4vw,60px)}
+ .managed-course-heading{display:flex;justify-content:space-between;align-items:end;gap:18px;flex-wrap:wrap;margin-bottom:20px}
+ .managed-course-heading h2{font-size:clamp(24px,3vw,34px);margin:7px 0}
+ .managed-course-heading p,.managed-course-note{color:var(--muted);font-size:13px;line-height:1.7}
+ .managed-course-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+ .managed-course-card{border:1px solid var(--line);background:#fff;padding:22px;display:flex;flex-direction:column;min-height:210px}
+ .managed-course-card-top{display:flex;justify-content:space-between;gap:8px;align-items:center}
+ .managed-course-access,.managed-course-published{font-size:10px;font-weight:800;letter-spacing:.07em}
+ .managed-course-access{padding:6px 9px;border-radius:20px}
+ .managed-course-access.free{background:#edf7ef;color:#246b36}
+ .managed-course-access.premium{background:#f8eee4;color:#895522}
+ .managed-course-published{color:var(--muted)}
+ .managed-course-card h3{font-size:19px;margin:18px 0 8px}
+ .managed-course-card p{font-size:13px;line-height:1.7;color:var(--muted);margin:0 0 20px}
+ .managed-course-card button{margin-top:auto;align-self:flex-start;border:0;background:#982b2d;color:#fff;padding:11px 15px;font:700 12px "DM Sans";cursor:pointer}
+ .managed-course-note:empty{display:none}
+ .managed-course-note{margin-top:15px;padding:12px;background:#f8f3ec}
+ @media(max-width:800px){.managed-course-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+ @media(max-width:540px){.managed-course-grid{grid-template-columns:1fr}}
+ `;
+ document.head.appendChild(style);
+})();
