@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#982b2d">
+<meta name="description" content="Sign in or create your Xiaolin Chinese Teaching student account.">
+<title>Student Login | Xiaolin Chinese Teaching</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Noto+Sans+SC:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=global-container-footer-20261219">
+<style>
+.auth-wrap{min-height:68vh;padding:62px 5%;background:linear-gradient(120deg,#fcfaf7,#fff);display:grid;place-items:center}
+.auth-card{width:min(100%,470px);background:#fff;border:1px solid var(--line);padding:clamp(24px,5vw,42px);box-shadow:0 18px 50px #46311a0d}
+.auth-card h1{font-size:34px;letter-spacing:-.05em;margin:12px 0}.auth-card>p{font-size:13px;line-height:1.8;color:var(--muted)}
+.auth-tabs{display:flex;gap:8px;margin:24px 0 20px}.auth-tabs button,.auth-submit,.google-btn{border:1px solid var(--line);padding:12px 15px;background:#fff;font:700 12px "DM Sans";cursor:pointer;border-radius:3px}.auth-tabs button[aria-selected=true],.auth-submit{background:var(--red);color:#fff;border-color:var(--red)}.auth-tabs button{flex:1}
+.auth-form label{display:block;font-size:11px;font-weight:700;margin:14px 0 6px}.auth-form input{width:100%;padding:13px;border:1px solid var(--line);font:13px "DM Sans";border-radius:3px}.auth-submit,.google-btn{width:100%;margin-top:16px}.google-btn{display:flex;justify-content:center;gap:10px;align-items:center}.auth-divider{text-align:center;color:var(--muted);font-size:10px;margin:14px 0}.auth-help{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-top:17px;font-size:11px}.auth-help a{color:var(--red);font-weight:700}.auth-message{padding:12px;background:#f8f3ec;color:#55473b;font-size:12px;line-height:1.7;margin:14px 0}.auth-message[data-kind=error]{background:#fff0ee;color:#8c2924}.auth-message[data-kind=success]{background:#edf7ef;color:#285d36}.auth-message[hidden]{display:none}.auth-note{font-size:10px!important;margin-top:20px}
+</style>
+</head>
+<body>
+<div class="announcement"><span>欢迎来到 Xiaolin Chinese Teaching</span><span>Learn Chinese step by step · 一步一步，学好中文</span></div>
+<header class="site-header">
+<a class="brand" href="index.html"><span class="brand-mark">林</span><span><strong>Xiaolin</strong><small>CHINESE TEACHING</small></span></a>
+<a class="header-cta" href="membership.html">Membership <span>→</span></a>
+</header>
+<main class="auth-wrap"><section class="auth-card">
+<div class="eyebrow">YOUR LEARNING SPACE</div><h1>Welcome to Xiaolin.</h1>
+<p>Sign in to continue learning, track your progress and manage your membership.</p>
+<div id="setupWarning" class="auth-message" hidden></div>
+<div class="auth-tabs" role="tablist"><button id="signInTab" type="button" role="tab" aria-selected="true">Sign in</button><button id="signUpTab" type="button" role="tab" aria-selected="false">Create account</button></div>
+<form id="authForm" class="auth-form">
+<div id="nameField" hidden><label for="fullName">Your name</label><input id="fullName" name="fullName" autocomplete="name" maxlength="80" placeholder="Your full name"></div>
+<label for="email">Email address</label><input id="email" name="email" type="email" autocomplete="email" required>
+<label for="password">Password</label><input id="password" name="password" type="password" minlength="8" autocomplete="current-password" required>
+<button id="submitAuth" class="auth-submit" type="submit">Sign in</button>
+</form>
+<div class="auth-divider">OR</div>
+<button id="googleLogin" class="google-btn" type="button"><span aria-hidden="true">G</span> Continue with Google</button>
+<div class="auth-help"><a href="#" id="forgotPassword">Forgot password?</a><a href="membership.html">View membership plans</a></div>
+<div id="authMessage" class="auth-message" role="status" aria-live="polite" hidden></div>
+<p class="auth-note">By creating an account, you agree to use this learning platform respectfully. New accounts start with the student role. Teacher/admin access is assigned separately by the platform owner.</p>
+</section></main>
+<footer><a class="brand footer-brand" href="index.html"><span class="brand-mark">林</span><span><strong>Xiaolin</strong><small>CHINESE TEACHING</small></span></a><p>Making Chinese learning clear, simple and enjoyable.</p><span>© <span id="year"></span> Xiaolin Chinese Teaching.</span></footer>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="supabase-config.js"></script><script src="auth.js"></script>
+<script>
+const $=id=>document.getElementById(id), form=$("authForm"), message=$("authMessage");
+let mode="signin";
+$("year").textContent=new Date().getFullYear();
+function setMode(next){mode=next;const signup=mode==="signup";$("signInTab").setAttribute("aria-selected",String(!signup));$("signUpTab").setAttribute("aria-selected",String(signup));$("nameField").hidden=!signup;$("fullName").required=signup;$("submitAuth").textContent=signup?"Create account":"Sign in";$("password").autocomplete=signup?"new-password":"current-password";message.hidden=true;}
+$("signInTab").addEventListener("click",()=>setMode("signin"));$("signUpTab").addEventListener("click",()=>setMode("signup"));
+if(!window.xiaolinAuth.configured){$("setupWarning").hidden=false;$("setupWarning").textContent="Account services are not configured yet. The site owner must add the Supabase Project URL and public anon/publishable key in supabase-config.js, then run the database setup SQL. No password is collected until the service is configured.";}
+form.addEventListener("submit",async e=>{e.preventDefault();if(!window.xiaolinAuth.configured){window.xiaolinAuth.showMessage(message,"Student login is not ready. Please try again after the platform administrator completes Supabase setup.","error");return;}const email=$("email").value.trim(),password=$("password").value;const button=$("submitAuth");button.disabled=true;button.textContent="Please wait…";try{if(mode==="signup"){const {data,error}=await xiaolinAuth.client.auth.signUp({email,password,options:{data:{full_name:$("fullName").value.trim()},emailRedirectTo:xiaolinAuth.redirectUrl()}});if(error)throw error;if(data.session){location.href="student-dashboard.html";return;}xiaolinAuth.showMessage(message,"Account created. Check your email for the verification link, then sign in.","success");}else{const {data,error}=await xiaolinAuth.client.auth.signInWithPassword({email,password});if(error)throw error;const next=new URLSearchParams(location.search).get("next");location.href=next&&next.startsWith("/")&&!next.startsWith("//")?next:"student-dashboard.html";}}catch(err){xiaolinAuth.showMessage(message,err.message||"Unable to complete sign in.","error");}finally{button.disabled=false;button.textContent=mode==="signup"?"Create account":"Sign in";}});
+$("googleLogin").addEventListener("click",async()=>{if(!xiaolinAuth.configured){xiaolinAuth.showMessage(message,"Google sign-in is not ready. Complete Supabase setup first.","error");return;}const {error}=await xiaolinAuth.client.auth.signInWithOAuth({provider:"google",options:{redirectTo:xiaolinAuth.redirectUrl()}});if(error)xiaolinAuth.showMessage(message,error.message,"error");});
+$("forgotPassword").addEventListener("click",async e=>{e.preventDefault();if(!xiaolinAuth.configured){xiaolinAuth.showMessage(message,"Password recovery will be available after Supabase setup.","error");return;}const email=$("email").value.trim();if(!email){$("email").focus();xiaolinAuth.showMessage(message,"Enter your email address first.","error");return;}const {error}=await xiaolinAuth.client.auth.resetPasswordForEmail(email,{redirectTo:new URL("student-login.html?reset=1",location.href).toString()});xiaolinAuth.showMessage(message,error?error.message:"If an account exists for this email, a password reset link has been sent.","success");});
+if(new URLSearchParams(location.search).has("reset"))xiaolinAuth.showMessage(message,"Open the password reset link from your email to continue.","info");
+</script>
+</body></html>
