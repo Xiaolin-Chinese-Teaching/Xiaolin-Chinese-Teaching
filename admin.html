@@ -59,7 +59,7 @@
           <label class="wide">Description<textarea id="courseDescription" maxlength="1000" placeholder="Brief course description"></textarea></label>
           <label>Access level<select id="courseAccess"><option value="free">Free</option><option value="premium">Premium</option></select></label>
           <label class="checkline"><input id="coursePublished" type="checkbox"> Published</label>
-          <div class="wide row-actions"><button class="admin-btn primary" type="submit" id="saveCourse">Save course</button><button class="admin-btn" type="button" id="resetCourse">Clear form</button></div>
+          <div class="wide row-actions"><button class="admin-btn primary" type="submit" id="saveCourse">Save course</button><button class="admin-btn" type="button" id="resetCourse">Clear form</button></div><p class="wide help" id="courseSaveStatus" role="status" aria-live="polite">Enter the course details, then click Save course.</p>
         </form>
         <div id="courseTable" class="table-wrap"><div class="empty">Loading courses…</div></div>
       </div>
@@ -158,11 +158,34 @@
 
     $("courseForm").addEventListener("submit",async event=>{
       event.preventDefault();
+      const status=$("courseSaveStatus");
+      const saveButton=$("saveCourse");
       const id=$("courseId").value;
       const record={title:$("courseTitle").value.trim(),slug:$("courseSlug").value.trim().toLowerCase(),description:$("courseDescription").value.trim(),access_level:$("courseAccess").value,published:$("coursePublished").checked};
-      if(!/^[a-z0-9-]+$/.test(record.slug)){notice("Use lowercase letters, numbers and hyphens for the course slug.","error");return;}
-      $("saveCourse").disabled=true;
-      try{const result=id?await sb.from("courses").update(record).eq("id",id):await sb.from("courses").insert(record);if(result.error)throw result.error;notice(id?"Course updated.":"Course created.","success");resetCourseForm();await loadCourses();}catch(e){notice("Could not save course: "+e.message,"error");}finally{$("saveCourse").disabled=false;}
+      if(!record.title || !record.slug){status.textContent="Please enter both a course title and URL slug.";return;}
+      if(!/^[a-z0-9-]+$/.test(record.slug)){status.textContent="Use lowercase letters, numbers and hyphens only in the URL slug.";return;}
+      if(!sb){status.textContent="Database connection is not ready. Refresh the page and sign in again.";return;}
+      saveButton.disabled=true;
+      saveButton.textContent=id?"Updating…":"Saving…";
+      status.textContent="Saving course to the database…";
+      try{
+        const result=id
+          ? await sb.from("courses").update(record).eq("id",id).select("id").single()
+          : await sb.from("courses").insert(record).select("id").single();
+        if(result.error)throw result.error;
+        status.textContent=id?"Course updated successfully.":"Course created successfully.";
+        notice(status.textContent,"success");
+        resetCourseForm();
+        await loadCourses();
+        $("courseSaveStatus").textContent=id?"Course updated successfully.":"Course created successfully.";
+      }catch(e){
+        console.error("Course save failed:",e);
+        status.textContent="Save failed: "+(e.message||"Unknown database error")+(e.code?" (Code: "+e.code+")":"");
+        notice("Course could not be saved. See the message beside the Save button for details.","error");
+      }finally{
+        saveButton.disabled=false;
+        saveButton.textContent=$("courseId").value?"Update course":"Save course";
+      }
     });
     $("resetCourse").addEventListener("click",resetCourseForm);
     $("refreshStudents").addEventListener("click",()=>loadStudents().catch(e=>notice("Student list error: "+e.message,"error")));
