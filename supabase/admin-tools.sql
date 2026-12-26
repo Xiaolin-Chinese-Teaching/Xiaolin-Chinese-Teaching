@@ -140,3 +140,6 @@ grant execute on function public.admin_list_students() to authenticated;
 grant execute on function public.admin_list_progress() to authenticated;
 grant execute on function public.admin_set_user_role(uuid,text) to authenticated;
 grant execute on function public.admin_set_membership(uuid,text,text,timestamptz) to authenticated;
+
+-- Course editor permissions: row-level security still restricts writes to admins.
+grant insert, update, delete on public.courses to authenticated;
