@@ -57,8 +57,15 @@
           <label>Course title<input id="courseTitle" required maxlength="120" placeholder="e.g. Beginner Chinese"></label>
           <label>URL slug<input id="courseSlug" required maxlength="120" pattern="[a-z0-9-]+" placeholder="beginner-chinese"></label>
           <label class="wide">Description<textarea id="courseDescription" maxlength="1000" placeholder="Brief course description"></textarea></label>
+          <label>Level / category<input id="courseLevel" maxlength="100" placeholder="e.g. BEGINNER"></label>
+          <label>Course type<select id="courseType"><option value="playlist">YouTube playlist</option><option value="search">YouTube search</option><option value="page">Website page</option></select></label>
+          <label class="wide">YouTube playlist ID<input id="coursePlaylist" maxlength="150" placeholder="Paste the playlist ID (not the full URL)"></label>
+          <label>YouTube search phrase<input id="courseSearch" maxlength="200" placeholder="e.g. HSKK mock test"></label>
+          <label>Video / lesson count<input id="courseVideoCount" type="number" min="0" max="10000" placeholder="e.g. 44"></label>
+          <label class="wide">Course cover image URL<input id="courseCover" type="url" placeholder="https://…"></label>
+          <label class="wide">Course destination URL<input id="courseUrl" maxlength="500" placeholder="e.g. classroom.html?course=hsk1"></label>
           <label>Access level<select id="courseAccess"><option value="free">Free</option><option value="premium">Premium</option></select></label>
-          <label class="checkline"><input id="coursePublished" type="checkbox"> Published</label>
+          <label class="checkline"><input id="coursePublished" type="checkbox"> Published / visible to students</label>
           <div class="wide row-actions"><button class="admin-btn primary" type="submit" id="saveCourse">Save course</button><button class="admin-btn" type="button" id="resetCourse">Clear form</button></div><p class="wide help" id="courseSaveStatus" role="status" aria-live="polite">Enter the course details, then click Save course.</p>
         </form>
         <div id="courseTable" class="table-wrap"><div class="empty">Loading courses…</div></div>
@@ -149,10 +156,10 @@
     function resetCourseForm(){ $("courseForm").reset(); $("courseId").value=""; $("saveCourse").textContent="Save course"; }
     async function loadCourses(){
       $("courseTable").innerHTML='<div class="empty">Loading courses…</div>';
-      const {data,error}=await sb.from("courses").select("id,slug,title,description,access_level,published,created_at").order("created_at",{ascending:false});
+      const {data,error}=await sb.from("courses").select("id,slug,title,description,access_level,published,created_at,level,course_type,playlist_id,search_query,video_count,cover_url,course_url").order("created_at",{ascending:true});
       if(error)throw error;courses=data||[];$("publishedCourses").textContent=courses.filter(c=>c.published).length;
       $("courseTable").innerHTML=courses.length?'<table class="admin-table"><thead><tr><th>Course</th><th>Slug</th><th>Access</th><th>Visibility</th><th>Actions</th></tr></thead><tbody>'+courses.map(c=>'<tr><td><strong>'+esc(c.title)+'</strong><br><span class="help">'+esc(c.description||"")+'</span></td><td>'+esc(c.slug)+'</td><td>'+esc(c.access_level)+'</td><td>'+(c.published?"Published":"Draft")+'</td><td><div class="row-actions"><button data-edit-course="'+c.id+'">Edit</button><button class="danger" data-delete-course="'+c.id+'">Delete</button></div></td></tr>').join("")+'</tbody></table>':'<div class="empty">No course records yet. Add your first course using the form above.</div>';
-      $("courseTable").querySelectorAll("[data-edit-course]").forEach(b=>b.addEventListener("click",()=>{const c=courses.find(x=>x.id===b.dataset.editCourse);if(!c)return;$("courseId").value=c.id;$("courseTitle").value=c.title;$("courseSlug").value=c.slug;$("courseDescription").value=c.description||"";$("courseAccess").value=c.access_level;$("coursePublished").checked=c.published;$("saveCourse").textContent="Update course";$("courseForm").scrollIntoView({behavior:"smooth",block:"center"});}));
+      $("courseTable").querySelectorAll("[data-edit-course]").forEach(b=>b.addEventListener("click",()=>{const c=courses.find(x=>x.id===b.dataset.editCourse);if(!c)return;$("courseId").value=c.id;$("courseTitle").value=c.title;$("courseSlug").value=c.slug;$("courseDescription").value=c.description||"";$("courseLevel").value=c.level||"";$("courseType").value=c.course_type||"page";$("coursePlaylist").value=c.playlist_id||"";$("courseSearch").value=c.search_query||"";$("courseVideoCount").value=c.video_count??"";$("courseCover").value=c.cover_url||"";$("courseUrl").value=c.course_url||"";$("courseAccess").value=c.access_level;$("coursePublished").checked=c.published;$("saveCourse").textContent="Update course";$("courseForm").scrollIntoView({behavior:"smooth",block:"center"});}));
       $("courseTable").querySelectorAll("[data-delete-course]").forEach(b=>b.addEventListener("click",async()=>{if(!confirm("Delete this course record? This does not delete lesson files."))return;b.disabled=true;try{const {error}=await sb.from("courses").delete().eq("id",b.dataset.deleteCourse);if(error)throw error;notice("Course record deleted.","success");await loadCourses();}catch(e){notice("Could not delete course: "+e.message,"error");b.disabled=false;}}));
     }
 
@@ -161,7 +168,7 @@
       const status=$("courseSaveStatus");
       const saveButton=$("saveCourse");
       const id=$("courseId").value;
-      const record={title:$("courseTitle").value.trim(),slug:$("courseSlug").value.trim().toLowerCase(),description:$("courseDescription").value.trim(),access_level:$("courseAccess").value,published:$("coursePublished").checked};
+      const record={title:$("courseTitle").value.trim(),slug:$("courseSlug").value.trim().toLowerCase(),description:$("courseDescription").value.trim(),level:$("courseLevel").value.trim(),course_type:$("courseType").value,playlist_id:$("coursePlaylist").value.trim()||null,search_query:$("courseSearch").value.trim()||null,video_count:$("courseVideoCount").value===""?null:Number($("courseVideoCount").value),cover_url:$("courseCover").value.trim()||null,course_url:$("courseUrl").value.trim()||null,access_level:$("courseAccess").value,published:$("coursePublished").checked};
       if(!record.title || !record.slug){status.textContent="Please enter both a course title and URL slug.";return;}
       if(!/^[a-z0-9-]+$/.test(record.slug)){status.textContent="Use lowercase letters, numbers and hyphens only in the URL slug.";return;}
       if(!sb){status.textContent="Database connection is not ready. Refresh the page and sign in again.";return;}
